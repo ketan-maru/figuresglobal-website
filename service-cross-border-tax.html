@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US-India Cross-Border &amp; NRI Tax Services | Figures Global Advisors</title>
+  <meta name="description" content="Specialized US-India tax advisory for NRIs, Indian-American business owners, and US businesses with India operations. FBAR, Form 5471, foreign tax credits, and treaty planning.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "US-India Cross-Border & NRI Tax Services",
+        "description": "Specialized US-India tax advisory for NRIs, Indian-American business owners, and US businesses with Indian operations. FBAR, FATCA, Form 5471, Form 5472, foreign tax credits, treaty planning, and transfer pricing documentation.",
+        "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+        "areaServed": "US",
+        "url": "https://figuresglobal.com/services/cross-border-nri-tax"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do I need to file an FBAR if I have Indian bank accounts?", "acceptedAnswer": { "@type": "Answer", "text": "If you are a US person (citizen, green card holder, or resident alien) and the aggregate value of your foreign financial accounts exceeded $10,000 at any point during the calendar year, you are required to file an FBAR (FinCEN Form 114). Indian bank accounts, NRE and NRO accounts, PPF accounts, and Indian brokerage accounts are all potentially reportable. Penalties for non-filing can reach $10,000 per account per year for non-willful violations." } },
+          { "@type": "Question", "name": "What is the US-India tax treaty and how does it help me?", "acceptedAnswer": { "@type": "Answer", "text": "The US-India Double Taxation Avoidance Agreement (DTAA) is a bilateral treaty designed to prevent the same income from being taxed by both countries. Key benefits include reduced withholding tax rates on dividends, interest, and royalties; exemptions for certain categories of income; and tie-breaker rules for determining tax residency when you qualify as a resident in both countries. Properly applying the treaty can significantly reduce your combined US and Indian tax burden." } },
+          { "@type": "Question", "name": "I own shares in an Indian company. Do I have a US reporting obligation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, potentially. If you own 10% or more of a foreign corporation, including an Indian private limited company, you may be required to file Form 5471 with your US tax return. Even if the foreign corporation has no US-source income, the reporting obligation still exists. Failure to file Form 5471 carries a minimum penalty of $10,000 per form per year, with higher penalties for continued non-compliance." } },
+          { "@type": "Question", "name": "My Indian employer sent me to the US on an H-1B visa. How are my taxes affected?", "acceptedAnswer": { "@type": "Answer", "text": "Once you become a US tax resident (typically after meeting the substantial presence test), you are taxed by the US on your worldwide income — including your Indian salary. You may be able to claim a foreign tax credit for Indian taxes paid on that income. You will also need to report any Indian financial accounts on FBAR and potentially FATCA. The US-India treaty may provide some relief depending on your specific situation." } },
+          { "@type": "Question", "name": "What is FATCA and is it different from FBAR?", "acceptedAnswer": { "@type": "Answer", "text": "FBAR and FATCA are both foreign account reporting requirements for US persons, but they are separate filings with different thresholds and different scopes. FBAR (FinCEN 114) covers financial accounts with aggregate value over $10,000. FATCA (Form 8938, filed with your tax return) covers a broader range of foreign financial assets with higher thresholds — generally $50,000 for single filers and $100,000 for married filers, though these thresholds are higher for US residents abroad." } },
+          { "@type": "Question", "name": "Can you help if I am behind on FBAR filings for past years?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The IRS has established procedures specifically for taxpayers with delinquent FBAR filings — including the Streamlined Filing Compliance Procedures for non-willful violations, which provide a path to become current with reduced penalties. We have guided many clients through these procedures. Acting sooner rather than later typically results in better outcomes." } },
+          { "@type": "Question", "name": "My US company pays a management fee to our Indian parent company. What are the tax requirements?", "acceptedAnswer": { "@type": "Answer", "text": "Intercompany transactions between a US company and its foreign parent, subsidiary, or affiliate must be conducted at arm's length prices under IRC Section 482. You may also need to file Form 5472 to report the management fee transaction. Proper transfer pricing documentation is required to protect against IRS adjustments, which can carry a 20% penalty on any underpayment." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; cursor: none; }
+
+    /* ── CURSOR ── */
+    #cursor-ring { position: fixed; width: 36px; height: 36px; border: 2px solid var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); transition: width .2s, height .2s, opacity .2s; z-index: 9999; }
+    #cursor-dot  { position: fixed; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); z-index: 9999; }
+
+    /* ── NAVBAR ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: 64px; background: var(--dark); border-bottom: 1px solid rgba(255,255,255,0.07); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px; transition: color .25s; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 600px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: none; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: none; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── SHARED ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; color: var(--dark); }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { font-size: 15.5px; color: var(--muted); line-height: 1.72; }
+
+    /* ── HERO ── */
+    .hero { background: var(--dark); padding-top: 64px; min-height: 86vh; display: flex; align-items: center; padding-left: 80px; padding-right: 80px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px); background-size: 24px 24px; opacity: .35; pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -80px; right: -80px; width: 560px; height: 560px; background: radial-gradient(circle, rgba(223,100,61,0.1) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: flex-start; padding: 80px 0; position: relative; z-index: 2; }
+    .hero-left { min-width: 0; }
+    .hero-right { min-width: 0; display: flex; justify-content: flex-end; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: #f4a07a; background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28); padding: 6px 14px; border-radius: 99px; margin-bottom: 24px; }
+    .hero h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(32px, 3.6vw, 52px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; color: #fff; margin-bottom: 20px; }
+    .hero h1 em { color: var(--accent); font-style: normal; }
+    .hero-body { font-size: 16px; color: rgba(255,255,255,0.65); line-height: 1.72; max-width: 520px; margin-bottom: 36px; }
+    .hero-answer { font-size: 13.5px; color: rgba(255,255,255,0.4); line-height: 1.7; max-width: 520px; margin-bottom: 36px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-btn-primary { background: var(--accent); color: #fff; border: none; font-size: 14px; font-weight: 700; padding: 14px 28px; border-radius: 10px; cursor: none; font-family: inherit; transition: background .2s; }
+    .hero-btn-primary:hover { background: var(--accent-h); }
+    .hero-btn-secondary { padding: 14px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25); border-radius: 10px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 14px; font-weight: 600; cursor: none; transition: border-color .2s, color .2s; }
+    .hero-btn-secondary:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* ── CB HERO CARD ── */
+    .cb-card { background: #fff; border-radius: 20px; box-shadow: 0 20px 56px rgba(0,0,0,0.36), 0 4px 12px rgba(0,0,0,0.16); padding: 28px; width: 100%; }
+    .cbc-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; }
+    .cbc-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+    .cbc-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; color: #22c55e; background: rgba(34,197,94,0.1); border-radius: 99px; padding: 3px 10px; }
+    .cbc-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+    .cbc-title { font-size: 20px; font-weight: 800; color: var(--dark); margin-bottom: 20px; }
+    .cbc-divider { height: 1px; background: var(--border); margin-bottom: 16px; }
+    .cbc-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+    .cbc-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: var(--cream); border-radius: 10px; }
+    .cbc-row-left { display: flex; align-items: center; gap: 10px; }
+    .cbc-check { width: 22px; height: 22px; border-radius: 50%; background: rgba(34,197,94,0.15); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .cbc-check svg { width: 12px; height: 12px; stroke: #22c55e; stroke-width: 2.5; fill: none; }
+    .cbc-form-name { font-size: 13px; font-weight: 700; color: var(--dark); }
+    .cbc-form-desc { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .cbc-status { font-size: 11px; font-weight: 700; color: #22c55e; }
+    .cbc-footer { border-top: 1px solid var(--border); padding-top: 16px; display: flex; align-items: center; justify-content: space-between; }
+    .cbcf-flag { font-size: 12px; font-weight: 700; color: var(--dark); display: flex; align-items: center; gap: 5px; }
+    .cbcf-flag .cbcf-emoji { font-size: 16px; line-height: 1; }
+    .cbcf-flag .cbcf-arrow { font-size: 11px; color: var(--muted); font-weight: 500; }
+    .cbcf-flag .cbcf-name { font-size: 12px; font-weight: 700; color: var(--dark); }
+    .cbcf-treaty { font-size: 11px; font-weight: 600; color: var(--accent); }
+
+    /* ── CB CARD ANIMATIONS ── */
+    @keyframes cardIn   { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes rowIn    { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes dotPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.65); } }
+    .cb-card { animation: cardIn 0.55s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+    .cbc-badge::before { animation: dotPulse 2.4s ease-in-out infinite; }
+    .cbc-row { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .cbc-row:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.09); }
+    .cbc-row:nth-child(1) { animation: rowIn 0.38s ease-out 0.45s both; }
+    .cbc-row:nth-child(2) { animation: rowIn 0.38s ease-out 0.60s both; }
+    .cbc-row:nth-child(3) { animation: rowIn 0.38s ease-out 0.75s both; }
+    .cbc-row:nth-child(4) { animation: rowIn 0.38s ease-out 0.90s both; }
+
+    /* ── LOGOS STRIP ── */
+    .logos { background: var(--cream-dk); border-top: 1px solid rgba(0,0,0,0.07); border-bottom: 1px solid rgba(0,0,0,0.07); padding: 16px 0; overflow: hidden; }
+    .logos-ttl { text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(0,0,0,0.38); margin-bottom: 10px; }
+    .logos-mask { overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .logos-row { display: flex; align-items: center; width: max-content; animation: ticker 22s linear infinite; }
+    .logos-row:hover { animation-play-state: paused; }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: -0.2px; color: rgba(0,0,0,0.52); padding: 4px 20px; white-space: nowrap; flex-shrink: 0; position: relative; transition: color 0.2s; }
+    .brand:hover { color: var(--accent); }
+    .brand + .brand::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 1px; height: 14px; background: rgba(0,0,0,0.15); }
+
+    /* ── PROBLEM ── */
+    .cb-problem { background: var(--white); padding: 96px 80px; }
+    .cb-problem-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .cb-pains { display: flex; flex-direction: column; gap: 16px; }
+    .cb-pain-row { display: flex; gap: 16px; align-items: flex-start; padding: 20px; background: var(--cream); border-radius: 14px; border: 1px solid var(--border); }
+    .cb-pain-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .cb-pain-icon svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .cb-pain-text { font-size: 14px; font-weight: 700; color: var(--dark); line-height: 1.4; }
+    .cb-pain-text span { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.6; }
+
+    /* ── SERVICES TABS ── */
+    .cb-services { background: var(--cream); padding: 96px 80px; }
+    .cb-services-header { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+    .cb-tabs-layout { display: grid; grid-template-columns: 280px 1fr; gap: 40px; align-items: start; }
+    .cb-tab-list { display: flex; flex-direction: column; gap: 4px; }
+    .cb-tab-btn { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 12px; border: 1px solid transparent; background: transparent; cursor: none; font-family: inherit; text-align: left; transition: all .2s; }
+    .cb-tab-btn:hover, .cb-tab-btn.active { background: var(--white); border-color: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .cb-tab-num { font-size: 11px; font-weight: 700; color: var(--accent); min-width: 20px; }
+    .cb-tab-label { font-size: 13.5px; font-weight: 700; color: var(--dark); line-height: 1.3; }
+    .cb-panel { display: none; background: var(--white); border-radius: 20px; padding: 40px; border: 1px solid var(--border); box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+    .cb-panel.active { display: block; }
+    .cb-panel-eyebrow { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 12px; }
+    .cb-panel h3 { font-size: 22px; font-weight: 800; color: var(--dark); margin-bottom: 16px; line-height: 1.25; }
+    .cb-panel p { font-size: 15px; color: var(--muted); line-height: 1.76; }
+    .cb-panel-tag { display: inline-flex; align-items: center; gap: 6px; margin-top: 20px; padding: 6px 14px; background: rgba(223,100,61,0.08); border-radius: 99px; font-size: 12px; font-weight: 700; color: var(--accent); }
+
+    /* ── WHO WE SERVE ── */
+    .cb-who { background: var(--cream-dk); padding: 96px 80px; }
+    .cb-who-header { text-align: center; max-width: 600px; margin: 0 auto 48px; }
+    .cb-who-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .cb-who-card { background: var(--white); border-radius: 16px; padding: 28px; border: 1px solid var(--border); }
+    .cb-who-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .cb-who-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .cb-who-card h4 { font-size: 14px; font-weight: 800; color: var(--dark); margin-bottom: 8px; line-height: 1.3; }
+    .cb-who-card p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+    /* ── RELATED ── */
+    .related { background: var(--white); padding: 96px 80px; }
+    .related-header { text-align: center; margin-bottom: 48px; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .related-card { background: var(--cream); border-radius: 16px; padding: 28px; border: 1px solid var(--border); text-decoration: none; transition: box-shadow .2s, transform .2s; display: block; }
+    .related-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.1); transform: translateY(-2px); }
+    .rc-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .rc-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .related-card h3 { font-size: 15px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+    .related-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .rc-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
+    .rc-link svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q { width: 100%; background: none; border: none; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: inherit; font-size: 15px; font-weight: 700; color: var(--dark); cursor: none; text-align: left; }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2.5; fill: none; flex-shrink: 0; transition: transform .25s; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .25s ease; }
+    .faq-item.open .faq-a { grid-template-rows: 1fr; }
+    .faq-a-inner { overflow: hidden; padding: 0 24px 0 0; font-size: 14px; color: var(--muted); line-height: 1.72; }
+    .faq-item.open .faq-a-inner { padding-bottom: 20px; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ── Navbar ── -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-active">
+          Services
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="svc-dropdown">
+          <div class="svc-dropdown-grid">
+            <a href="service-fractional-cfo.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+              <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+            </a>
+            <a href="service-tax-preparation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+              <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+            </a>
+            <a href="service-bookkeeping.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+              <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+            </a>
+            <a href="service-cross-border-tax.html" class="svc-drop-item current-page">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+            </a>
+            <a href="service-entity-formation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+              <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+            </a>
+            <a href="service-financial-advisory.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+              <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+            </a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">
+          Industries
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="ind-dropdown">
+          <div class="ind-items-grid">
+            <a href="industry-startups.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+              <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+              <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+            </a>
+            <a href="industry-professional-services.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+              <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+              <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+              <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+              <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+              <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+            </a>
+            <a href="industry-franchise.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+              <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+            </a>
+          </div>
+          <div class="ind-promo">
+            <div class="ind-promo-eyebrow">Free Consultation</div>
+            <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+            <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+            <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="how-we-work.html">How We Work</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn-ghost">Log In</a>
+      <a href="#" class="btn-cta">Free Consultation</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          Cross-Border &amp; NRI Tax
+        </div>
+        <h1>US-India <em>Cross-Border</em><br>and NRI Tax Services</h1>
+        <p class="hero-body">The US-India tax corridor is complex — and most US accounting firms are not equipped to handle it. We are. From FBAR and FATCA compliance to US-India treaty planning and transfer pricing, we advise NRIs, Indian-American business owners, and US companies with India operations.</p>
+        <div class="hero-actions">
+          <button class="hero-btn-primary">Schedule a Free Consultation</button>
+          <button class="hero-btn-secondary" onclick="document.querySelector('#cb-services').scrollIntoView({behavior:'smooth'})">See What We File →</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="cb-card">
+          <div class="cbc-header">
+            <div>
+              <div class="cbc-label">Cross-Border Filing Status</div>
+              <div class="cbc-title">Tax Year 2024</div>
+            </div>
+            <div class="cbc-badge">All Clear</div>
+          </div>
+          <div class="cbc-divider"></div>
+          <div class="cbc-rows">
+            <div class="cbc-row">
+              <div class="cbc-row-left">
+                <div class="cbc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <div class="cbc-form-name">FBAR (FinCEN 114)</div>
+                  <div class="cbc-form-desc">Foreign bank account report</div>
+                </div>
+              </div>
+              <div class="cbc-status">Filed</div>
+            </div>
+            <div class="cbc-row">
+              <div class="cbc-row-left">
+                <div class="cbc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <div class="cbc-form-name">FATCA (Form 8938)</div>
+                  <div class="cbc-form-desc">Foreign financial assets</div>
+                </div>
+              </div>
+              <div class="cbc-status">Filed</div>
+            </div>
+            <div class="cbc-row">
+              <div class="cbc-row-left">
+                <div class="cbc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <div class="cbc-form-name">Form 5471</div>
+                  <div class="cbc-form-desc">Controlled foreign corporation</div>
+                </div>
+              </div>
+              <div class="cbc-status">Filed</div>
+            </div>
+            <div class="cbc-row">
+              <div class="cbc-row-left">
+                <div class="cbc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <div class="cbc-form-name">Foreign Tax Credit</div>
+                  <div class="cbc-form-desc">Form 1116 — optimized</div>
+                </div>
+              </div>
+              <div class="cbc-status">Applied</div>
+            </div>
+          </div>
+          <div class="cbc-footer">
+            <div class="cbcf-flag"><span class="cbcf-name">US-India DTAA</span></div>
+            <div class="cbcf-treaty">Treaty positions applied</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Compliance Forms Strip ── -->
+  <div class="logos">
+    <p class="logos-ttl">Cross-border compliance we handle</p>
+    <div class="logos-mask">
+      <div class="logos-row">
+        <span class="brand">FBAR (FinCEN 114)</span>
+        <span class="brand">FATCA (Form 8938)</span>
+        <span class="brand">Form 5471</span>
+        <span class="brand">Form 5472</span>
+        <span class="brand">US-India DTAA</span>
+        <span class="brand">IRC Section 482</span>
+        <span class="brand">Foreign Tax Credit</span>
+        <span class="brand">FBAR (FinCEN 114)</span>
+        <span class="brand">FATCA (Form 8938)</span>
+        <span class="brand">Form 5471</span>
+        <span class="brand">Form 5472</span>
+        <span class="brand">US-India DTAA</span>
+        <span class="brand">IRC Section 482</span>
+        <span class="brand">Foreign Tax Credit</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Problem ── -->
+  <section class="cb-problem">
+    <div class="cb-problem-inner">
+      <div>
+        <div class="section-eyebrow">The Problem</div>
+        <h2 class="section-h2">Cross-Border Taxes Are <em>Genuinely Complex</em> — and Most Advisors Cannot Handle Them</h2>
+        <p class="section-body" style="margin-top:20px">If you are an NRI living and working in the United States, your tax situation involves two tax systems, multiple reporting requirements, and a bilateral treaty that most advisors have never studied in depth. Miss an FBAR filing and the penalty is $10,000 per account, per year — even if it was an honest mistake.</p>
+        <p class="section-body" style="margin-top:16px">If your US business has Indian operations — a subsidiary, a joint venture, or an intercompany service arrangement — the compliance picture is even more involved. Transfer pricing documentation, Form 5471 reporting, and cross-border payment withholding requirements all carry significant penalty exposure.</p>
+        <p class="section-body" style="margin-top:16px">Finding an advisor who understands both sides — not just US tax law but how it interacts with Indian tax rules, the DTAA treaty, and RBI/FEMA regulations — is exactly what we built our practice to do.</p>
+      </div>
+      <div class="cb-pains">
+        <div class="cb-pain-row">
+          <div class="cb-pain-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+          <div class="cb-pain-text">Missed FBAR — $10,000 per account, per year<span>Even unintentional non-filing carries steep penalties. The IRS treats foreign account reporting seriously regardless of whether any tax was owed.</span></div>
+        </div>
+        <div class="cb-pain-row">
+          <div class="cb-pain-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="13" x2="12" y2="17"/><line x1="10" y1="15" x2="14" y2="15"/></svg></div>
+          <div class="cb-pain-text">Form 5471 penalties start at $10,000 per form<span>Owning as little as 10% of an Indian private limited company may trigger a US filing requirement that most advisors don't know exists.</span></div>
+        </div>
+        <div class="cb-pain-row">
+          <div class="cb-pain-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+          <div class="cb-pain-text">Treaty benefits left unclaimed<span>Without expert treaty analysis, NRIs routinely overpay by missing applicable exemptions, reduced withholding rates, and treaty-based positions.</span></div>
+        </div>
+        <div class="cb-pain-row">
+          <div class="cb-pain-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+          <div class="cb-pain-text">Transfer pricing exposure for US-India businesses<span>Intercompany transactions without arm's length documentation face 20% IRS penalties on top of any tax adjustment — with no statute of limitations protection.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services Detail ── -->
+  <section class="cb-services" id="cb-services">
+    <div class="cb-services-header">
+      <div class="section-eyebrow">What We Do</div>
+      <h2 class="section-h2">Our Cross-Border &amp; <em>NRI Tax Services</em></h2>
+      <p class="section-body" style="margin-top:16px">Seven specialized service areas covering every dimension of US-India cross-border tax compliance and planning.</p>
+    </div>
+    <div class="cb-tabs-layout">
+      <div class="cb-tab-list">
+        <button class="cb-tab-btn active" onmouseenter="showCbTab(0)">
+          <span class="cb-tab-num">01</span>
+          <span class="cb-tab-label">FBAR &amp; FATCA Compliance</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(1)">
+          <span class="cb-tab-num">02</span>
+          <span class="cb-tab-label">US-India Treaty Planning</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(2)">
+          <span class="cb-tab-num">03</span>
+          <span class="cb-tab-label">Foreign Tax Credit</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(3)">
+          <span class="cb-tab-num">04</span>
+          <span class="cb-tab-label">Form 5471 — Foreign Corps</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(4)">
+          <span class="cb-tab-num">05</span>
+          <span class="cb-tab-label">Form 5472 — Foreign-Owned US</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(5)">
+          <span class="cb-tab-num">06</span>
+          <span class="cb-tab-label">Transfer Pricing</span>
+        </button>
+        <button class="cb-tab-btn" onmouseenter="showCbTab(6)">
+          <span class="cb-tab-num">07</span>
+          <span class="cb-tab-label">NRI Individual Planning</span>
+        </button>
+      </div>
+      <div class="cb-panels">
+        <div class="cb-panel active">
+          <div class="cb-panel-eyebrow">Foreign Account Reporting</div>
+          <h3>FBAR and FATCA Compliance</h3>
+          <p>If you are a US person (citizen, green card holder, or resident) with financial accounts outside the US exceeding $10,000 at any point during the year, you are required to file an FBAR (FinCEN Form 114). FATCA (Form 8938) has separate thresholds and applies to a broader range of foreign financial assets. We prepare both filings accurately and on time, and advise on the reporting requirements for Indian bank accounts, PPF accounts, PF balances, and investment accounts.</p>
+          <div class="cb-panel-tag">Penalty exposure: up to $10,000 per account per year for non-willful violations</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Tax Treaty</div>
+          <h3>US-India Tax Treaty Planning</h3>
+          <p>The US-India DTAA (Double Taxation Avoidance Agreement) provides significant opportunities to reduce combined US and Indian tax burdens — but only when applied correctly. We analyze your situation under the treaty to identify applicable exemptions, reduced withholding rates, tie-breaker rules for dual residents, and treaty-based positions that need to be reported on your US return. We also advise on the tax residency implications of time spent in India versus the US.</p>
+          <div class="cb-panel-tag">Treaty-based positions reported on Form 8833 where required</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Tax Optimization</div>
+          <h3>Foreign Tax Credit Optimization</h3>
+          <p>US persons taxed on foreign income by India may be able to offset a portion of that Indian tax against their US tax liability through the foreign tax credit (Form 1116). Proper planning around the foreign tax credit — including basket categorization, limitation calculations, and carryforward and carryback rules — can produce significant tax savings. We model the optimal credit position for each client's situation.</p>
+          <div class="cb-panel-tag">Filed on Form 1116 — reduces dollar-for-dollar US tax liability</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Controlled Foreign Corporations</div>
+          <h3>Form 5471 — Controlled Foreign Corporations</h3>
+          <p>If you own 10% or more of a foreign corporation — including an Indian private limited company — you may be required to file Form 5471 with your US tax return. Penalties for non-filing start at $10,000 per form, per year, and can reach $50,000 for continued failure. We prepare Form 5471 including the required Schedules, Subpart F income calculations, and GILTI (Global Intangible Low-Taxed Income) analysis.</p>
+          <div class="cb-panel-tag">Penalties: $10,000–$50,000 per form per year for non-filing</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Foreign-Owned US Corporations</div>
+          <h3>Form 5472 — Foreign-Owned US Corporations</h3>
+          <p>If an Indian individual or entity owns 25% or more of a US corporation, Form 5472 must be filed for any reportable transactions between the US corporation and its foreign owners. Failure-to-file penalties are $25,000 per form. We prepare Form 5472 filings and advise on the documentation required to support reportable transactions, including management fees, loans, and service arrangements.</p>
+          <div class="cb-panel-tag">$25,000 penalty per form for non-filing</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Intercompany Transactions</div>
+          <h3>Transfer Pricing Documentation</h3>
+          <p>US businesses with Indian subsidiaries or affiliates are required to conduct intercompany transactions — management fees, royalties, intercompany loans, cost-sharing arrangements — at arm's length prices. We prepare contemporaneous transfer pricing documentation as required under IRC Section 482 and advise on pricing methodologies that withstand IRS scrutiny while optimizing the overall group tax position.</p>
+          <div class="cb-panel-tag">IRC Section 482 — required for all US-India intercompany transactions</div>
+        </div>
+        <div class="cb-panel">
+          <div class="cb-panel-eyebrow">Individual Compliance</div>
+          <h3>NRI Individual Tax Planning and Compliance</h3>
+          <p>For NRIs managing assets in both India and the US, we provide a comprehensive annual tax package covering: Form 1040 with all relevant schedules, FBAR, FATCA reporting, foreign tax credit, treaty-based positions, and planning advice for major financial events such as property sales in India, inheritance, or repatriation of funds.</p>
+          <div class="cb-panel-tag">Full-service NRI annual tax package — one team, complete coverage</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Who We Serve ── -->
+  <section class="cb-who">
+    <div class="cb-who-header">
+      <div class="section-eyebrow">Who We Serve</div>
+      <h2 class="section-h2">Built for the <em>US-India</em> Financial Corridor</h2>
+    </div>
+    <div class="cb-who-grid">
+      <div class="cb-who-card">
+        <div class="cb-who-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h4>NRIs on H-1B, L-1, O-1 or Green Card</h4>
+        <p>US-resident NRIs with Indian bank accounts, PPF, mutual funds, property, or family financial accounts requiring FBAR, FATCA, and treaty analysis.</p>
+      </div>
+      <div class="cb-who-card">
+        <div class="cb-who-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+        <h4>Indian-American Entrepreneurs</h4>
+        <p>Business owners with India-connected interests, shareholdings in Indian companies, or family financial accounts requiring Form 5471 and compliance review.</p>
+      </div>
+      <div class="cb-who-card">
+        <div class="cb-who-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+        <h4>US Companies with Indian Operations</h4>
+        <p>US businesses with Indian subsidiaries, joint ventures, or service arrangements needing Form 5471, Form 5472, or transfer pricing documentation.</p>
+      </div>
+      <div class="cb-who-card">
+        <div class="cb-who-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h4>Indian Businesses Entering the US</h4>
+        <p>Indian companies or investors setting up a US entity and needing initial tax compliance, cross-border structuring advice, and Form 5472 preparation.</p>
+      </div>
+      <div class="cb-who-card">
+        <div class="cb-who-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h4>NRIs with Indian Property or Inheritance</h4>
+        <p>NRIs who have inherited Indian property or assets and need US tax guidance on the reporting requirements, tax treatment, and repatriation planning.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related Services ── -->
+  <section class="related">
+    <div class="related-header">
+      <div class="section-eyebrow">Complete the Picture</div>
+      <h2 class="section-h2">Related <em>Services</em></h2>
+    </div>
+    <div class="related-grid">
+      <a href="service-tax-preparation.html" class="related-card">
+        <div class="rc-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+        <h3>Tax Preparation &amp; Planning</h3>
+        <p>Full US business and individual tax return preparation — 1040, 1120-S, 1065, and all associated schedules and international forms.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a href="service-entity-formation.html" class="related-card">
+        <div class="rc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+        <h3>Entity Formation &amp; Compliance</h3>
+        <p>US entity setup for Indian businesses entering the US market — LLC, S-Corp, or C-Corp formation, registered agent, and ongoing state compliance.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a href="service-fractional-cfo.html" class="related-card">
+        <div class="rc-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h3>Fractional CFO Services</h3>
+        <p>Strategic financial oversight for US-India businesses managing complex financial operations across two jurisdictions.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <div class="faq-left">
+        <div class="section-eyebrow">Common Questions</div>
+        <h2 class="section-h2">Cross-Border Tax<br><em>FAQ</em></h2>
+        <p class="section-body" style="margin-top:18px; max-width:300px;">Answers to the questions we hear most from NRIs and US-India businesses.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Do I need to file an FBAR if I have Indian bank accounts?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">If you are a US person (citizen, green card holder, or resident alien) and the aggregate value of your foreign financial accounts exceeded $10,000 at any point during the calendar year, you are required to file an FBAR (FinCEN Form 114). Indian bank accounts, NRE and NRO accounts, PPF accounts, and Indian brokerage accounts are all potentially reportable. Penalties for non-filing can reach $10,000 per account per year for non-willful violations.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What is the US-India tax treaty and how does it help me?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">The US-India Double Taxation Avoidance Agreement (DTAA) is a bilateral treaty designed to prevent the same income from being taxed by both countries. Key benefits include reduced withholding tax rates on dividends, interest, and royalties; exemptions for certain categories of income; and tie-breaker rules for determining tax residency when you qualify as a resident in both countries. Properly applying the treaty can significantly reduce your combined US and Indian tax burden.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            I own shares in an Indian company. Do I have a US reporting obligation?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes, potentially. If you own 10% or more of a foreign corporation, including an Indian private limited company, you may be required to file Form 5471 with your US tax return. Even if the foreign corporation has no US-source income, the reporting obligation still exists. Failure to file Form 5471 carries a minimum penalty of $10,000 per form per year, with higher penalties for continued non-compliance.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            My Indian employer sent me to the US on an H-1B visa. How are my taxes affected?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Once you become a US tax resident (typically after meeting the substantial presence test), you are taxed by the US on your worldwide income — including your Indian salary. You may be able to claim a foreign tax credit for Indian taxes paid on that income. You will also need to report any Indian financial accounts on FBAR and potentially FATCA. The US-India treaty may provide some relief depending on your specific situation. We advise many H-1B professionals on exactly this scenario.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What is FATCA and is it different from FBAR?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">FBAR and FATCA are both foreign account reporting requirements for US persons, but they are separate filings with different thresholds and different scopes. FBAR (FinCEN 114) covers financial accounts with aggregate value over $10,000. FATCA (Form 8938, filed with your tax return) covers a broader range of foreign financial assets with higher thresholds — generally $50,000 for single filers and $100,000 for married filers, though these thresholds are higher for US residents abroad. We prepare both.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Can you help if I am behind on FBAR filings for past years?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes. The IRS has established procedures specifically for taxpayers with delinquent FBAR filings — including the Streamlined Filing Compliance Procedures for non-willful violations, which provide a path to become current with reduced penalties. We have guided many clients through these procedures. Acting sooner rather than later typically results in better outcomes. Contact us for a confidential consultation.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            My US company pays a management fee to our Indian parent company. What are the tax requirements?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Intercompany transactions between a US company and its foreign parent, subsidiary, or affiliate must be conducted at arm's length prices under IRC Section 482. This means the pricing must reflect what unrelated parties would agree to in similar circumstances. You may also need to file Form 5472 to report the management fee transaction. Proper transfer pricing documentation is required to protect against IRS adjustments, which can carry a 20% penalty on any underpayment. We prepare the required documentation.</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-dark">
+    <h2>Cross-Border Tax<br>Should Not Be a <em>Guessing Game</em></h2>
+    <p>Your first consultation is free. 30 minutes, no obligation, no sales pressure.</p>
+    <div class="cta-form">
+      <input type="email" placeholder="Enter your work email">
+      <button>Schedule Free Consultation</button>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-brand-name">Figures Global Advisors</div>
+        <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+          <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+          <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+          <li><a href="service-entity-formation.html">Entity Formation</a></li>
+          <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Our Approach</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">CFO Guides</a></li>
+          <li><a href="#">Tax Calculator</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Free Consultation</a></li>
+          <li><a href="#">info@figuresglobal.com</a></li>
+          <li><a href="#">+91 99846 74658</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+      <div class="ft-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Custom cursor ──
+    const ring = document.getElementById('cursor-ring');
+    const dot  = document.getElementById('cursor-dot');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    (function lerp() {
+      rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(lerp);
+    })();
+    document.querySelectorAll('a,button,[onclick],[onmouseenter]').forEach(el => {
+      el.addEventListener('mouseenter', () => { ring.style.width = '52px'; ring.style.height = '52px'; ring.style.opacity = '0.6'; });
+      el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.opacity = '1'; });
+    });
+
+    // ── FAQ accordion ──
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ── Services tabs ──
+    function showCbTab(index) {
+      document.querySelectorAll('.cb-tab-btn').forEach((b, i) => b.classList.toggle('active', i === index));
+      document.querySelectorAll('.cb-panel').forEach((p, i) => p.classList.toggle('active', i === index));
+    }
+  </script>
+</body>
+</html>

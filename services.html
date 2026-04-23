@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CFO, Tax &amp; Accounting Services for Growing Businesses | Figures Global Advisors</title>
+  <meta name="description" content="Full-service financial advisory for US businesses — fractional CFO, tax preparation, bookkeeping, cross-border tax, entity formation, and financial advisory. Explore all services.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://figuresglobal.com/#organization",
+        "name": "Figures Global Advisors",
+        "url": "https://figuresglobal.com",
+        "logo": "https://figuresglobal.com/logo-white.svg",
+        "description": "Expert fractional CFO advisory, tax preparation, and bookkeeping for growing businesses across the United States.",
+        "areaServed": "US",
+        "serviceType": ["Fractional CFO","Tax Preparation","Bookkeeping","Cross-Border Tax Advisory","Entity Formation","Financial Advisory"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "Figures Global Advisors",
+        "url": "https://figuresglobal.com/services",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Financial Advisory Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fractional CFO Services" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tax Preparation & Planning" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bookkeeping & Accounting" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cross-Border & NRI Tax" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Entity Formation & Compliance" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Financial Advisory" } }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: 64px;
+      background: var(--dark);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 80px;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; transition: opacity 0.2s; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600;
+      padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px;
+      transition: color .25s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.active { color: #fff; }
+
+    /* ── NAV SERVICES DROPDOWN ── */
+    .has-dropdown { position: relative; }
+    .has-dropdown::after {
+      content: ''; position: absolute;
+      bottom: -10px; left: 0; right: 0; height: 10px;
+    }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown {
+      position: absolute; top: calc(100% + 10px); left: 50%;
+      transform: translateX(-50%) translateY(-8px);
+      background: #ffffff;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 16px; padding: 12px; width: 600px;
+      opacity: 0; visibility: hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08);
+      pointer-events: none; z-index: 200;
+    }
+    .has-dropdown:hover .svc-dropdown {
+      opacity: 1; visibility: visible;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 12px 14px; border-radius: 10px;
+      text-decoration: none; transition: background .15s ease;
+    }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-icon {
+      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;
+      background: rgba(223,100,61,0.12);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .svc-drop-icon svg {
+      width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2;
+      fill: none; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag  { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost {
+      color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2);
+      font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px;
+      cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta {
+      color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600;
+      padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit;
+      transition: background .2s; text-decoration: none;
+    }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--dark);
+      padding-top: 64px;
+      min-height: 440px;
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px);
+      background-size: 24px 24px; opacity: .4; pointer-events: none;
+    }
+    .hero::after {
+      content: ''; position: absolute; bottom: -80px; right: -80px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(200,75,47,0.13) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      padding: 72px 80px;
+      max-width: 720px;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28);
+      color: #f4a07a; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em;
+      padding: 4px 12px; border-radius: 20px; margin-bottom: 28px; width: fit-content;
+    }
+    .hero-h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(34px, 3.6vw, 54px);
+      font-weight: 800;
+      color: #fff; line-height: 1.1; letter-spacing: -1.5px;
+      margin-bottom: 22px;
+    }
+    .hero-h1 em { font-style: normal; color: var(--accent); }
+    .hero-sub {
+      font-size: 16px; color: rgba(255,255,255,0.55); line-height: 1.7;
+      max-width: 580px; margin-bottom: 36px;
+    }
+    .hero-cta-row { display: flex; align-items: center; gap: 16px; }
+    .btn-hero-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: #fff; background: var(--accent); border: none;
+      font-size: 14px; font-weight: 600; padding: 12px 26px; border-radius: 8px;
+      cursor: pointer; font-family: inherit; transition: background .2s; text-decoration: none;
+    }
+    .btn-hero-cta:hover { background: var(--accent-h); }
+    .btn-hero-ghost {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px; font-weight: 500;
+      transition: color .2s;
+    }
+    .btn-hero-ghost:hover { color: #fff; }
+
+    /* ── SERVICES GRID SECTION ── */
+    .services-section {
+      background: var(--cream);
+      padding: 96px 80px;
+    }
+    .services-intro {
+      margin-bottom: 56px;
+    }
+    .section-label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 14px;
+    }
+    .section-h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 2.6vw, 38px);
+      font-weight: 800; letter-spacing: -1px; color: var(--dark);
+      line-height: 1.15; margin-bottom: 14px;
+    }
+    .section-sub {
+      font-size: 15.5px; color: var(--muted); line-height: 1.68; max-width: 560px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    /* ── SERVICE CARD ── */
+    .svc-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.04);
+      border: 1px solid var(--border);
+      border-top: 3px solid transparent;
+      display: flex; flex-direction: column;
+      transition: transform .25s ease, box-shadow .25s ease, border-top-color .25s ease;
+      position: relative; overflow: hidden;
+    }
+    .svc-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.1), 0 4px 12px rgba(0,0,0,0.06);
+      border-top-color: var(--accent);
+    }
+    .svc-card-watermark {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 72px; font-weight: 900; letter-spacing: -3px;
+      color: rgba(0,0,0,0.035); line-height: 1;
+      pointer-events: none; user-select: none;
+    }
+    .svc-card-top {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .svc-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: rgba(223,100,61,0.1);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .svc-icon svg {
+      width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2;
+      fill: none; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .svc-num {
+      font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em;
+      color: var(--muted); margin-top: 4px;
+    }
+    .svc-card-body { flex: 1; }
+    .svc-card-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 19px; font-weight: 800; letter-spacing: -0.4px;
+      color: var(--dark); margin-bottom: 6px;
+    }
+    .svc-card-tagline {
+      font-size: 12.5px; font-weight: 500; color: var(--muted);
+      margin-bottom: 16px; line-height: 1.5;
+    }
+    .svc-card-desc {
+      font-size: 14px; color: #555; line-height: 1.72;
+      margin-bottom: 28px;
+    }
+    .svc-card-footer { margin-top: auto; }
+    .svc-card-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13.5px; font-weight: 700; color: var(--accent);
+      text-decoration: none; letter-spacing: 0.01em;
+      transition: gap .2s ease, color .2s ease;
+    }
+    .svc-card-link:hover { gap: 10px; color: var(--accent-h); }
+    .svc-card-link svg {
+      width: 14px; height: 14px; stroke: currentColor; stroke-width: 2.5;
+      fill: none; stroke-linecap: round; stroke-linejoin: round;
+      transition: transform .2s ease;
+    }
+    .svc-card-link:hover svg { transform: translateX(2px); }
+
+    /* ── REASSURANCE / CTA SECTION ── */
+    .cta-section {
+      background: var(--dark);
+      padding: 96px 80px;
+      position: relative; overflow: hidden;
+    }
+    .cta-section::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+      background-size: 28px 28px; opacity: .35; pointer-events: none;
+    }
+    .cta-section::after {
+      content: ''; position: absolute; top: -120px; left: -120px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(200,75,47,0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cta-inner {
+      position: relative; z-index: 2;
+      max-width: 680px;
+    }
+    .cta-label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #f4a07a; margin-bottom: 20px;
+    }
+    .cta-h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(28px, 3vw, 44px);
+      font-weight: 800; letter-spacing: -1.2px; color: #fff;
+      line-height: 1.12; margin-bottom: 18px;
+    }
+    .cta-h2 em { font-style: normal; color: var(--accent); }
+    .cta-sub {
+      font-size: 15.5px; color: rgba(255,255,255,0.55); line-height: 1.7;
+      max-width: 540px; margin-bottom: 16px;
+    }
+    .cta-sub2 {
+      font-size: 13.5px; color: rgba(255,255,255,0.38); line-height: 1.6;
+      margin-bottom: 40px; font-style: italic;
+    }
+    .cta-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--accent); color: #fff;
+      font-size: 14.5px; font-weight: 700; padding: 14px 30px; border-radius: 9px;
+      text-decoration: none; font-family: inherit;
+      transition: background .2s, transform .2s;
+    }
+    .cta-btn:hover { background: var(--accent-h); transform: translateY(-2px); }
+    .cta-btn svg {
+      width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.5;
+      fill: none; stroke-linecap: round; stroke-linejoin: round;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px;
+    }
+    .ft-grid {
+      display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px;
+      padding-bottom: 48px; border-bottom: 1px solid var(--border);
+    }
+    .ft-brand-name {
+      font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text);
+      margin-bottom: 10px;
+    }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--text); margin-bottom: 14px;
+    }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom {
+      padding-top: 24px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── CUSTOM CURSOR ── */
+    * { cursor: none !important; }
+    #cursor-ring {
+      position: fixed; top: 0; left: 0; z-index: 99999;
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1.5px solid var(--accent);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: width 0.25s ease, height 0.25s ease,
+                  border-color 0.25s ease, opacity 0.25s ease,
+                  background 0.25s ease;
+      opacity: 0.7;
+      will-change: transform;
+    }
+    #cursor-dot {
+      position: fixed; top: 0; left: 0; z-index: 100000;
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: opacity 0.2s ease, width 0.2s ease, height 0.2s ease;
+      will-change: transform;
+    }
+    body.cursor-hover #cursor-ring { width: 52px; height: 52px; opacity: 0.5; }
+    body.cursor-hover #cursor-dot  { width: 8px; height: 8px; }
+    body.cursor-click #cursor-ring { width: 28px; height: 28px; opacity: 1; }
+    body.cursor-click #cursor-dot  { width: 4px; height: 4px; }
+  </style>
+</head>
+<body>
+
+<!-- ── CUSTOM CURSOR ── -->
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<!-- ── NAVBAR ── -->
+<nav>
+  <a href="/" class="logo">
+    <img src="logo-white.svg" alt="Figures" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li class="has-dropdown">
+      <a href="#" class="active">
+        Services
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="svc-dropdown">
+        <div class="svc-dropdown-grid">
+          <a href="service-fractional-cfo.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+            <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+          </a>
+          <a href="service-tax-preparation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+            <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+          </a>
+          <a href="service-bookkeeping.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+            <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+          </a>
+          <a href="service-cross-border-tax.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+            <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+          </a>
+          <a href="service-entity-formation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+            <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+          </a>
+          <a href="service-financial-advisory.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+          </a>
+        </div>
+      </div>
+    </li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Resources</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Sign in</a>
+    <a href="#" class="btn-cta">Free Consultation</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Our Services</div>
+    <h1 class="hero-h1">Complete Financial Services<br>for <em>Growing</em> US Businesses</h1>
+    <p class="hero-sub">Whether you need strategic financial leadership, expert tax preparation, clean monthly books, or help navigating cross-border tax complexity — Figures has the expertise to handle it. All delivered by advisors who know your business.</p>
+    <div class="hero-cta-row">
+      <a href="#services" class="btn-hero-cta">
+        Explore Services
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </a>
+      <a href="#" class="btn-hero-ghost">
+        Book a Free Consultation
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES GRID ── -->
+<section class="services-section" id="services">
+  <div class="services-intro">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-h2">Six service areas.<br>One dedicated team.</h2>
+    <p class="section-sub">Every engagement starts with understanding your business. Then we apply the right services — no bundles, no upsells, just what you actually need.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <!-- 01 Fractional CFO -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">01</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+        </div>
+        <div class="svc-num">01 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Fractional CFO Services</div>
+        <div class="svc-card-tagline">Strategic financial leadership on a part-time basis</div>
+        <p class="svc-card-desc">We provide the financial strategy, oversight, and reporting that growing businesses need — without the cost of a full-time CFO hire. Cash flow management, financial modeling, budgeting, investor-readiness, and monthly financial packages.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 02 Tax Preparation -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">02</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
+        </div>
+        <div class="svc-num">02 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Tax Preparation &amp; Planning</div>
+        <div class="svc-card-tagline">Expert US business tax filing and year-round planning</div>
+        <p class="svc-card-desc">We prepare tax returns for S-corporations (Form 1120-S), partnerships (Form 1065), C-corporations (Form 1120), and individuals (Form 1040). Our proactive tax planning approach minimizes your liability and eliminates deadline surprises.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 03 Bookkeeping -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">03</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+        </div>
+        <div class="svc-num">03 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Bookkeeping &amp; Accounting</div>
+        <div class="svc-card-tagline">Clean monthly books using QuickBooks, Xero, or Zoho</div>
+        <p class="svc-card-desc">We handle all aspects of monthly bookkeeping — bank reconciliation, accounts payable, accounts receivable, payroll entries, and financial statement preparation. Your books are always current, accurate, and ready for tax time.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 04 Cross-Border & NRI Tax -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">04</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </div>
+        <div class="svc-num">04 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Cross-Border &amp; NRI Tax</div>
+        <div class="svc-card-tagline">Specialized US-India tax advisory for NRIs and global businesses</div>
+        <p class="svc-card-desc">We specialize in the US-India tax corridor — advising NRIs on FBAR, FATCA, and foreign tax credits, and guiding US businesses with Indian operations through transfer pricing, Form 5471, and US-India treaty planning.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 05 Entity Formation -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">05</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+        </div>
+        <div class="svc-num">05 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Entity Formation &amp; Compliance</div>
+        <div class="svc-card-tagline">US company formation and ongoing compliance</div>
+        <p class="svc-card-desc">We help businesses form LLCs, S-corps, and C-corps in the United States, including Delaware registration and registered agent services. We also handle ongoing state compliance, annual reports, and franchise tax filings.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 06 Financial Advisory -->
+    <div class="svc-card">
+      <div class="svc-card-watermark">06</div>
+      <div class="svc-card-top">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="svc-num">06 / 06</div>
+      </div>
+      <div class="svc-card-body">
+        <div class="svc-card-name">Financial Advisory</div>
+        <div class="svc-card-tagline">Strategic planning, valuations, and M&amp;A support</div>
+        <p class="svc-card-desc">For businesses facing major financial decisions — acquisitions, fundraising, restructuring, or growth planning — we provide business valuations, financial modeling, scenario analysis, and advisory support to make informed choices.</p>
+      </div>
+      <div class="svc-card-footer">
+        <a href="#" class="svc-card-link">
+          Learn More
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── REASSURANCE / CTA ── -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="cta-label">Not Sure Where to Start?</div>
+    <h2 class="cta-h2">Every engagement starts<br>with a <em>free consultation</em>.</h2>
+    <p class="cta-sub">Tell us where your business stands today and what you are trying to achieve. We will recommend the right services for your situation — with no pressure to take on more than you need.</p>
+    <p class="cta-sub2">No obligation. No sales pressure. Just a clear conversation about your business and how we can help.</p>
+    <a href="#" class="cta-btn">
+      Schedule Your Free Consultation
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="ft-brand-name">Figures Global Advisors</div>
+      <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Fractional CFO</a></li>
+        <li><a href="#">Tax Preparation</a></li>
+        <li><a href="#">Bookkeeping</a></li>
+        <li><a href="#">Cross-Border Tax</a></li>
+        <li><a href="#">Entity Formation</a></li>
+        <li><a href="#">Financial Advisory</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">Our Approach</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">CFO Guides</a></li>
+        <li><a href="#">Tax Calculator</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Free Consultation</a></li>
+        <li><a href="#">info@figuresglobal.com</a></li>
+        <li><a href="#">+91 99846 74658</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+    <div class="ft-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ── CUSTOM CURSOR ── */
+  const ring = document.getElementById('cursor-ring');
+  const dot  = document.getElementById('cursor-dot');
+  let mx = -100, my = -100, rx = -100, ry = -100;
+
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  document.addEventListener('mousedown', () => document.body.classList.add('cursor-click'));
+  document.addEventListener('mouseup',   () => document.body.classList.remove('cursor-click'));
+
+  document.querySelectorAll('a, button, [role="button"], .svc-card').forEach(el => {
+    el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+    el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+  });
+
+  (function animate() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    dot.style.left  = mx + 'px';
+    dot.style.top   = my + 'px';
+    requestAnimationFrame(animate);
+  })();
+</script>
+
+</body>
+</html>

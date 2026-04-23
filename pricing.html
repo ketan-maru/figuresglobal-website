@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — CFO, Tax &amp; Accounting Plans | Figures Global Advisors</title>
+  <meta name="description" content="Transparent, flexible pricing for fractional CFO, tax preparation, and bookkeeping services. Find the plan that fits your business. Schedule a free consultation to get started.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Figures Global Advisors",
+    "description": "Transparent pricing for fractional CFO, bookkeeping, and tax preparation services for small businesses.",
+    "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+    "areaServed": "US",
+    "url": "https://figuresglobal.com/pricing"
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: 64px; background: var(--dark);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 80px;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600;
+      padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px;
+      transition: color .25s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown {
+      position: absolute; top: calc(100% + 10px); left: 50%;
+      transform: translateX(-50%) translateY(-8px);
+      background: #fff; border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 16px; padding: 12px; width: 600px;
+      opacity: 0; visibility: hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08);
+      pointer-events: none; z-index: 200;
+    }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── SHARED ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; color: var(--dark); }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { font-size: 15.5px; color: var(--muted); line-height: 1.72; }
+
+    /* ── HERO ── */
+    .pr-hero {
+      background: var(--dark);
+      padding: 148px 80px 96px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .pr-hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px);
+      background-size: 24px 24px; opacity: .35; pointer-events: none;
+    }
+    .pr-hero::after {
+      content: ''; position: absolute; bottom: -120px; right: -100px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(223,100,61,0.09) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .pr-hero-inner { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+    .pr-hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28);
+      color: #f4a07a; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em;
+      padding: 4px 12px; border-radius: 20px; margin-bottom: 28px;
+    }
+    .pr-hero-h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(34px, 4vw, 54px); font-weight: 800;
+      color: #fff; line-height: 1.1; letter-spacing: -1.5px;
+      margin-bottom: 20px;
+    }
+    .pr-hero-h1 em { font-style: normal; color: var(--accent); }
+    .pr-hero-sub {
+      font-size: 16px; color: rgba(255,255,255,0.5); line-height: 1.72;
+      max-width: 560px; margin: 0 auto 44px;
+    }
+
+    /* Billing toggle */
+    .pr-toggle-row { display: flex; align-items: center; justify-content: center; gap: 12px; }
+    .pr-toggle-group {
+      display: flex; background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1); border-radius: 11px; padding: 4px; gap: 3px;
+    }
+    .pr-toggle-opt {
+      padding: 9px 24px; border-radius: 8px;
+      font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.52);
+      cursor: pointer; transition: background .2s, color .2s;
+      border: none; background: transparent; font-family: inherit;
+    }
+    .pr-toggle-opt.active { background: var(--white); color: var(--dark); }
+    .pr-save-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+      padding: 5px 12px; border-radius: 20px; white-space: nowrap;
+      transition: background .25s, color .25s, border-color .25s;
+      background: rgba(223,100,61,0.18); border: 1px solid rgba(223,100,61,0.3); color: #f4a07a;
+    }
+    .pr-save-pill.applied {
+      background: rgba(34,160,107,0.15); border-color: rgba(34,160,107,0.28); color: #22a06b;
+    }
+
+    /* ── PRICING CARDS ── */
+    .pr-cards-section { background: var(--cream); padding: 72px 80px 96px; }
+    .pr-cards-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 20px; align-items: start;
+    }
+
+    .pr-card {
+      background: var(--white); border: 1.5px solid var(--border);
+      border-radius: 20px; padding: 36px 32px;
+      position: relative;
+      transition: box-shadow .25s, transform .25s;
+    }
+    .pr-card:not(.pr-card-featured):hover {
+      box-shadow: 0 12px 40px rgba(0,0,0,0.09);
+      transform: translateY(-4px);
+    }
+    .pr-card-featured {
+      background: var(--dark); border-color: var(--dark);
+      transform: translateY(-14px);
+      box-shadow: 0 28px 72px rgba(0,0,0,0.32), 0 6px 20px rgba(0,0,0,0.18);
+      z-index: 2;
+    }
+    .pr-card-featured::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent), #f08060);
+      border-radius: 20px 20px 0 0;
+    }
+    .pr-popular-badge {
+      position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+      background: var(--accent); color: #fff;
+      font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 5px 16px; border-radius: 20px; white-space: nowrap;
+      box-shadow: 0 4px 16px rgba(223,100,61,0.45);
+    }
+
+    .pr-plan-name { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 6px; }
+    .pr-card-featured .pr-plan-name { color: rgba(255,255,255,0.42); }
+
+    .pr-plan-tagline { font-size: 15px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 28px; letter-spacing: -0.3px; }
+    .pr-card-featured .pr-plan-tagline { color: #fff; }
+
+    .pr-price-wrap { display: flex; align-items: baseline; gap: 2px; margin-bottom: 5px; }
+    .pr-price-sym { font-size: 22px; font-weight: 800; color: var(--dark); line-height: 1; margin-bottom: 4px; }
+    .pr-card-featured .pr-price-sym { color: #fff; }
+    .pr-price-num { font-family: 'Montserrat', sans-serif; font-size: 52px; font-weight: 900; color: var(--dark); letter-spacing: -3px; line-height: 1; }
+    .pr-card-featured .pr-price-num { color: #fff; }
+    .pr-price-per { font-size: 14px; font-weight: 500; color: var(--muted); align-self: flex-end; padding-bottom: 5px; margin-left: 2px; }
+    .pr-card-featured .pr-price-per { color: rgba(255,255,255,0.42); }
+
+    .pr-annual-note { font-size: 12px; color: var(--muted); margin-bottom: 22px; min-height: 18px; line-height: 1.5; }
+    .pr-card-featured .pr-annual-note { color: rgba(255,255,255,0.36); }
+
+    .pr-best-for {
+      font-size: 13px; color: var(--muted); line-height: 1.65;
+      margin-bottom: 26px; padding: 14px 16px;
+      background: #faf9f7; border-radius: 10px;
+      border-left: 2.5px solid var(--accent);
+    }
+    .pr-card-featured .pr-best-for { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.52); }
+
+    .pr-cta-btn {
+      width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--accent); color: #fff; border: none;
+      font-size: 13.5px; font-weight: 700; padding: 13px 24px; border-radius: 10px;
+      cursor: pointer; font-family: inherit; text-decoration: none;
+      transition: background .2s, transform .15s;
+      margin-bottom: 28px;
+    }
+    .pr-cta-btn:hover { background: var(--accent-h); transform: translateY(-2px); }
+    .pr-cta-btn svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pr-card-featured .pr-cta-btn { background: #fff; color: var(--dark); }
+    .pr-card-featured .pr-cta-btn:hover { background: #f0ede9; transform: translateY(-2px); }
+
+    .pr-divider { border: none; border-top: 1px solid var(--border); margin-bottom: 22px; }
+    .pr-card-featured .pr-divider { border-color: rgba(255,255,255,0.1); }
+
+    .pr-features-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 14px; }
+    .pr-card-featured .pr-features-label { color: rgba(255,255,255,0.36); }
+
+    .pr-features { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .pr-feature { display: flex; align-items: flex-start; gap: 10px; }
+    .pr-check {
+      width: 18px; height: 18px; border-radius: 50%;
+      background: rgba(223,100,61,0.11); display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 1px;
+    }
+    .pr-check svg { width: 9px; height: 9px; stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pr-card-featured .pr-check { background: rgba(255,255,255,0.1); }
+    .pr-card-featured .pr-check svg { stroke: rgba(255,255,255,0.8); }
+    .pr-feature-text { font-size: 13px; color: var(--text); line-height: 1.5; font-weight: 500; }
+    .pr-card-featured .pr-feature-text { color: rgba(255,255,255,0.73); }
+
+    /* "Not sure" nudge */
+    .pr-nudge { text-align: center; margin-top: 52px; }
+    .pr-nudge p { font-size: 14px; color: var(--muted); }
+    .pr-nudge a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .pr-nudge a:hover { text-decoration: underline; }
+
+    /* ── INCLUDED IN ALL PLANS ── */
+    .pr-all-section { background: var(--white); padding: 96px 80px; }
+    .pr-all-intro { text-align: center; margin-bottom: 52px; }
+    .pr-all-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .pr-all-card { background: var(--cream); border-radius: 16px; padding: 28px 24px; }
+    .pr-all-icon { width: 44px; height: 44px; border-radius: 11px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .pr-all-icon svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pr-all-title { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+    .pr-all-desc { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+    /* ── ADD-ONS ── */
+    .pr-addons-section { background: var(--cream-dk); padding: 96px 80px; }
+    .pr-addons-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .pr-addons-left { position: sticky; top: 96px; }
+    .pr-addons-list { display: flex; flex-direction: column; gap: 10px; }
+    .pr-addon {
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--white); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 22px; gap: 16px;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .pr-addon:hover { border-color: var(--accent); box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+    .pr-addon-left { display: flex; align-items: center; gap: 14px; }
+    .pr-addon-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .pr-addon-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pr-addon-name { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 2px; }
+    .pr-addon-note { font-size: 12px; color: var(--muted); }
+    .pr-addon-price { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 800; color: var(--dark); letter-spacing: -0.5px; white-space: nowrap; }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; cursor: pointer; background: transparent; font-size: 14.5px; font-weight: 700; color: var(--dark); width: 100%; text-align: left; border: none; font-family: inherit; transition: background .15s; }
+    .faq-q:hover { background: #faf9f7; }
+    .faq-item.open .faq-q { background: #faf9f7; color: var(--accent); }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .25s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); stroke: var(--accent); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner { padding: 0 24px 20px; font-size: 14px; color: var(--muted); line-height: 1.72; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── CURSOR ── */
+    * { cursor: none !important; }
+    #cursor-ring { position: fixed; top: 0; left: 0; z-index: 99999; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--accent); pointer-events: none; transform: translate(-50%, -50%); transition: width 0.25s, height 0.25s, border-color 0.25s, opacity 0.25s; opacity: 0.7; will-change: transform; }
+    #cursor-dot { position: fixed; top: 0; left: 0; z-index: 100000; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); pointer-events: none; transform: translate(-50%, -50%); transition: opacity 0.2s, width 0.2s, height 0.2s; will-change: transform; }
+    body.cursor-hover #cursor-ring { width: 52px; height: 52px; opacity: 0.5; }
+    body.cursor-hover #cursor-dot  { width: 8px; height: 8px; }
+    body.cursor-click #cursor-ring { width: 28px; height: 28px; opacity: 1; }
+    body.cursor-click #cursor-dot  { width: 4px; height: 4px; }
+  </style>
+</head>
+<body>
+
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo">
+    <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="has-dropdown">
+      <a href="#">
+        Services
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="svc-dropdown">
+        <div class="svc-dropdown-grid">
+          <a href="service-fractional-cfo.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+            <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+          </a>
+          <a href="service-tax-preparation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+            <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+          </a>
+          <a href="service-bookkeeping.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+            <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+          </a>
+          <a href="service-cross-border-tax.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+            <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+          </a>
+          <a href="service-entity-formation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+            <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+          </a>
+          <a href="service-financial-advisory.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+          </a>
+        </div>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="#">
+        Industries
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="ind-dropdown">
+        <div class="ind-items-grid">
+          <a href="industry-startups.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+            <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+          </a>
+          <a href="industry-professional-services.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+            <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+            <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+            <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+          </a>
+          <a href="industry-franchise.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+          </a>
+        </div>
+        <div class="ind-promo">
+          <div class="ind-promo-eyebrow">Free Consultation</div>
+          <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+          <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+          <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="how-we-work.html">How We Work</a></li>
+    <li><a href="pricing.html" class="nav-active">Pricing</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Log In</a>
+    <a href="#" class="btn-cta">Free Consultation</a>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section class="pr-hero">
+  <div class="pr-hero-inner">
+    <div class="pr-hero-eyebrow">Transparent Pricing</div>
+    <h1 class="pr-hero-h1">Transparent Pricing for<br><em>Every Stage</em> of Your Business</h1>
+    <p class="pr-hero-sub">We believe you should know what you are investing before you commit. Our service tiers are structured around the most common combinations of services — but every engagement is customized to your situation.</p>
+    <div class="pr-toggle-row">
+      <div class="pr-toggle-group">
+        <button class="pr-toggle-opt active" onclick="setBilling(false)">Monthly</button>
+        <button class="pr-toggle-opt" onclick="setBilling(true)">Annual</button>
+      </div>
+      <span class="pr-save-pill" id="savePill">Save 15%</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- PRICING CARDS -->
+<section class="pr-cards-section">
+  <div class="pr-cards-grid">
+
+    <!-- ESSENTIALS -->
+    <div class="pr-card">
+      <div class="pr-plan-name">Essentials</div>
+      <div class="pr-plan-tagline">For businesses getting their financial foundation right</div>
+      <div class="pr-price-wrap">
+        <span class="pr-price-sym">$</span>
+        <span class="pr-price-num" data-plan="essentials" data-monthly="799" data-annual="679">799</span>
+        <span class="pr-price-per">/month</span>
+      </div>
+      <div class="pr-annual-note" data-plan="essentials">Billed monthly</div>
+      <div class="pr-best-for">Early-stage businesses and solopreneurs who need clean books and annual tax preparation handled properly from day one.</div>
+      <a href="#" class="pr-cta-btn">
+        Get Started
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <hr class="pr-divider">
+      <div class="pr-features-label">What's included</div>
+      <ul class="pr-features">
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Monthly bookkeeping in QuickBooks Online, Xero, or Zoho Books</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Bank and credit card reconciliation, every month</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Monthly financial statements — P&amp;L, balance sheet</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Annual business tax return (S-Corp, partnership, or individual)</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Quarterly estimated tax payment calculations</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Secure client portal access</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Monthly email summary of financial highlights</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- GROWTH (FEATURED) -->
+    <div class="pr-card pr-card-featured">
+      <div class="pr-popular-badge">Most Popular</div>
+      <div class="pr-plan-name">Growth</div>
+      <div class="pr-plan-tagline">For businesses scaling their operations and financial oversight</div>
+      <div class="pr-price-wrap">
+        <span class="pr-price-sym">$</span>
+        <span class="pr-price-num" data-plan="growth" data-monthly="1799" data-annual="1529">1,799</span>
+        <span class="pr-price-per">/month</span>
+      </div>
+      <div class="pr-annual-note" data-plan="growth">Billed monthly</div>
+      <div class="pr-best-for">Growing businesses that need integrated bookkeeping, tax planning, and financial advisory — and want a single team managing all three.</div>
+      <a href="#" class="pr-cta-btn">
+        Get Started
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <hr class="pr-divider">
+      <div class="pr-features-label">Everything in Essentials, plus:</div>
+      <ul class="pr-features">
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Fractional CFO advisory — monthly financial review call with dedicated advisor</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Annual budget and monthly budget-vs-actual variance reporting</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Cash flow statement and 90-day forecast, updated monthly</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Year-round tax planning — proactive advisory, not just at filing</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">KPI dashboard — tracking 5–10 key metrics specific to your business</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Accounts payable and receivable management</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Priority same-day response to urgent questions</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- SCALE -->
+    <div class="pr-card">
+      <div class="pr-plan-name">Scale</div>
+      <div class="pr-plan-tagline">For businesses that need full financial leadership</div>
+      <div class="pr-price-wrap">
+        <span class="pr-price-sym">$</span>
+        <span class="pr-price-num" data-plan="scale" data-monthly="3499" data-annual="2974">3,499</span>
+        <span class="pr-price-per">/month</span>
+      </div>
+      <div class="pr-annual-note" data-plan="scale">Billed monthly · Custom engagements available</div>
+      <div class="pr-best-for">Businesses with complex operations, multiple entities, international transactions, or preparing for investment or acquisition.</div>
+      <a href="#" class="pr-cta-btn">
+        Schedule a Call
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <hr class="pr-divider">
+      <div class="pr-features-label">Everything in Growth, plus:</div>
+      <ul class="pr-features">
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Full fractional CFO — bi-weekly calls and comprehensive monthly package</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Multi-entity bookkeeping and consolidated reporting</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Cross-border tax compliance — FBAR, Form 5471, foreign tax credits, treaty planning</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Investor-readiness package — financial models and projections for fundraising</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Scenario modeling, growth analysis, and pricing analysis on request</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Board and investor reporting support</span>
+        </li>
+        <li class="pr-feature">
+          <div class="pr-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span class="pr-feature-text">Direct advisor access for ad hoc questions and urgent analysis</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="pr-nudge">
+    <p>Not sure which plan is right for you? <a href="#">Schedule a free 30-minute consultation</a> — we will assess your situation and recommend the right scope.</p>
+  </div>
+</section>
+
+
+<!-- INCLUDED IN EVERY PLAN -->
+<section class="pr-all-section">
+  <div class="pr-all-intro">
+    <div class="section-eyebrow">Every Engagement</div>
+    <h2 class="section-h2">Included in <em>Every Plan</em></h2>
+    <p class="section-body" style="margin-top: 14px; max-width: 520px; margin-left: auto; margin-right: auto;">Regardless of which tier you choose, these commitments are standard across every client engagement.</p>
+  </div>
+  <div class="pr-all-grid">
+    <div class="pr-all-card">
+      <div class="pr-all-icon">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+      <div class="pr-all-title">Dedicated Advisor</div>
+      <div class="pr-all-desc">One point of contact who knows your business. You will never be handed off to a rotating team or an automated inbox.</div>
+    </div>
+    <div class="pr-all-card">
+      <div class="pr-all-icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+      </div>
+      <div class="pr-all-title">Secure Client Portal</div>
+      <div class="pr-all-desc">All your documents, reports, and communications in one secure place — accessible 24/7 from any device.</div>
+    </div>
+    <div class="pr-all-card">
+      <div class="pr-all-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="pr-all-title">On-Time Delivery</div>
+      <div class="pr-all-desc">Monthly deliverables are sent on schedule, every month. No chasing, no delays, no last-minute surprises.</div>
+    </div>
+    <div class="pr-all-card">
+      <div class="pr-all-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+      </div>
+      <div class="pr-all-title">No Long-Term Contracts</div>
+      <div class="pr-all-desc">All engagements are month-to-month with 30 days notice to exit. We earn your business every single month.</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ADD-ON SERVICES -->
+<section class="pr-addons-section">
+  <div class="pr-addons-inner">
+    <div class="pr-addons-left">
+      <div class="section-eyebrow">À La Carte</div>
+      <h2 class="section-h2">Additional Services</h2>
+      <p class="section-body" style="margin-top: 18px;">Available on their own or layered onto any monthly plan. All add-on work is quoted and agreed to in writing before we begin — you always know what is in scope.</p>
+    </div>
+    <div class="pr-addons-list">
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">Entity Formation</div>
+            <div class="pr-addon-note">LLC, S-Corp, C-Corp, or Delaware entity — registered and compliant</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">$650 / entity</div>
+      </div>
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="12" x2="15" y2="12"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">S-Corp Election Filing</div>
+            <div class="pr-addon-note">Form 2553 preparation and timely submission to the IRS</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">$350</div>
+      </div>
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">FBAR Preparation</div>
+            <div class="pr-addon-note">FinCEN 114 filing for foreign bank account reporting requirements</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">$450 / filing</div>
+      </div>
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">Business Valuation</div>
+            <div class="pr-addon-note">Formal valuation for M&amp;A, buyouts, gifting, or shareholder disputes</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">From $2,500</div>
+      </div>
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">Financial Model</div>
+            <div class="pr-addon-note">Three-statement model or custom projection for fundraising or planning</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">From $1,500</div>
+      </div>
+
+      <div class="pr-addon">
+        <div class="pr-addon-left">
+          <div class="pr-addon-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
+          </div>
+          <div>
+            <div class="pr-addon-name">Prior Year Tax Return</div>
+            <div class="pr-addon-note">Catch-up filing for prior years — per year, per entity</div>
+          </div>
+        </div>
+        <div class="pr-addon-price">$750 / year</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-left">
+      <div class="section-eyebrow">Common Questions</div>
+      <h2 class="section-h2">Pricing<br><em>Questions</em></h2>
+      <p class="section-body" style="margin-top: 18px; max-width: 280px;">Everything you need to know about how our engagements are structured and what to expect.</p>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do you require a long-term contract?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">No. All service tiers operate on month-to-month agreements. We ask for 30 days notice to end an engagement so we can properly transition documentation and ensure a clean handoff. We retain clients through results, not contracts.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I change my plan as my business grows?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Plans can be adjusted up or down as your needs change. If you start on the Essentials plan and later need fractional CFO advisory, upgrading is straightforward. All scope changes are documented and agreed to in writing before any adjustment takes effect.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Are there any setup or onboarding fees?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">For most new engagements, there is no additional setup fee — the first month's retainer covers onboarding. If your books require significant cleanup before ongoing service can begin, we will discuss a one-time cleanup fee during your consultation. We are always transparent about what onboarding involves before you commit.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What is not included in the monthly retainer?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">The retainer covers all recurring deliverables defined in your engagement scope. Work outside that scope — such as a prior year tax return, a one-time financial model, entity filings, or advisory for a specific transaction — is quoted separately before we begin. You always know exactly what is in scope and what is not.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA -->
+<div class="cta-dark">
+  <h2>Not Sure Which Plan Is<br><em>Right for You?</em></h2>
+  <p>Schedule a free consultation. We will assess your situation and recommend the right scope — no pressure to take on more than you need.</p>
+  <div class="cta-form">
+    <input type="email" placeholder="Enter your work email">
+    <button>Schedule Free Consultation</button>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="ft-brand-name">Figures Global Advisors</div>
+      <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+        <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+        <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+        <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+        <li><a href="service-entity-formation.html">Entity Formation</a></li>
+        <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="how-we-work.html">How We Work</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">CFO Guides</a></li>
+        <li><a href="#">Tax Calculator</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Free Consultation</a></li>
+        <li><a href="#">info@figuresglobal.com</a></li>
+        <li><a href="#">+91 99846 74658</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+    <div class="ft-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  /* ── BILLING TOGGLE ── */
+  function setBilling(annual) {
+    document.querySelectorAll('.pr-toggle-opt').forEach((btn, i) => btn.classList.toggle('active', annual ? i === 1 : i === 0));
+
+    document.querySelectorAll('.pr-price-num').forEach(el => {
+      const val = annual ? parseInt(el.dataset.annual) : parseInt(el.dataset.monthly);
+      el.textContent = val.toLocaleString();
+    });
+
+    document.querySelectorAll('.pr-annual-note').forEach(el => {
+      const plan = el.dataset.plan;
+      const priceEl = document.querySelector(`.pr-price-num[data-plan="${plan}"]`);
+      const monthly = parseInt(priceEl.dataset.monthly);
+      const annualVal = parseInt(priceEl.dataset.annual);
+      if (annual) {
+        const yearly = (annualVal * 12).toLocaleString();
+        const savings = ((monthly - annualVal) * 12).toLocaleString();
+        el.textContent = plan === 'scale'
+          ? `Billed $${yearly}/year · Save $${savings}/year · Custom available`
+          : `Billed $${yearly}/year · Save $${savings}/year`;
+      } else {
+        el.textContent = plan === 'scale'
+          ? 'Billed monthly · Custom engagements available'
+          : 'Billed monthly';
+      }
+    });
+
+    const pill = document.getElementById('savePill');
+    if (annual) {
+      pill.textContent = '15% Applied ✓';
+      pill.classList.add('applied');
+    } else {
+      pill.textContent = 'Save 15%';
+      pill.classList.remove('applied');
+    }
+  }
+
+  /* ── FAQ ── */
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* ── CUSTOM CURSOR ── */
+  const ring = document.getElementById('cursor-ring');
+  const dot  = document.getElementById('cursor-dot');
+  let mx = -100, my = -100, rx = -100, ry = -100;
+  const LERP = 0.12;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+  });
+  (function animate() {
+    rx += (mx - rx) * LERP; ry += (my - ry) * LERP;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animate);
+  }());
+  const hoverSel = 'a, button, .pr-card, .pr-addon, .pr-all-card';
+  document.addEventListener('mouseover', e => { if (e.target.closest(hoverSel)) document.body.classList.add('cursor-hover'); });
+  document.addEventListener('mouseout',  e => { if (e.target.closest(hoverSel)) document.body.classList.remove('cursor-hover'); });
+  document.addEventListener('mousedown', () => { document.body.classList.add('cursor-click'); document.body.classList.remove('cursor-hover'); });
+  document.addEventListener('mouseup',   () => document.body.classList.remove('cursor-click'));
+  document.addEventListener('mouseleave', () => { ring.style.opacity = '0'; dot.style.opacity = '0'; });
+  document.addEventListener('mouseenter', () => { ring.style.opacity = ''; dot.style.opacity = ''; });
+</script>
+
+</body>
+</html>

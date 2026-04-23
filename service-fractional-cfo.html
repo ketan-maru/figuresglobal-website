@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fractional CFO Services for Small Businesses | Figures Global Advisors</title>
+  <meta name="description" content="Get strategic financial leadership without a full-time hire. Figures Global Advisors provides fractional CFO services — cash flow, budgeting, and investor-readiness. Free consultation.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "Fractional CFO Services",
+        "description": "Strategic financial leadership for small businesses — cash flow management, financial reporting, budgeting, investor-readiness, and tax strategy coordination.",
+        "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+        "areaServed": "US",
+        "url": "https://figuresglobal.com/services/fractional-cfo"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What does a fractional CFO do?", "acceptedAnswer": { "@type": "Answer", "text": "A fractional CFO provides strategic financial leadership on a part-time or project basis. This includes overseeing cash flow management, financial reporting, budgeting, forecasting, investor relations, and tax strategy. Unlike a bookkeeper or accountant who handles compliance, a fractional CFO uses financial data to guide strategic decisions — like when to hire, how to manage growth, or how to prepare for investment." } },
+          { "@type": "Question", "name": "How is a fractional CFO different from an accountant or bookkeeper?", "acceptedAnswer": { "@type": "Answer", "text": "A bookkeeper records transactions. An accountant handles compliance — tax filings, financial statements. A fractional CFO uses all of that data to provide strategic guidance — forecasting, decision support, cash flow management, and business planning." } },
+          { "@type": "Question", "name": "How much does a fractional CFO cost?", "acceptedAnswer": { "@type": "Answer", "text": "Fractional CFO engagements are typically structured as monthly retainers based on the scope of work and hours required. This is significantly more cost-effective than hiring a full-time CFO, whose total compensation can exceed $300,000 per year. Contact us for a custom quote." } },
+          { "@type": "Question", "name": "What size business benefits most from fractional CFO services?", "acceptedAnswer": { "@type": "Answer", "text": "Fractional CFO services are most valuable for businesses with annual revenue between $500K and $10M. We also work with pre-revenue startups preparing for fundraising and established businesses navigating growth, restructuring, or acquisition." } },
+          { "@type": "Question", "name": "Can you work alongside my existing bookkeeper or accountant?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We frequently integrate into existing finance teams, taking on the strategic advisory role while your internal bookkeeper or accountant handles day-to-day transactions." } },
+          { "@type": "Question", "name": "How does the engagement actually work day to day?", "acceptedAnswer": { "@type": "Answer", "text": "You work with a dedicated advisor who provides your monthly financial reporting package, holds regular check-in calls (typically bi-weekly or monthly), and is available for questions between meetings." } },
+          { "@type": "Question", "name": "Do I need to sign a long-term contract?", "acceptedAnswer": { "@type": "Answer", "text": "No. Our fractional CFO engagements operate on month-to-month retainer agreements. We ask for 30 days notice to end an engagement so we can properly transition documentation and reporting." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: 64px; background: var(--dark);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 80px;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600;
+      padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px;
+      transition: color .25s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown {
+      position: absolute; top: calc(100% + 10px); left: 50%;
+      transform: translateX(-50%) translateY(-8px);
+      background: #fff; border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 16px; padding: 12px; width: 600px;
+      opacity: 0; visibility: hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08);
+      pointer-events: none; z-index: 200;
+    }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── SHARED ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; color: var(--dark); }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { font-size: 15.5px; color: var(--muted); line-height: 1.72; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--dark); padding-top: 64px; min-height: 86vh;
+      display: flex; align-items: center;
+      padding-left: 80px; padding-right: 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px); background-size: 24px 24px; opacity: .35; pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -80px; right: -80px; width: 560px; height: 560px; background: radial-gradient(circle, rgba(223,100,61,0.1) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { width: 100%; display: flex; align-items: flex-start; gap: 80px; padding: 80px 0; position: relative; z-index: 2; }
+    .hero-left { flex: 1; min-width: 0; }
+    .hero-right { flex: 1; min-width: 0; display: flex; justify-content: center; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28);
+      color: #f4a07a; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em;
+      padding: 4px 12px; border-radius: 20px; margin-bottom: 28px; width: fit-content;
+    }
+    .hero-h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(34px, 3.8vw, 56px); font-weight: 800; color: #fff; line-height: 1.08; letter-spacing: -1.5px; margin-bottom: 22px; }
+    .hero-h1 em { font-style: normal; color: var(--accent); }
+    .hero-answer { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.75; max-width: 560px; margin-bottom: 36px; }
+    .hero-answer strong { color: rgba(255,255,255,0.75); font-weight: 600; }
+    .btn-hero { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; border: none; font-size: 14px; font-weight: 600; padding: 13px 28px; border-radius: 8px; text-decoration: none; font-family: inherit; transition: background .2s, transform .2s; cursor: none; }
+    .btn-hero:hover { background: var(--accent-h); transform: translateY(-2px); }
+    .btn-hero svg { width: 15px; height: 15px; stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .hero-btn-group { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .btn-hero-secondary { padding: 13px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25); border-radius: 8px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 14px; font-weight: 600; cursor: none; transition: border-color .2s, color .2s; }
+    .btn-hero-secondary:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* Hero right — CFO preview card */
+    .cfo-preview { background: #fff; border-radius: 20px; box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 6px 16px rgba(0,0,0,0.18); padding: 28px; width: 100%; max-width: 480px; }
+    .cfo-preview-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #f0ede9; }
+    .cfo-preview-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+    .cfo-badge { display: inline-flex; align-items: center; gap: 5px; background: rgba(223,100,61,0.1); color: var(--accent); font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 10px; border-radius: 20px; }
+    .cfo-badge::before { content: ''; width: 5px; height: 5px; background: var(--accent); border-radius: 50%; }
+    .cfo-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+    .cfo-kpi { background: #f8f6f3; border-radius: 12px; padding: 16px 14px; }
+    .cfo-kpi-lbl { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 8px; }
+    .cfo-kpi-val { font-size: 26px; font-weight: 800; color: var(--dark); letter-spacing: -1px; line-height: 1; }
+    .cfo-kpi-val.pos { color: #22a06b; }
+    .cfo-kpi-val.warn { color: var(--accent); }
+    .cfo-kpi-sub { font-size: 10.5px; color: var(--muted); margin-top: 4px; font-weight: 500; }
+    .cfo-items { display: flex; flex-direction: column; gap: 8px; }
+    .cfo-item { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: #f8f6f3; border-radius: 10px; }
+    .cfo-item-left { display: flex; align-items: center; gap: 10px; }
+    .cfo-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .cfo-dot.g { background: #22a06b; }
+    .cfo-dot.o { background: var(--accent); }
+    .cfo-dot.b { background: #3b82f6; }
+    .cfo-item-name { font-size: 12px; font-weight: 600; color: var(--dark); }
+    .cfo-status { font-size: 10.5px; font-weight: 600; padding: 2px 8px; border-radius: 6px; }
+    .cfo-status.ready { background: rgba(34,160,107,0.12); color: #22a06b; }
+    .cfo-status.prog  { background: rgba(223,100,61,0.12); color: var(--accent); }
+    .cfo-status.sched { background: rgba(59,130,246,0.12); color: #3b82f6; }
+
+    /* ── CFO CARD ANIMATIONS ── */
+    @keyframes cardIn   { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes metricIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    @keyframes rowIn    { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes dotPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.65); } }
+    .cfo-preview { animation: cardIn 0.55s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+    .cfo-badge::before { animation: dotPulse 2.4s ease-in-out infinite; }
+    .cfo-kpi { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .cfo-kpi:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+    .cfo-kpi:nth-child(1) { animation: metricIn 0.4s ease-out 0.40s both; }
+    .cfo-kpi:nth-child(2) { animation: metricIn 0.4s ease-out 0.53s both; }
+    .cfo-kpi:nth-child(3) { animation: metricIn 0.4s ease-out 0.66s both; }
+    .cfo-kpi:nth-child(4) { animation: metricIn 0.4s ease-out 0.79s both; }
+    .cfo-item { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .cfo-item:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+    .cfo-item:nth-child(1) { animation: rowIn 0.38s ease-out 0.60s both; }
+    .cfo-item:nth-child(2) { animation: rowIn 0.38s ease-out 0.73s both; }
+    .cfo-item:nth-child(3) { animation: rowIn 0.38s ease-out 0.86s both; }
+
+    /* ── PROBLEM ── */
+    .problem-section { background: var(--white); padding: 96px 80px; }
+    .problem-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .cost-card { background: var(--cream); border-radius: 20px; padding: 36px; border: 1px solid var(--border); }
+    .cost-card-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 24px; }
+    .cost-row { display: flex; align-items: center; gap: 16px; padding: 18px 0; }
+    .cost-row + .cost-row { border-top: 1px solid var(--border); }
+    .cost-icon { width: 44px; height: 44px; border-radius: 11px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .cost-icon.exp { background: rgba(239,68,68,0.1); }
+    .cost-icon.aff { background: rgba(34,160,107,0.1); }
+    .cost-icon svg { width: 20px; height: 20px; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .cost-icon.exp svg { stroke: #ef4444; }
+    .cost-icon.aff svg { stroke: #22a06b; }
+    .cost-info { flex: 1; }
+    .cost-name { font-size: 13px; font-weight: 700; color: var(--dark); margin-bottom: 3px; }
+    .cost-detail { font-size: 12px; color: var(--muted); }
+    .cost-amount { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 800; letter-spacing: -0.5px; }
+    .cost-amount.exp { color: #ef4444; }
+    .cost-amount.aff { color: #22a06b; }
+    .cost-note { margin-top: 24px; padding: 16px 20px; background: rgba(34,160,107,0.08); border: 1px solid rgba(34,160,107,0.2); border-radius: 12px; display: flex; align-items: flex-start; gap: 12px; }
+    .cost-note svg { width: 18px; height: 18px; stroke: #22a06b; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; margin-top: 1px; }
+    .cost-note p { font-size: 12.5px; color: #22a06b; font-weight: 600; line-height: 1.5; }
+
+    /* ── INCLUDED ── */
+    .included-section { background: var(--cream); padding: 96px 80px; }
+    .included-intro { margin-bottom: 52px; }
+    .included-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .inc-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px; transition: border-color .25s, box-shadow .25s; }
+    .inc-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .inc-icon { width: 44px; height: 44px; border-radius: 11px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .inc-icon svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .inc-title { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 8px; line-height: 1.3; }
+    .inc-desc { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+    /* ── HOW IT WORKS — INTERACTIVE ── */
+    .how-section { background: var(--cream-dk); padding: 96px 80px; }
+    .how-intro { margin-bottom: 52px; }
+
+    /* Tab row */
+    .how-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-bottom: 4px; position: relative; }
+    .how-tabs::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: var(--border); }
+    .how-tab {
+      padding: 20px 24px 20px 0; cursor: default;
+      border-bottom: 3px solid transparent;
+      position: relative; z-index: 1;
+      transition: border-color .25s;
+    }
+    .how-tab.active { border-bottom-color: var(--accent); }
+    .how-tab-num {
+      display: block; font-family: 'Montserrat', sans-serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 6px;
+      transition: color .25s;
+    }
+    .how-tab.active .how-tab-num { color: var(--accent); }
+    .how-tab-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px; font-weight: 800; color: var(--dark);
+      letter-spacing: -0.3px; line-height: 1.25;
+      transition: color .25s;
+    }
+    .how-tab.active .how-tab-title { color: var(--accent); }
+
+    /* Progress dots */
+    .how-progress { display: flex; align-items: center; gap: 8px; margin-bottom: 32px; }
+    .how-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); transition: background .3s, transform .3s; }
+    .how-dot.active { background: var(--accent); transform: scale(1.3); }
+
+    /* Content panel */
+    .how-panel { display: none; }
+    .how-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--white); border-radius: 20px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.06); }
+
+    .how-panel-left { padding: 52px 48px; }
+    .how-panel-step-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 20px;
+    }
+    .how-panel-step-tag::before { content: ''; width: 20px; height: 2px; background: var(--accent); }
+    .how-panel-title { font-family: 'Montserrat', sans-serif; font-size: clamp(22px, 2.2vw, 30px); font-weight: 800; color: var(--dark); letter-spacing: -0.5px; line-height: 1.2; margin-bottom: 16px; }
+    .how-panel-desc { font-size: 15px; color: var(--muted); line-height: 1.72; margin-bottom: 32px; }
+    .how-panel-covers { margin-bottom: 0; }
+    .how-panel-covers-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 14px; }
+    .how-panel-cover-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .how-panel-cover-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text); line-height: 1.5; font-weight: 500; }
+    .how-panel-cover-item::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 6px; }
+
+    .how-panel-right { background: #faf8f5; padding: 52px 48px; display: flex; flex-direction: column; justify-content: space-between; border-left: 1px solid var(--border); }
+    .how-panel-big-num {
+      font-family: 'Montserrat', sans-serif; font-size: 96px; font-weight: 900;
+      color: rgba(0,0,0,0.04); line-height: 1; letter-spacing: -4px;
+      margin-bottom: 32px; user-select: none;
+    }
+    .how-panel-deliverable { margin-bottom: 24px; }
+    .how-panel-deliv-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 12px; }
+    .how-panel-deliv-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .how-panel-deliv-icon { width: 42px; height: 42px; border-radius: 10px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .how-panel-deliv-icon svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .how-panel-deliv-name { font-size: 14px; font-weight: 700; color: var(--dark); line-height: 1.3; }
+    .how-panel-timing {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(223,100,61,0.08); border: 1px solid rgba(223,100,61,0.18);
+      border-radius: 8px; padding: 10px 16px;
+    }
+    .how-panel-timing svg { width: 14px; height: 14px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .how-panel-timing span { font-size: 12.5px; font-weight: 600; color: var(--accent); }
+
+    /* Outcomes block */
+    .how-panel-outcomes { margin-bottom: 28px; }
+    .how-panel-outcomes-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 14px; }
+    .how-panel-outcome { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+    .how-panel-outcome:last-child { margin-bottom: 0; }
+    .how-panel-outcome-check { width: 20px; height: 20px; border-radius: 50%; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .how-panel-outcome-check svg { width: 10px; height: 10px; stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .how-panel-outcome-text { font-size: 13.5px; color: var(--text); line-height: 1.55; font-weight: 500; }
+
+    /* ── WHO IT'S FOR ── */
+    .who-section { background: var(--white); padding: 96px 80px; }
+    .who-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .who-checks { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .who-check { display: flex; align-items: flex-start; gap: 14px; padding: 18px 20px; background: #faf9f7; border: 1px solid var(--border); border-radius: 12px; transition: border-color .2s, background .2s; }
+    .who-check:hover { border-color: var(--accent); background: #fff; }
+    .who-check-mark { width: 22px; height: 22px; border-radius: 50%; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .who-check-mark svg { width: 11px; height: 11px; stroke: var(--accent); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .who-check-text { font-size: 14px; color: var(--text); line-height: 1.6; font-weight: 500; }
+
+    /* ── RELATED ── */
+    .related-section { background: var(--cream); padding: 96px 80px; }
+    .related-intro { margin-bottom: 48px; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .rel-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 32px; display: flex; flex-direction: column; text-decoration: none; transition: border-color .25s, box-shadow .25s, transform .25s; }
+    .rel-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); transform: translateY(-4px); }
+    .rel-icon { width: 46px; height: 46px; border-radius: 11px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+    .rel-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .rel-name { font-size: 17px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+    .rel-desc { font-size: 13.5px; color: var(--muted); line-height: 1.65; flex: 1; margin-bottom: 20px; }
+    .rel-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--accent); transition: gap .2s; }
+    .rel-link svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .rel-card:hover .rel-link { gap: 10px; }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; cursor: pointer; background: transparent; font-size: 14.5px; font-weight: 700; color: var(--dark); width: 100%; text-align: left; border: none; font-family: inherit; transition: background .15s; }
+    .faq-q:hover { background: #faf9f7; }
+    .faq-item.open .faq-q { background: #faf9f7; color: var(--accent); }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .25s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); stroke: var(--accent); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner { padding: 0 24px 20px; font-size: 14px; color: var(--muted); line-height: 1.72; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── CUSTOM CURSOR ── */
+    * { cursor: none !important; }
+    #cursor-ring { position: fixed; top: 0; left: 0; z-index: 99999; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--accent); pointer-events: none; transform: translate(-50%, -50%); transition: width 0.25s, height 0.25s, border-color 0.25s, opacity 0.25s; opacity: 0.7; will-change: transform; }
+    #cursor-dot { position: fixed; top: 0; left: 0; z-index: 100000; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); pointer-events: none; transform: translate(-50%, -50%); transition: opacity 0.2s, width 0.2s, height 0.2s; will-change: transform; }
+    body.cursor-hover #cursor-ring { width: 52px; height: 52px; opacity: 0.5; }
+    body.cursor-hover #cursor-dot  { width: 8px; height: 8px; }
+    body.cursor-click #cursor-ring { width: 28px; height: 28px; opacity: 1; }
+    body.cursor-click #cursor-dot  { width: 4px; height: 4px; }
+  </style>
+</head>
+<body>
+
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo">
+    <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="has-dropdown">
+      <a href="#" class="nav-active">
+        Services
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="svc-dropdown">
+        <div class="svc-dropdown-grid">
+          <a href="service-fractional-cfo.html" class="svc-drop-item current-page">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+            <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+          </a>
+          <a href="service-tax-preparation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+            <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+          </a>
+          <a href="service-bookkeeping.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+            <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+          </a>
+          <a href="service-cross-border-tax.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+            <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+          </a>
+          <a href="service-entity-formation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+            <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+          </a>
+          <a href="service-financial-advisory.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+          </a>
+        </div>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="#">
+        Industries
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="ind-dropdown">
+        <div class="ind-items-grid">
+          <a href="industry-startups.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+            <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+          </a>
+          <a href="industry-professional-services.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+            <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+            <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+            <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+          </a>
+          <a href="industry-franchise.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+          </a>
+        </div>
+        <div class="ind-promo">
+          <div class="ind-promo-eyebrow">Free Consultation</div>
+          <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+          <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+          <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="how-we-work.html">How We Work</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Log In</a>
+    <a href="#" class="btn-cta">Free Consultation</a>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Fractional CFO Services</div>
+      <h1 class="hero-h1">Financial Leadership<br>Your Business Can <em>Afford</em></h1>
+      <p class="hero-answer">A fractional CFO is a part-time financial executive who provides strategic financial leadership to businesses that need expert guidance but do not require — or cannot yet afford — a full-time CFO. Figures Global Advisors delivers fractional CFO services covering <strong>cash flow management, financial reporting, budgeting, investor-readiness, and tax strategy</strong>, working with clients on a monthly retainer basis.</p>
+      <div class="hero-btn-group">
+        <a href="#" class="btn-hero">
+          Schedule a Free Consultation
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <button class="btn-hero-secondary" onclick="document.querySelector('.included-section').scrollIntoView({behavior:'smooth'})">See What's Included →</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="cfo-preview">
+        <div class="cfo-preview-header">
+          <div class="cfo-preview-title">CFO Monthly Overview — March 2026</div>
+          <div class="cfo-badge">Live</div>
+        </div>
+        <div class="cfo-kpis">
+          <div class="cfo-kpi">
+            <div class="cfo-kpi-lbl">Cash on Hand</div>
+            <div class="cfo-kpi-val pos">$284K</div>
+            <div class="cfo-kpi-sub">↑ 12% vs last month</div>
+          </div>
+          <div class="cfo-kpi">
+            <div class="cfo-kpi-lbl">Net Margin</div>
+            <div class="cfo-kpi-val">18.4%</div>
+            <div class="cfo-kpi-sub">↑ 2.1pts vs budget</div>
+          </div>
+          <div class="cfo-kpi">
+            <div class="cfo-kpi-lbl">Runway</div>
+            <div class="cfo-kpi-val">14 mo</div>
+            <div class="cfo-kpi-sub">13-week forecast</div>
+          </div>
+          <div class="cfo-kpi">
+            <div class="cfo-kpi-lbl">Budget vs Actual</div>
+            <div class="cfo-kpi-val warn">+4.2%</div>
+            <div class="cfo-kpi-sub">Overspend flagged</div>
+          </div>
+        </div>
+        <div class="cfo-items">
+          <div class="cfo-item">
+            <div class="cfo-item-left"><div class="cfo-dot g"></div><div class="cfo-item-name">Monthly Report Package</div></div>
+            <span class="cfo-status ready">Ready</span>
+          </div>
+          <div class="cfo-item">
+            <div class="cfo-item-left"><div class="cfo-dot o"></div><div class="cfo-item-name">Cash Flow Forecast</div></div>
+            <span class="cfo-status prog">In Progress</span>
+          </div>
+          <div class="cfo-item">
+            <div class="cfo-item-left"><div class="cfo-dot b"></div><div class="cfo-item-name">Q1 Strategic Review</div></div>
+            <span class="cfo-status sched">Scheduled</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROBLEM -->
+<section class="problem-section">
+  <div class="problem-inner">
+    <div>
+      <div class="section-eyebrow">The Challenge</div>
+      <h2 class="section-h2">Growing Businesses Need CFO-Level Thinking — <em>Not</em> a $250,000 Salary</h2>
+      <p class="section-body" style="margin-top:24px;">At some point in your business growth, spreadsheets and basic bookkeeping stop being enough. You need someone who can look at your financial data and tell you what it means — not just record what happened, but forecast what is coming and advise on what to do about it.</p>
+      <p class="section-body" style="margin-top:16px;">A full-time CFO brings exactly that expertise. But the fully-loaded cost — salary, benefits, payroll taxes, equity — typically runs $200,000 to $350,000 per year. For most small businesses, that is not feasible until you have scaled significantly.</p>
+      <p class="section-body" style="margin-top:16px;">A fractional CFO gives you everything you actually need — the strategic thinking, the financial oversight, the reporting, and the accountability — at a fraction of the cost.</p>
+    </div>
+    <div>
+      <div class="cost-card">
+        <div class="cost-card-label">Cost Comparison</div>
+        <div class="cost-row">
+          <div class="cost-icon exp">
+            <svg viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div class="cost-info">
+            <div class="cost-name">Full-Time CFO</div>
+            <div class="cost-detail">Salary + benefits + equity</div>
+          </div>
+          <div class="cost-amount exp">$200–350K/yr</div>
+        </div>
+        <div class="cost-row">
+          <div class="cost-icon aff">
+            <svg viewBox="0 0 24 24" stroke="currentColor"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+          </div>
+          <div class="cost-info">
+            <div class="cost-name">Fractional CFO</div>
+            <div class="cost-detail">Monthly retainer, your scope</div>
+          </div>
+          <div class="cost-amount aff">Fraction of that</div>
+        </div>
+        <div class="cost-note">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          <p>Same strategic expertise. Accountable to your results. No long-term commitment required.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- WHAT'S INCLUDED -->
+<section class="included-section">
+  <div class="included-intro">
+    <div class="section-eyebrow">What's Included</div>
+    <h2 class="section-h2">Everything Your Business Needs<br>from a <em>Chief Financial Officer</em></h2>
+  </div>
+  <div class="included-grid">
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+      <div class="inc-title">Monthly Financial Reporting Package</div>
+      <div class="inc-desc">Profit &amp; loss, balance sheet, and cash flow statement with executive commentary — delivered every month.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <div class="inc-title">Cash Flow Management &amp; 13-Week Forecasting</div>
+      <div class="inc-desc">Active cash flow management and a rolling 13-week forecast so you always know what is coming.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+      <div class="inc-title">Budget Development &amp; Variance Analysis</div>
+      <div class="inc-desc">Annual budget built with your goals in mind, with monthly budget-vs-actual tracking and analysis.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+      <div class="inc-title">KPI Dashboard</div>
+      <div class="inc-desc">A custom KPI dashboard tracking the metrics that matter most to your specific business and growth stage.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+      <div class="inc-title">Tax Strategy Coordination</div>
+      <div class="inc-desc">Your CFO advisor works directly with our tax team to keep financial decisions and tax planning fully aligned.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+      <div class="inc-title">Investor &amp; Lender Package Preparation</div>
+      <div class="inc-desc">Pitch-ready financials, financial models, and projections built to meet investor and lender standards.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+      <div class="inc-title">Business Unit Profitability Analysis</div>
+      <div class="inc-desc">Understand which parts of your business are driving margin — and which are consuming it.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+      <div class="inc-title">Ad Hoc Financial Analysis &amp; Decision Support</div>
+      <div class="inc-desc">Scenario modeling, pricing analysis, new opportunity assessment — on demand, when you need it.</div>
+    </div>
+
+    <div class="inc-card">
+      <div class="inc-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <div class="inc-title">Dedicated Advisor &amp; Regular Check-ins</div>
+      <div class="inc-desc">One dedicated advisor, bi-weekly or monthly calls, and availability between meetings for urgent questions.</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="how-section">
+  <div class="how-intro">
+    <div class="section-eyebrow">How It Works</div>
+    <h2 class="section-h2">A Structured Engagement That<br>Delivers Value from <em>Day One</em></h2>
+  </div>
+
+  <!-- Step tabs -->
+  <div class="how-tabs">
+    <div class="how-tab active" onmouseenter="activateStep(0)">
+      <span class="how-tab-num">Step 01</span>
+      <span class="how-tab-title">Discovery &amp; Assessment</span>
+    </div>
+    <div class="how-tab" onmouseenter="activateStep(1)">
+      <span class="how-tab-num">Step 02</span>
+      <span class="how-tab-title">90-Day Financial Roadmap</span>
+    </div>
+    <div class="how-tab" onmouseenter="activateStep(2)">
+      <span class="how-tab-num">Step 03</span>
+      <span class="how-tab-title">Ongoing Monthly Service</span>
+    </div>
+    <div class="how-tab" onmouseenter="activateStep(3)">
+      <span class="how-tab-num">Step 04</span>
+      <span class="how-tab-title">Quarterly Strategic Review</span>
+    </div>
+  </div>
+
+  <!-- Progress dots -->
+  <div class="how-progress" style="margin-top:20px;">
+    <div class="how-dot active" id="dot-0"></div>
+    <div class="how-dot" id="dot-1"></div>
+    <div class="how-dot" id="dot-2"></div>
+    <div class="how-dot" id="dot-3"></div>
+  </div>
+
+  <!-- Content panels -->
+
+  <div class="how-panel active" id="how-panel-0">
+    <div class="how-panel-left">
+      <div class="how-panel-step-tag">Step 01</div>
+      <div class="how-panel-title">Discovery &amp; Assessment</div>
+      <p class="how-panel-desc">We start with a thorough review of your current financial situation — your books, your reporting, your cash flow patterns, and your business goals. This gives us a clear baseline and lets us identify the highest-priority areas to address first.</p>
+      <div class="how-panel-covers">
+        <div class="how-panel-covers-label">What we review</div>
+        <ul class="how-panel-cover-list">
+          <li class="how-panel-cover-item">Current financial statements and bookkeeping quality</li>
+          <li class="how-panel-cover-item">Cash flow patterns and current runway position</li>
+          <li class="how-panel-cover-item">Existing reporting, tools, and KPI tracking</li>
+          <li class="how-panel-cover-item">Business goals and upcoming financial decisions</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how-panel-right">
+      <div class="how-panel-big-num">01</div>
+      <div class="how-panel-outcomes">
+        <div class="how-panel-outcomes-label">By the end of this step</div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">You have a clear picture of exactly where your finances stand today — no guesswork.</div>
+        </div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">We have identified the 3–5 highest-impact areas to address first and aligned on priorities.</div>
+        </div>
+      </div>
+      <div>
+        <div class="how-panel-deliverable">
+          <div class="how-panel-deliv-label">What you receive</div>
+          <div class="how-panel-deliv-card">
+            <div class="how-panel-deliv-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+            <div class="how-panel-deliv-name">Baseline Financial Assessment Report</div>
+          </div>
+        </div>
+        <div class="how-panel-timing">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Completed in Week 1–2</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="how-panel" id="how-panel-1">
+    <div class="how-panel-left">
+      <div class="how-panel-step-tag">Step 02</div>
+      <div class="how-panel-title">90-Day Financial Roadmap</div>
+      <p class="how-panel-desc">In the first engagement month, we deliver a 90-day financial roadmap — a prioritized plan of what we are going to build, fix, and optimize in your financial operations. This keeps the engagement focused and measurable from day one.</p>
+      <div class="how-panel-covers">
+        <div class="how-panel-covers-label">What it covers</div>
+        <ul class="how-panel-cover-list">
+          <li class="how-panel-cover-item">Priority financial reporting gaps and fixes</li>
+          <li class="how-panel-cover-item">Quick wins in cash flow visibility</li>
+          <li class="how-panel-cover-item">KPI framework tailored to your business model</li>
+          <li class="how-panel-cover-item">90-day implementation milestones and owner actions</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how-panel-right">
+      <div class="how-panel-big-num">02</div>
+      <div class="how-panel-outcomes">
+        <div class="how-panel-outcomes-label">By the end of this step</div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">You have a written plan with specific milestones — both sides know what success looks like at 90 days.</div>
+        </div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">The engagement is focused and measurable from day one — no open-ended advisory without accountability.</div>
+        </div>
+      </div>
+      <div>
+        <div class="how-panel-deliverable">
+          <div class="how-panel-deliv-label">What you receive</div>
+          <div class="how-panel-deliv-card">
+            <div class="how-panel-deliv-icon"><svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+            <div class="how-panel-deliv-name">Written 90-Day Financial Roadmap</div>
+          </div>
+        </div>
+        <div class="how-panel-timing">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Delivered end of Month 1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="how-panel" id="how-panel-2">
+    <div class="how-panel-left">
+      <div class="how-panel-step-tag">Step 03</div>
+      <div class="how-panel-title">Ongoing Monthly Service</div>
+      <p class="how-panel-desc">Each month we deliver your financial reporting package, hold a scheduled advisory call to walk through the numbers, flag anything that needs your attention, and track progress against your business goals.</p>
+      <div class="how-panel-covers">
+        <div class="how-panel-covers-label">Monthly deliverables</div>
+        <ul class="how-panel-cover-list">
+          <li class="how-panel-cover-item">Full financial reporting package — P&amp;L, balance sheet, cash flow</li>
+          <li class="how-panel-cover-item">Budget vs. actual variance review with commentary</li>
+          <li class="how-panel-cover-item">13-week cash flow forecast update</li>
+          <li class="how-panel-cover-item">Advisory call — decisions, flags, and forward priorities</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how-panel-right">
+      <div class="how-panel-big-num">03</div>
+      <div class="how-panel-outcomes">
+        <div class="how-panel-outcomes-label">Every month you get</div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">A complete financial picture with zero guesswork — current, accurate, and ready to act on.</div>
+        </div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">Any risks or opportunities flagged before they become problems — proactive, not reactive.</div>
+        </div>
+      </div>
+      <div>
+        <div class="how-panel-deliverable">
+          <div class="how-panel-deliv-label">What you receive</div>
+          <div class="how-panel-deliv-card">
+            <div class="how-panel-deliv-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <div class="how-panel-deliv-name">Monthly Report Package + Advisory Call</div>
+          </div>
+        </div>
+        <div class="how-panel-timing">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Every month, ongoing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="how-panel" id="how-panel-3">
+    <div class="how-panel-left">
+      <div class="how-panel-step-tag">Step 04</div>
+      <div class="how-panel-title">Quarterly Strategic Review</div>
+      <p class="how-panel-desc">Every quarter we step back for a deeper review — comparing results to the budget, updating the forecast, and adjusting the financial strategy to reflect what is happening in your business. You always have an up-to-date view of where you are heading.</p>
+      <div class="how-panel-covers">
+        <div class="how-panel-covers-label">What we cover</div>
+        <ul class="how-panel-cover-list">
+          <li class="how-panel-cover-item">Full-quarter results vs. budget analysis</li>
+          <li class="how-panel-cover-item">Updated 12-month financial forecast</li>
+          <li class="how-panel-cover-item">KPI trend review and target recalibration</li>
+          <li class="how-panel-cover-item">Strategy alignment and priorities for next quarter</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how-panel-right">
+      <div class="how-panel-big-num">04</div>
+      <div class="how-panel-outcomes">
+        <div class="how-panel-outcomes-label">Every quarter you get</div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">An updated forecast reflecting current business reality — not projections from six months ago.</div>
+        </div>
+        <div class="how-panel-outcome">
+          <div class="how-panel-outcome-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="how-panel-outcome-text">A financial strategy calibrated for the next 90 days — so you always make decisions with current data.</div>
+        </div>
+      </div>
+      <div>
+        <div class="how-panel-deliverable">
+          <div class="how-panel-deliv-label">What you receive</div>
+          <div class="how-panel-deliv-card">
+            <div class="how-panel-deliv-icon"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <div class="how-panel-deliv-name">Quarterly Review Presentation &amp; Updated Forecast</div>
+          </div>
+        </div>
+        <div class="how-panel-timing">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Every quarter</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- WHO IT'S FOR -->
+<section class="who-section">
+  <div class="who-inner">
+    <div>
+      <div class="section-eyebrow">Is This Right for You?</div>
+      <h2 class="section-h2">Built for Businesses That Have<br>Outgrown <em>Basic Accounting</em></h2>
+      <p class="section-body" style="margin-top:20px;">Our fractional CFO service is a strong fit if your business is at the stage where financial data needs to drive real decisions — not just report what already happened.</p>
+    </div>
+    <div class="who-checks">
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text">Your business generates between <strong>$500K and $10M in annual revenue</strong> and needs more financial oversight than basic bookkeeping provides.</div>
+      </div>
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text">You are <strong>preparing for a fundraising round</strong> and need investor-ready financial models and reporting.</div>
+      </div>
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text">You are experiencing <strong>rapid growth</strong> and cash flow is becoming harder to predict and manage.</div>
+      </div>
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text">You are considering a <strong>major financial decision</strong> — acquiring a business, taking on significant debt, or expanding into a new market.</div>
+      </div>
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text">You have a bookkeeper but <strong>no one providing strategic financial leadership</strong> and oversight.</div>
+      </div>
+      <div class="who-check">
+        <div class="who-check-mark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="who-check-text"><strong>Tax season reveals surprises</strong> every year because financial and tax planning are not connected throughout the year.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- RELATED SERVICES -->
+<section class="related-section">
+  <div class="related-intro">
+    <div class="section-eyebrow">You Might Also Need</div>
+    <h2 class="section-h2">Services That Work Best<br><em>Alongside</em> Fractional CFO</h2>
+  </div>
+  <div class="related-grid">
+
+    <a href="service-bookkeeping.html" class="rel-card">
+      <div class="rel-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+      <div class="rel-name">Bookkeeping &amp; Accounting</div>
+      <div class="rel-desc">We ensure your books are CFO-ready every month, so your financial reporting is built on accurate, timely data.</div>
+      <div class="rel-link">Learn More <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="service-tax-preparation.html" class="rel-card">
+      <div class="rel-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+      <div class="rel-name">Tax Preparation &amp; Planning</div>
+      <div class="rel-desc">Your CFO advisor works directly with our tax team so financial decisions and tax strategy are always aligned — no year-end surprises.</div>
+      <div class="rel-link">Learn More <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="service-financial-advisory.html" class="rel-card">
+      <div class="rel-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+      <div class="rel-name">Financial Advisory</div>
+      <div class="rel-desc">For businesses facing a valuation, acquisition, or major strategic decision — our advisory team supports alongside the fractional CFO engagement.</div>
+      <div class="rel-link">Learn More <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-left">
+      <div class="section-eyebrow">Common Questions</div>
+      <h2 class="section-h2">Fractional CFO<br><em>FAQ</em></h2>
+      <p class="section-body" style="margin-top:18px; max-width:300px;">Everything you need to know before starting a fractional CFO engagement.</p>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What does a fractional CFO do?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">A fractional CFO provides strategic financial leadership on a part-time or project basis. This includes overseeing cash flow management, financial reporting, budgeting, forecasting, investor relations, and tax strategy. Unlike a bookkeeper or accountant who handles compliance, a fractional CFO uses financial data to guide strategic decisions — like when to hire, how to manage growth, or how to prepare for investment.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How is a fractional CFO different from an accountant or bookkeeper?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">A bookkeeper records transactions. An accountant handles compliance — tax filings, financial statements. A fractional CFO uses all of that data to provide strategic guidance — forecasting, decision support, cash flow management, and business planning. Our fractional CFO service is designed to work alongside your existing accounting function or bundled with our bookkeeping service for a fully integrated solution.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How much does a fractional CFO cost?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Fractional CFO engagements are typically structured as monthly retainers based on the scope of work and hours required. This is significantly more cost-effective than hiring a full-time CFO, whose total compensation can exceed $300,000 per year. Contact us for a custom quote based on your specific business needs.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What size business benefits most from fractional CFO services?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Fractional CFO services are most valuable for businesses with annual revenue between $500K and $10M that need sophisticated financial oversight but are not yet at the stage where a full-time CFO salary makes financial sense. We also work with pre-revenue startups preparing for fundraising rounds and with established businesses navigating growth, restructuring, or acquisition.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can you work alongside my existing bookkeeper or accountant?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. We frequently integrate into existing finance teams, taking on the strategic advisory role while your internal bookkeeper or accountant handles day-to-day transactions. We can also provide a fully integrated service covering both bookkeeping and fractional CFO advisory if you prefer to consolidate under one provider.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How does the engagement actually work day to day?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">You work with a dedicated advisor who provides your monthly financial reporting package, holds regular check-in calls (typically bi-weekly or monthly), and is available for questions between meetings. All document sharing, reporting, and communication happens through a secure digital portal. We are also reachable by email and phone for time-sensitive questions.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do I need to sign a long-term contract?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">No. Our fractional CFO engagements operate on month-to-month retainer agreements. We ask for 30 days notice to end an engagement so we can properly transition documentation and reporting. We have retained clients for years — not because of contracts, but because of the value we deliver.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ── CTA ── -->
+<div class="cta-dark">
+  <h2>Ready to Add <em>CFO-Level</em> Thinking<br>to Your Business?</h2>
+  <p>Your first consultation is free. 30 minutes, no obligation, no sales pressure.</p>
+  <div class="cta-form">
+    <input type="email" placeholder="Enter your work email">
+    <button>Schedule Free Consultation</button>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="ft-brand-name">Figures Global Advisors</div>
+      <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+        <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+        <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+        <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+        <li><a href="service-entity-formation.html">Entity Formation</a></li>
+        <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">Our Approach</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">CFO Guides</a></li>
+        <li><a href="#">Tax Calculator</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Free Consultation</a></li>
+        <li><a href="#">info@figuresglobal.com</a></li>
+        <li><a href="#">+91 99846 74658</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+    <div class="ft-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ── HOW IT WORKS STEPS ── */
+  function activateStep(i) {
+    document.querySelectorAll('.how-tab').forEach((t, idx) => t.classList.toggle('active', idx === i));
+    document.querySelectorAll('.how-panel').forEach((p, idx) => p.classList.toggle('active', idx === i));
+    document.querySelectorAll('.how-dot').forEach((d, idx) => d.classList.toggle('active', idx === i));
+  }
+
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  const ring = document.getElementById('cursor-ring');
+  const dot  = document.getElementById('cursor-dot');
+  let mx = -100, my = -100, rx = -100, ry = -100;
+  const LERP = 0.12;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+  });
+  (function animate() {
+    rx += (mx - rx) * LERP; ry += (my - ry) * LERP;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animate);
+  }());
+  const hoverSel = 'a, button, .inc-card, .who-check, .rel-card';
+  document.addEventListener('mouseover', e => { if (e.target.closest(hoverSel)) document.body.classList.add('cursor-hover'); });
+  document.addEventListener('mouseout',  e => { if (e.target.closest(hoverSel)) document.body.classList.remove('cursor-hover'); });
+  document.addEventListener('mousedown', () => { document.body.classList.add('cursor-click'); document.body.classList.remove('cursor-hover'); });
+  document.addEventListener('mouseup',   () => document.body.classList.remove('cursor-click'));
+  document.addEventListener('mouseleave', () => { ring.style.opacity = '0'; dot.style.opacity = '0'; });
+  document.addEventListener('mouseenter', () => { ring.style.opacity = ''; dot.style.opacity = ''; });
+</script>
+
+</body>
+</html>

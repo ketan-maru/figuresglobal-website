@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Advisory &amp; Strategic Planning Services | Figures Global Advisors</title>
+  <meta name="description" content="Business valuations, M&A financial support, financial modeling, and strategic planning for key business decisions. Expert financial advisory for growing US businesses.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "Financial Advisory & Strategic Planning Services",
+        "description": "Business valuations, M&A financial due diligence and modeling, growth strategy financial analysis, investor-readiness preparation, scenario and sensitivity analysis, and financial restructuring advisory.",
+        "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+        "areaServed": "US",
+        "url": "https://figuresglobal.com/services/financial-advisory"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How is a business valuation used?", "acceptedAnswer": { "@type": "Answer", "text": "A business valuation quantifies the fair market value of a business using accepted financial methodologies. Valuations are used in sale and acquisition transactions, partner buy-out agreements, gift and estate tax planning, ESOP transactions, and litigation support. The methodology used depends on the purpose and the business type — we select and apply the most appropriate approach for your situation." } },
+          { "@type": "Question", "name": "What is involved in financial due diligence when acquiring a business?", "acceptedAnswer": { "@type": "Answer", "text": "Financial due diligence involves an independent review of the target business's historical financial statements to verify accuracy, identify quality of earnings issues, normalize EBITDA for deal analysis, review working capital trends, and flag any tax, legal, or financial exposures. The goal is to validate that the business performs the way the seller's representations suggest — and to surface any issues that should affect price or deal structure." } },
+          { "@type": "Question", "name": "How long does it take to build a financial model?", "acceptedAnswer": { "@type": "Answer", "text": "A standard three-statement financial model with base, upside, and downside scenarios typically takes one to three weeks depending on complexity and the availability of historical data. More complex models may take longer. We always start with a scope discussion so you have a clear timeline before we begin." } },
+          { "@type": "Question", "name": "What does investor-ready mean for financial statements?", "acceptedAnswer": { "@type": "Answer", "text": "Investor-ready financials are accurate, clearly formatted, consistently prepared, and supported by clearly articulated assumptions. Investors and their advisors review hundreds of financial packages and immediately flag issues like inconsistent accounting periods, unexplained fluctuations, missing EBITDA reconciliations, or projections without documented assumptions. We review and reformat your financials to meet the standards investors expect." } },
+          { "@type": "Question", "name": "Can you help with the financial aspects of selling my business?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. For business owners preparing for a sale, we help with preparing normalized financial statements, building a financial model that supports your asking price, calculating the after-tax proceeds from various deal structures, and advising on deal structure from a tax optimization perspective. We can also support due diligence requests from buyers." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; cursor: none; }
+
+    /* ── CURSOR ── */
+    #cursor-ring { position: fixed; width: 36px; height: 36px; border: 2px solid var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); transition: width .2s, height .2s, opacity .2s; z-index: 9999; }
+    #cursor-dot  { position: fixed; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); z-index: 9999; }
+
+    /* ── NAVBAR ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: 64px; background: var(--dark); border-bottom: 1px solid rgba(255,255,255,0.07); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px; transition: color .25s; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 600px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: none; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: none; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── SHARED ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; color: var(--dark); }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { font-size: 15.5px; color: var(--muted); line-height: 1.72; }
+
+    /* ── HERO ── */
+    .hero { background: var(--dark); padding-top: 64px; min-height: 86vh; display: flex; align-items: center; padding-left: 80px; padding-right: 80px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px); background-size: 24px 24px; opacity: .35; pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -80px; right: -80px; width: 560px; height: 560px; background: radial-gradient(circle, rgba(223,100,61,0.1) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; padding: 80px 0; position: relative; z-index: 2; }
+    .hero-left { min-width: 0; }
+    .hero-right { min-width: 0; display: flex; justify-content: flex-end; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: #f4a07a; background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28); padding: 6px 14px; border-radius: 99px; margin-bottom: 24px; }
+    .hero h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(32px, 3.6vw, 52px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; color: #fff; margin-bottom: 20px; }
+    .hero h1 em { color: var(--accent); font-style: normal; }
+    .hero-body { font-size: 16px; color: rgba(255,255,255,0.65); line-height: 1.72; max-width: 520px; margin-bottom: 36px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-btn-primary { background: var(--accent); color: #fff; border: none; font-size: 14px; font-weight: 700; padding: 14px 28px; border-radius: 10px; cursor: none; font-family: inherit; transition: background .2s; }
+    .hero-btn-primary:hover { background: var(--accent-h); }
+    .hero-btn-secondary { padding: 14px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25); border-radius: 10px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 14px; font-weight: 600; cursor: none; transition: border-color .2s, color .2s; }
+    .hero-btn-secondary:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* ── FA HERO CARD ── */
+    .fa-card { background: #fff; border-radius: 20px; box-shadow: 0 20px 56px rgba(0,0,0,0.36), 0 4px 12px rgba(0,0,0,0.16); padding: 28px; width: 100%; }
+    .fac-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; }
+    .fac-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+    .fac-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; color: var(--accent); background: rgba(223,100,61,0.1); border-radius: 99px; padding: 3px 10px; }
+    .fac-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    .fac-title { font-size: 20px; font-weight: 800; color: var(--dark); margin-bottom: 20px; }
+    .fac-divider { height: 1px; background: var(--border); margin-bottom: 16px; }
+    .fac-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+    .fac-metric { background: var(--cream); border-radius: 12px; padding: 14px 16px; }
+    .fac-metric-label { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
+    .fac-metric-val { font-size: 18px; font-weight: 800; color: var(--dark); line-height: 1; }
+    .fac-metric-val.green { color: #22c55e; }
+    .fac-metric-val.orange { color: var(--accent); }
+    .fac-metric-sub { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    .fac-divider2 { height: 1px; background: var(--border); margin-bottom: 14px; }
+    .fac-steps { display: flex; flex-direction: column; gap: 8px; }
+    .fac-step { display: flex; align-items: center; justify-content: space-between; padding: 9px 12px; background: var(--cream); border-radius: 10px; }
+    .fac-step-left { display: flex; align-items: center; gap: 10px; }
+    .fac-check { width: 20px; height: 20px; border-radius: 50%; background: rgba(34,197,94,0.15); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .fac-check svg { width: 11px; height: 11px; stroke: #22c55e; stroke-width: 2.5; fill: none; }
+    .fac-check.pending { background: rgba(223,100,61,0.1); }
+    .fac-check.pending svg { stroke: var(--accent); }
+    .fac-step-name { font-size: 12.5px; font-weight: 700; color: var(--dark); }
+    .fac-step-status { font-size: 11px; font-weight: 700; color: #22c55e; }
+    .fac-step-status.orange { color: var(--accent); }
+
+    /* ── FA CARD ANIMATIONS ── */
+    @keyframes cardIn   { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes metricIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    @keyframes rowIn    { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes dotPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.65); } }
+    .fa-card { animation: cardIn 0.55s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+    .fac-badge::before { animation: dotPulse 2.4s ease-in-out infinite; }
+    .fac-metric { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .fac-metric:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.07); }
+    .fac-metric:nth-child(1) { animation: metricIn 0.4s ease-out 0.38s both; }
+    .fac-metric:nth-child(2) { animation: metricIn 0.4s ease-out 0.51s both; }
+    .fac-metric:nth-child(3) { animation: metricIn 0.4s ease-out 0.64s both; }
+    .fac-metric:nth-child(4) { animation: metricIn 0.4s ease-out 0.77s both; }
+    .fac-step { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .fac-step:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.07); }
+    .fac-step:nth-child(1) { animation: rowIn 0.38s ease-out 0.65s both; }
+    .fac-step:nth-child(2) { animation: rowIn 0.38s ease-out 0.78s both; }
+    .fac-step:nth-child(3) { animation: rowIn 0.38s ease-out 0.91s both; }
+
+    /* ── LOGOS STRIP ── */
+    .logos { background: var(--cream-dk); border-top: 1px solid rgba(0,0,0,0.07); border-bottom: 1px solid rgba(0,0,0,0.07); padding: 16px 0; overflow: hidden; }
+    .logos-ttl { text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(0,0,0,0.38); margin-bottom: 10px; }
+    .logos-mask { overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .logos-row { display: flex; align-items: center; width: max-content; animation: ticker 26s linear infinite; }
+    .logos-row:hover { animation-play-state: paused; }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: -0.2px; color: rgba(0,0,0,0.52); padding: 4px 20px; white-space: nowrap; flex-shrink: 0; position: relative; transition: color 0.2s; }
+    .brand:hover { color: var(--accent); }
+    .brand + .brand::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 1px; height: 14px; background: rgba(0,0,0,0.15); }
+
+    /* ── WHEN YOU NEED THIS ── */
+    .fa-when { background: var(--white); padding: 96px 80px; }
+    .fa-when-header { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+    .fa-triggers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .fa-trigger { display: flex; gap: 16px; align-items: flex-start; padding: 20px; background: var(--cream); border-radius: 14px; border: 1px solid var(--border); }
+    .fa-trigger-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .fa-trigger-icon svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fa-trigger-title { font-size: 14px; font-weight: 700; color: var(--dark); line-height: 1.4; margin-bottom: 4px; }
+    .fa-trigger-body { font-size: 13px; font-weight: 400; color: var(--muted); line-height: 1.6; }
+
+    /* ── SERVICES DETAIL ── */
+    .fa-services { background: var(--cream); padding: 96px 80px; }
+    .fa-services-header { text-align: center; max-width: 620px; margin: 0 auto 56px; }
+    .fa-svc-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+    .fa-svc-card { grid-column: span 2; background: var(--white); border-radius: 16px; padding: 28px; border: 1px solid var(--border); }
+    .fa-svc-card:nth-child(4) { grid-column: 2 / span 2; }
+    .fa-svc-card:nth-child(5) { grid-column: 4 / span 2; }
+    .fa-svc-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .fa-svc-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fa-svc-card h4 { font-size: 15px; font-weight: 800; color: var(--dark); margin-bottom: 10px; line-height: 1.3; }
+    .fa-svc-card p { font-size: 13px; color: var(--muted); line-height: 1.68; }
+
+    /* ── RELATED ── */
+    .related { background: var(--white); padding: 96px 80px; }
+    .related-header { text-align: center; margin-bottom: 48px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 820px; margin: 0 auto; }
+    .related-card { background: var(--cream); border-radius: 16px; padding: 28px; border: 1px solid var(--border); text-decoration: none; transition: box-shadow .2s, transform .2s; display: block; }
+    .related-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.1); transform: translateY(-2px); }
+    .rc-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(223,100,61,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .rc-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .related-card h3 { font-size: 15px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+    .related-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .rc-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
+    .rc-link svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--cream); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q { width: 100%; background: none; border: none; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: inherit; font-size: 15px; font-weight: 700; color: var(--dark); cursor: none; text-align: left; }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2.5; fill: none; flex-shrink: 0; transition: transform .25s; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .25s ease; }
+    .faq-item.open .faq-a { grid-template-rows: 1fr; }
+    .faq-a-inner { overflow: hidden; padding: 0 24px 0 0; font-size: 14px; color: var(--muted); line-height: 1.72; }
+    .faq-item.open .faq-a-inner { padding-bottom: 20px; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: none; font-family: inherit; white-space: nowrap; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ── Navbar ── -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-active">
+          Services
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="svc-dropdown">
+          <div class="svc-dropdown-grid">
+            <a href="service-fractional-cfo.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+              <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+            </a>
+            <a href="service-tax-preparation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+              <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+            </a>
+            <a href="service-bookkeeping.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+              <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+            </a>
+            <a href="service-cross-border-tax.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+            </a>
+            <a href="service-entity-formation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+              <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+            </a>
+            <a href="service-financial-advisory.html" class="svc-drop-item current-page">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+              <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+            </a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">
+          Industries
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="ind-dropdown">
+          <div class="ind-items-grid">
+            <a href="industry-startups.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+              <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+              <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+            </a>
+            <a href="industry-professional-services.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+              <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+              <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+              <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+              <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+              <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+            </a>
+            <a href="industry-franchise.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+              <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+            </a>
+          </div>
+          <div class="ind-promo">
+            <div class="ind-promo-eyebrow">Free Consultation</div>
+            <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+            <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+            <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="how-we-work.html">How We Work</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn-ghost">Log In</a>
+      <a href="#" class="btn-cta">Free Consultation</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Financial Advisory &amp; Strategic Planning
+        </div>
+        <h1>Major Decisions Deserve<br><em>Expert Analysis</em></h1>
+        <p class="hero-body">Whether you are buying a business, preparing for investment, planning an exit, or evaluating a significant strategic move — we provide the financial modeling, analysis, and advisory support to make informed decisions with confidence.</p>
+        <div class="hero-actions">
+          <button class="hero-btn-primary">Schedule a Free Consultation</button>
+          <button class="hero-btn-secondary" onclick="document.querySelector('.fa-services').scrollIntoView({behavior:'smooth'})">See Our Services →</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="fa-card">
+          <div class="fac-header">
+            <div>
+              <div class="fac-label">M&amp;A Due Diligence</div>
+              <div class="fac-title">TechVentures Inc. — Acquisition</div>
+            </div>
+            <div class="fac-badge">In Review</div>
+          </div>
+          <div class="fac-divider"></div>
+          <div class="fac-metrics">
+            <div class="fac-metric">
+              <div class="fac-metric-label">Enterprise Value</div>
+              <div class="fac-metric-val">$4.2M</div>
+              <div class="fac-metric-sub">DCF + Comps</div>
+            </div>
+            <div class="fac-metric">
+              <div class="fac-metric-label">EBITDA Multiple</div>
+              <div class="fac-metric-val">6.1×</div>
+              <div class="fac-metric-sub">Normalized</div>
+            </div>
+            <div class="fac-metric">
+              <div class="fac-metric-label">Deal Type</div>
+              <div class="fac-metric-val orange">Asset Sale</div>
+              <div class="fac-metric-sub">Tax-preferred structure</div>
+            </div>
+            <div class="fac-metric">
+              <div class="fac-metric-label">After-Tax Proceeds</div>
+              <div class="fac-metric-val green" id="fa-proceeds">~$3.6M</div>
+              <div class="fac-metric-sub">Seller, net of tax</div>
+            </div>
+          </div>
+          <div class="fac-divider2"></div>
+          <div class="fac-steps">
+            <div class="fac-step">
+              <div class="fac-step-left">
+                <div class="fac-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div class="fac-step-name">Quality of Earnings Review</div>
+              </div>
+              <div class="fac-step-status">Complete</div>
+            </div>
+            <div class="fac-step">
+              <div class="fac-step-left">
+                <div class="fac-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div class="fac-step-name">Three-Statement Financial Model</div>
+              </div>
+              <div class="fac-step-status">Complete</div>
+            </div>
+            <div class="fac-step">
+              <div class="fac-step-left">
+                <div class="fac-check pending"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div class="fac-step-name">Deal Structure Analysis</div>
+              </div>
+              <div class="fac-step-status orange">In Progress</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Logos Strip ── -->
+  <div class="logos">
+    <p class="logos-ttl">Financial advisory services we provide</p>
+    <div class="logos-mask">
+      <div class="logos-row">
+        <span class="brand">Business Valuation</span>
+        <span class="brand">M&amp;A Due Diligence</span>
+        <span class="brand">Financial Modeling</span>
+        <span class="brand">Investor Readiness</span>
+        <span class="brand">Deal Structuring</span>
+        <span class="brand">Exit Planning</span>
+        <span class="brand">Growth Strategy</span>
+        <span class="brand">Scenario Analysis</span>
+        <span class="brand">EBITDA Normalization</span>
+        <span class="brand">Sensitivity Analysis</span>
+        <span class="brand">Business Valuation</span>
+        <span class="brand">M&amp;A Due Diligence</span>
+        <span class="brand">Financial Modeling</span>
+        <span class="brand">Investor Readiness</span>
+        <span class="brand">Deal Structuring</span>
+        <span class="brand">Exit Planning</span>
+        <span class="brand">Growth Strategy</span>
+        <span class="brand">Scenario Analysis</span>
+        <span class="brand">EBITDA Normalization</span>
+        <span class="brand">Sensitivity Analysis</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── When You Need This ── -->
+  <section class="fa-when">
+    <div class="fa-when-header">
+      <div class="section-eyebrow">When You Need This</div>
+      <h2 class="section-h2">When Does a Business Need<br><em>Financial Advisory?</em></h2>
+      <p class="section-body" style="margin-top:16px">Some financial decisions are too important — and too complex — to make without dedicated analysis. If any of the following apply, financial advisory support can make the difference between a good outcome and a costly mistake.</p>
+    </div>
+    <div class="fa-triggers">
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Acquiring Another Business</div>
+          <div class="fa-trigger-body">You need independent financial due diligence and valuation before committing to a purchase price or deal structure.</div>
+        </div>
+      </div>
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Preparing to Sell Your Business</div>
+          <div class="fa-trigger-body">You need a realistic valuation and clean financial presentation to support your asking price and attract serious buyers.</div>
+        </div>
+      </div>
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Seeking Investment or a Bank Loan</div>
+          <div class="fa-trigger-body">Investors and lenders require investor-ready financial models and projections — built to professional standards, not cobbled together in a spreadsheet.</div>
+        </div>
+      </div>
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Evaluating a Major Strategic Move</div>
+          <div class="fa-trigger-body">A new market, product launch, pricing change, or significant hire needs financial modeling to understand the real impact before you commit.</div>
+        </div>
+      </div>
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Growing Faster Than Your Infrastructure</div>
+          <div class="fa-trigger-body">You need a restructuring plan to scale financial operations, reporting, and controls without losing visibility into the business.</div>
+        </div>
+      </div>
+      <div class="fa-trigger">
+        <div class="fa-trigger-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+        <div>
+          <div class="fa-trigger-title">Facing a Significant Tax Event</div>
+          <div class="fa-trigger-body">Asset sales, business restructurings, and inheritances carry major tax implications that require financial planning before the transaction closes.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services Detail ── -->
+  <section class="fa-services">
+    <div class="fa-services-header">
+      <div class="section-eyebrow">What We Do</div>
+      <h2 class="section-h2">Our Financial<br><em>Advisory Services</em></h2>
+    </div>
+    <div class="fa-svc-grid">
+
+      <div class="fa-svc-card">
+        <div class="fa-svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+        <h4>Business Valuations</h4>
+        <p>We prepare business valuations using recognized methodologies — discounted cash flow analysis, market comparables, and asset-based approaches. Valuations are prepared for sale transactions, partner buy-outs, gift and estate tax planning, ESOP transactions, and business planning purposes. We provide a clear, defensible valuation report that explains the methodology and assumptions used.</p>
+      </div>
+
+      <div class="fa-svc-card">
+        <div class="fa-svc-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <h4>M&amp;A Financial Support</h4>
+        <p>For businesses acquiring or being acquired, we provide financial due diligence — reviewing historical financials, identifying quality of earnings issues, normalizing EBITDA, modeling working capital requirements, and flagging tax exposures. For sellers, we prepare CIM financial sections, management presentation support, and deal structuring advice from a tax perspective.</p>
+      </div>
+
+      <div class="fa-svc-card">
+        <div class="fa-svc-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h4>Financial Modeling &amp; Projections</h4>
+        <p>We build three-statement financial models (income statement, balance sheet, and cash flow statement) that project your business performance under multiple scenarios. Models are built for fundraising presentations, bank loan packages, internal strategic planning, and board reporting — plus operational models for specific decisions like new product ROI or hire-vs-outsource comparisons.</p>
+      </div>
+
+      <div class="fa-svc-card">
+        <div class="fa-svc-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <h4>Investor-Readiness Preparation</h4>
+        <p>For businesses preparing to raise capital, we review and reformat your historical financials for investor presentation, build the financial model and projections that support your raise, stress-test your assumptions, and prepare the financial narrative that supports your investor pitch. We have helped businesses prepare for seed, Series A, and growth equity raises.</p>
+      </div>
+
+      <div class="fa-svc-card">
+        <div class="fa-svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h4>Growth Strategy Financial Analysis</h4>
+        <p>When you are evaluating a strategic decision — entering a new market, launching a new product line, restructuring pricing, or making a significant hire — we build the financial model that quantifies it. Scenario analysis, break-even analysis, contribution margin modeling, and payback period calculations give you a clear financial picture before you commit.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Related Services ── -->
+  <section class="related">
+    <div class="related-header">
+      <div class="section-eyebrow">Related Services</div>
+      <h2 class="section-h2">Services That Work<br>Alongside <em>Financial Advisory</em></h2>
+    </div>
+    <div class="related-grid">
+      <a href="service-fractional-cfo.html" class="related-card">
+        <div class="rc-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h3>Fractional CFO Services</h3>
+        <p>Ongoing financial leadership to implement the strategies developed in advisory engagements — from cash flow management to board-ready reporting, month after month.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+      </a>
+      <a href="service-tax-preparation.html" class="related-card">
+        <div class="rc-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+        <h3>Tax Preparation &amp; Planning</h3>
+        <p>Major financial events — sales, acquisitions, restructurings — all carry significant tax implications. We align advisory and tax strategy so the two work together from the start.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <div class="faq-left">
+        <div class="section-eyebrow">FAQ</div>
+        <h2 class="section-h2">Frequently Asked<br><em>Questions</em></h2>
+        <p class="section-body" style="margin-top:16px">Financial advisory questions answered plainly — no jargon, no sales pitch.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How is a business valuation used?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">A business valuation quantifies the fair market value of a business using accepted financial methodologies. Valuations are used in sale and acquisition transactions, partner buy-out agreements, gift and estate tax planning (to establish the value of gifted business interests), ESOP (employee ownership) transactions, and litigation support. The methodology used depends on the purpose and the business type — we select and apply the most appropriate approach for your situation.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What is involved in financial due diligence when acquiring a business?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Financial due diligence involves an independent review of the target business's historical financial statements to verify accuracy, identify quality of earnings issues (non-recurring income or expense items), normalize EBITDA for deal analysis, review working capital trends, and flag any tax, legal, or financial exposures. The goal is to validate that the business performs the way the seller's representations suggest — and to surface any issues that should affect price or deal structure.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How long does it take to build a financial model?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">A standard three-statement financial model with base, upside, and downside scenarios typically takes one to three weeks depending on complexity and the availability of historical data. More complex models — for businesses with multiple revenue streams, operational dependencies, or detailed unit economics requirements — may take longer. We always start with a scope discussion so you have a clear timeline before we begin.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What does investor-ready mean for financial statements?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Investor-ready financials are accurate, clearly formatted, consistently prepared, and supported by clearly articulated assumptions. Investors and their advisors review hundreds of financial packages and immediately flag issues like inconsistent accounting periods, unexplained fluctuations, missing EBITDA reconciliations, or projections without documented assumptions. We review and reformat your financials to meet the standards investors expect, and build the projection model that supports your fundraising narrative.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Can you help with the financial aspects of selling my business?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes. For business owners preparing for a sale, we help with: preparing normalized financial statements that present the business in the most accurate and favorable light, building a financial model that supports your asking price, calculating the after-tax proceeds from various deal structures (asset sale vs. stock sale, installment sale treatment, etc.), and advising on deal structure from a tax optimization perspective. We can also support due diligence requests from buyers.</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-dark">
+    <h2>Facing a Major<br><em>Financial Decision?</em></h2>
+    <p>Schedule a free consultation and let us help you build the financial analysis you need to move forward with confidence.</p>
+    <div class="cta-form">
+      <input type="email" placeholder="Enter your work email">
+      <button>Schedule Free Consultation</button>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-brand-name">Figures Global Advisors</div>
+        <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+          <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+          <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+          <li><a href="service-entity-formation.html">Entity Formation</a></li>
+          <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Our Approach</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">CFO Guides</a></li>
+          <li><a href="#">Tax Calculator</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Free Consultation</a></li>
+          <li><a href="#">info@figuresglobal.com</a></li>
+          <li><a href="#">+91 99846 74658</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+      <div class="ft-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Custom cursor ──
+    const ring = document.getElementById('cursor-ring');
+    const dot  = document.getElementById('cursor-dot');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    (function lerp() {
+      rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(lerp);
+    })();
+    document.querySelectorAll('a,button,[onclick]').forEach(el => {
+      el.addEventListener('mouseenter', () => { ring.style.width = '52px'; ring.style.height = '52px'; ring.style.opacity = '0.6'; });
+      el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.opacity = '1'; });
+    });
+
+    // ── FAQ accordion ──
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ── Counter: After-Tax Proceeds ──
+    setTimeout(() => {
+      const el = document.getElementById('fa-proceeds');
+      if (!el) return;
+      const start = Date.now();
+      const duration = 1200;
+      (function step() {
+        const progress = Math.min((Date.now() - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = '~$' + (eased * 3.6).toFixed(1) + 'M';
+        if (progress < 1) requestAnimationFrame(step);
+      })();
+    }, 800);
+  </script>
+</body>
+</html>

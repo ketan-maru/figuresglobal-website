@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fractional CFO & Tax Advisory for Small Businesses | Figures Global Advisors</title>
+  <meta name="description" content="Expert fractional CFO and US tax advisory for growing businesses. Figures Global Advisors delivers strategic financial leadership and full-service tax preparation. Book a free consultation.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --dark:     #0d0d0d;   /* brand Black */
+      --cream:    #f1efeb;   /* brand Light Grey */
+      --white:    #ffffff;
+      --accent:   #df643d;   /* brand Orange */
+      --accent-h: #c75530;
+      --text:     #0d0d0d;   /* brand Black */
+      --muted:    #787c85;   /* brand Cool Grey */
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;   /* slightly darker light grey */
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: 64px;
+      background: var(--dark);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 80px;
+    }
+
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; transition: opacity 0.2s; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600;
+      padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px;
+      transition: color .25s;
+    }
+    .nav-links a:hover, .nav-links a.nav-active { color: var(--accent); }
+
+    /* ── NAV SERVICES DROPDOWN ── */
+    .has-dropdown { position: relative; }
+    /* transparent bridge fills the gap so hover stays active as cursor moves down */
+    .has-dropdown::after {
+      content: ''; position: absolute;
+      bottom: -10px; left: 0; right: 0; height: 10px;
+    }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown {
+      position: absolute; top: calc(100% + 10px); left: 50%;
+      transform: translateX(-50%) translateY(-8px);
+      background: #ffffff;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 16px; padding: 12px; width: 600px;
+      opacity: 0; visibility: hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08);
+      pointer-events: none; z-index: 200;
+    }
+    .has-dropdown:hover .svc-dropdown {
+      opacity: 1; visibility: visible;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 12px 14px; border-radius: 10px;
+      text-decoration: none; transition: background .15s ease;
+    }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-icon {
+      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;
+      background: rgba(223,100,61,0.12);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .svc-drop-icon svg {
+      width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2;
+      fill: none; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag  { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost {
+      color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2);
+      font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px;
+      cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta {
+      color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600;
+      padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit;
+      transition: background .2s; text-decoration: none;
+    }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── MOBILE NAV ── */
+    .nav-hamburger {
+      display: none; flex-direction: column; justify-content: center; gap: 5px;
+      width: 36px; height: 36px; cursor: pointer; padding: 4px;
+      background: none; border: none; flex-shrink: 0;
+    }
+    .nav-hamburger span {
+      display: block; height: 2px; background: rgba(255,255,255,0.85);
+      border-radius: 2px; transition: transform .25s, opacity .25s;
+    }
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    @media (max-width: 860px) {
+      nav { padding: 0 24px; }
+      .nav-hamburger { display: flex; }
+      .nav-links, .nav-buttons { display: none; }
+      .nav-links.mobile-open {
+        display: flex; flex-direction: column; align-items: flex-start;
+        position: fixed; top: 64px; left: 0; right: 0;
+        background: var(--dark); border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding: 16px 24px 24px; gap: 4px; z-index: 99;
+      }
+      .nav-links.mobile-open .has-dropdown .svc-dropdown,
+      .nav-links.mobile-open .has-dropdown .ind-dropdown { display: none; }
+      .nav-links.mobile-open li { width: 100%; }
+      .nav-links.mobile-open a {
+        width: 100%; padding: 12px 16px; font-size: 16px;
+        border-radius: 8px; justify-content: space-between;
+      }
+      .nav-links.mobile-open .btn-ghost,
+      .nav-links.mobile-open .btn-cta {
+        width: 100%; text-align: center; margin-top: 8px; padding: 12px 20px;
+        display: block; font-size: 15px;
+      }
+      .mobile-nav-buttons {
+        display: flex; flex-direction: column; gap: 8px;
+        width: 100%; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.1);
+        margin-top: 8px;
+      }
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--dark);
+      min-height: 100vh; padding-top: 64px;
+      display: flex; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .hero-left  { width: 50%; min-width: 0; }
+    .hero-right { width: 50%; min-width: 0; }
+    /* subtle dot grid — same concept as Numeral but slightly denser */
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px);
+      background-size: 24px 24px; opacity: .4; pointer-events: none;
+    }
+    /* warm radial glow bottom-right */
+    .hero::after {
+      content: ''; position: absolute; bottom: -100px; right: -100px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(200,75,47,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-left {
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 80px 48px 80px 80px; position: relative; z-index: 2;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28);
+      color: #f4a07a; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em;
+      padding: 4px 12px; border-radius: 20px; margin-bottom: 28px; width: fit-content;
+    }
+    /* Hero headline — Montserrat 800 per brand guidelines */
+    .hero-h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(38px, 4.2vw, 60px);
+      font-weight: 800;
+      color: #fff; line-height: 1.1; letter-spacing: -1.5px;
+      margin-bottom: 22px;
+    }
+    .hero-h1 em {
+      font-style: normal; color: var(--accent); font-weight: 800;
+    }
+    .hero-sub {
+      font-size: 16.5px; color: rgba(255,255,255,0.55); line-height: 1.68;
+      max-width: 400px; margin-bottom: 40px;
+    }
+    .hero-form {
+      display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;
+    }
+    .hero-form .hero-btn-main {
+      background: var(--accent); color: #fff; border: none; font-size: 14px; font-weight: 700;
+      padding: 14px 28px; border-radius: 10px; cursor: none; font-family: inherit; transition: background .2s;
+    }
+    .hero-form .hero-btn-main:hover { background: var(--accent-h); }
+    .hero-form .hero-btn-ghost {
+      padding: 14px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 10px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 14px;
+      font-weight: 600; cursor: none; transition: border-color .2s, color .2s; text-decoration: none; display: inline-block;
+    }
+    .hero-form .hero-btn-ghost:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+    .hero-secondary {
+      font-size: 12.5px; color: rgba(255,255,255,0.35); margin-bottom: 32px;
+    }
+    .hero-trust { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.45); }
+    .trust-item svg { color: var(--accent); }
+
+    /* Floating advisory cards */
+    .hero-right { position: relative; z-index: 2; }
+    .float-card {
+      position: absolute; background: #fff; border-radius: 14px;
+      box-shadow: 0 20px 56px rgba(0,0,0,0.36), 0 4px 12px rgba(0,0,0,0.16);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .float-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 32px 72px rgba(0,0,0,0.52), 0 8px 20px rgba(0,0,0,0.22);
+    }
+    /* card1 uses translateX for centering — preserve it on hover */
+    .card1:hover {
+      transform: translateX(-40%) translateY(-6px) scale(1.02);
+    }
+    .card-inner-lbl {
+      font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--muted);
+      background: var(--cream); border: 1px solid var(--border);
+      padding: 3px 9px; border-radius: 4px;
+      display: block; text-align: center; margin-bottom: 12px;
+    }
+    /* Numeral-style pyramid: one card top-centre, two side-by-side below */
+    .card1 { top: 55px;  left: 50%; transform: translateX(-40%); width: 260px; padding: 16px 18px; z-index: 3; }
+    .card2 { top: 305px; left: 3%;  width: min(calc(51% - 16px), 332px); min-width: 0; padding: 16px 18px; z-index: 2; }
+    .card3 { top: 320px; right: 2%; width: min(calc(43% - 12px), 281px); min-width: 0; padding: 14px 16px; z-index: 2; }
+    .float-card:hover { z-index: 10; }
+
+    /* card internals */
+    .c-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .c-row:last-child { margin-bottom: 0; }
+    .c-lbl { font-size: 11.5px; color: var(--muted); }
+    .c-val { font-size: 12px; font-weight: 700; color: var(--text); }
+    .c-title { font-size: 13px; font-weight: 700; color: var(--text); }
+    .c-sub { font-size: 10px; color: var(--muted); margin-top: 1px; }
+    .c-big { font-size: 26px; font-weight: 900; letter-spacing: -1px; color: var(--text); margin: 8px 0 12px; }
+    .c-hr { border: none; border-top: 1px solid var(--border); margin: 11px 0; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 20px;
+    }
+    .bg { background: #d1fae5; color: #065f46; }
+    .bo { background: #fff3cd; color: #92400e; }
+    .br { background: #fee2e2; color: #991b1b; }
+    .bar-t { height: 5px; background: var(--border); border-radius: 10px; overflow: hidden; margin-top: 6px; }
+    .bar-f { height: 100%; border-radius: 10px; width: 0; transition: width 1.4s ease-out; }
+    .chk { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+    .chk:last-child { margin-bottom: 0; }
+    .chk-dot {
+      width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--border); transition: background 0.3s;
+    }
+    .chk-dot.done { background: #d1fae5; }
+    @keyframes tickPop {
+      0%   { transform: scale(0); opacity: 0; }
+      60%  { transform: scale(1.4); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .chk-dot.done svg { animation: tickPop 0.35s ease-out both; }
+    .chk-lbl { font-size: 12px; color: var(--muted); transition: color 0.3s; }
+    .chk-lbl.done { color: var(--text); font-weight: 600; }
+    .mini-bars { display: flex; align-items: flex-end; gap: 5px; height: 44px; margin-top: 10px; }
+    .mb {
+      flex: 1; border-radius: 3px 3px 0 0; background: #fde8e0;
+      cursor: pointer; transition: background 0.15s, transform 0.15s;
+      position: relative;
+    }
+    .mb:hover, .mb.active { background: var(--accent); transform: scaleY(1.06); transform-origin: bottom; }
+    .mb-lbls { display: flex; gap: 5px; margin-top: 4px; }
+    .mb-lbls span { flex: 1; text-align: center; font-size: 8.5px; color: var(--muted); transition: color 0.15s; font-weight: 500; }
+    .mb-lbls span.active { color: var(--accent); font-weight: 700; }
+
+    /* ── LOGOS ── */
+    .logos {
+      background: var(--cream-dk);
+      border-top: 1px solid rgba(0,0,0,0.07);
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+      padding: 16px 0;
+      overflow: hidden;
+    }
+    .logos-ttl {
+      text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.14em; color: rgba(0,0,0,0.38); margin-bottom: 10px;
+    }
+    /* Marquee track — fades out at both edges */
+    .logos-mask {
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+    }
+    @keyframes ticker {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .logos-row {
+      display: flex; align-items: center; width: max-content;
+      animation: ticker 22s linear infinite;
+    }
+    .logos-row:hover { animation-play-state: paused; }
+    .brand {
+      font-size: 13px; font-weight: 800; letter-spacing: -0.2px;
+      color: rgba(0,0,0,0.52);
+      padding: 4px 20px;
+      white-space: nowrap; flex-shrink: 0;
+      position: relative;
+      transition: color 0.2s;
+    }
+    .brand:hover { color: var(--accent); }
+    .brand + .brand::before {
+      content: '';
+      position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+      width: 1px; height: 14px;
+      background: rgba(0,0,0,0.15);
+    }
+
+    /* ── PROBLEM SECTION — intro quote ── */
+    .problem {
+      background: var(--white); padding: 96px 80px 48px; position: relative; overflow: hidden;
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .prob-inner { max-width: 800px; margin: 0 auto; text-align: center; position: relative; z-index: 1; }
+    .prob-label {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--accent); margin-bottom: 28px;
+    }
+    .prob-quote {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 2.8vw, 42px); font-weight: 800; font-style: normal;
+      color: var(--text); line-height: 1.2; letter-spacing: -0.5px; margin-bottom: 32px;
+    }
+    .prob-body { font-size: 15.5px; color: var(--muted); line-height: 1.75; margin-bottom: 32px; }
+
+    /* ── PAIN POINT INTERACTIVE SECTION ── */
+    .pain-section {
+      background: var(--cream-dk); padding: 0 80px 96px; position: relative; overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .pain-layout {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+      align-items: center; position: relative; z-index: 1;
+      border-top: 1px solid var(--border); padding-top: 72px;
+    }
+    .pain-intro-lbl {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--accent); margin-bottom: 16px;
+    }
+    .pain-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 2.6vw, 38px); font-weight: 700;
+      color: var(--text); line-height: 1.18; margin-bottom: 40px;
+    }
+    .pain-tab {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 18px 20px 18px 24px; border-radius: 12px; cursor: pointer;
+      transition: background .2s; margin-bottom: 6px;
+      border: 1px solid transparent; position: relative;
+    }
+    .pain-tab:hover { background: rgba(13,13,13,0.04); }
+    .pain-tab.active { background: var(--white); border-color: var(--border); box-shadow: 0 2px 12px rgba(13,13,13,0.06); }
+    .pain-tab.active::before {
+      content: ''; position: absolute; left: 0; top: 14px; bottom: 14px;
+      width: 3px; background: var(--accent); border-radius: 0 2px 2px 0;
+    }
+    .pain-tab-icon {
+      width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--border); transition: background .2s;
+    }
+    .pain-tab.active .pain-tab-icon { background: #fde8e0; }
+    .pain-tab-title {
+      font-size: 14.5px; font-weight: 700; color: var(--muted);
+      margin-bottom: 4px; transition: color .2s;
+    }
+    .pain-tab.active .pain-tab-title { color: var(--text); }
+    .pain-tab-desc { font-size: 12.5px; color: rgba(13,13,13,0.58); line-height: 1.58; transition: color .2s; }
+    .pain-tab.active .pain-tab-desc { color: var(--muted); }
+
+    /* Card panels */
+    .pain-cards-col { position: relative; min-height: 400px; }
+    .pain-panel {
+      position: absolute; inset: 0;
+      opacity: 0; transform: translateY(14px);
+      transition: opacity .38s ease, transform .38s ease;
+      pointer-events: none;
+    }
+    .pain-panel.active { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+    /* Pain cards */
+    .pain-card {
+      background: #fff; border-radius: 16px; padding: 20px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.42), 0 4px 14px rgba(0,0,0,0.18);
+      margin-bottom: 14px;
+    }
+    .pain-card:last-child { margin-bottom: 0; }
+    .warn-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #fff5f5; border: 1px solid #fecaca; color: #dc2626;
+      font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
+    }
+    .warn-pulse {
+      width: 7px; height: 7px; border-radius: 50%; background: #dc2626;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.65)} }
+    .amber-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #fffbeb; border: 1px solid #fde68a; color: #d97706;
+      font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
+    }
+    .ok-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #f0fdf4; border: 1px solid #bbf7d0; color: #16a34a;
+      font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
+    }
+    .pc-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .pc-row:last-child { margin-bottom: 0; }
+    .pc-lbl { font-size: 11.5px; color: var(--muted); }
+    .pc-val { font-size: 12px; font-weight: 700; color: var(--text); }
+    .pc-hr { border: none; border-top: 1px solid var(--border); margin: 12px 0; }
+    .pc-title { font-size: 13px; font-weight: 700; color: var(--text); }
+    .pc-sub { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+
+    /* Chaos cash flow bars */
+    .chaos-bars { display: flex; align-items: flex-end; gap: 5px; height: 52px; margin: 12px 0 4px; }
+    .cb { flex: 1; border-radius: 3px 3px 0 0; }
+    .cb-lbls { display: flex; gap: 5px; }
+    .cb-lbls span { flex: 1; text-align: center; font-size: 8.5px; color: var(--muted); }
+
+    /* Tax doc rows */
+    .doc-row {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+    }
+    .doc-row:last-child { border-bottom: none; }
+    .doc-icon { width: 28px; height: 28px; border-radius: 7px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .doc-name { font-size: 12px; font-weight: 600; color: var(--text); flex: 1; }
+    .ds-missing { font-size: 11px; font-weight: 700; color: #dc2626; }
+    .ds-partial { font-size: 11px; font-weight: 700; color: #d97706; }
+    .ds-done { font-size: 11px; font-weight: 700; color: #16a34a; }
+
+    /* Books behind rows */
+    .bk-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+    .bk-row:last-child { border-bottom: none; }
+    .bk-month { font-size: 11.5px; color: var(--muted); width: 52px; flex-shrink: 0; }
+    .bk-bar { flex: 1; height: 6px; background: var(--border); border-radius: 10px; overflow: hidden; }
+    .bk-fill { height: 100%; border-radius: 10px; }
+    .bk-tag { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+
+    /* ── GENERIC SECTION WRAPPER ── */
+    .sec { padding: 96px 80px; }
+    .lbl {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--accent); margin-bottom: 12px;
+    }
+    /* Montserrat bold for all section headings */
+    .h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(28px, 2.8vw, 42px); font-weight: 700;
+      line-height: 1.15; letter-spacing: -0.5px; color: var(--text);
+      margin-bottom: 14px; max-width: 640px;
+    }
+    .h2-wide { max-width: 800px; }
+    .h2 em { color: var(--accent); font-style: normal; }
+    .sub { font-size: 16px; color: var(--muted); line-height: 1.7; max-width: 520px; }
+
+    /* ── SERVICES 3×2 GRID ── */
+    .svcs-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px;
+    }
+    .svc-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: 16px;
+      padding: 36px; transition: border-color .2s, box-shadow .2s;
+    }
+    .svc-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .svc-icon {
+      width: 46px; height: 46px; background: #fde8e0; border-radius: 11px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+    }
+    .svc-card h3 {
+      font-size: 16.5px; font-weight: 700; color: var(--text); margin-bottom: 9px;
+      letter-spacing: -0.2px;
+    }
+    .svc-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .svc-link {
+      font-size: 13px; font-weight: 600; color: var(--accent);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+    }
+    .svc-link:hover { text-decoration: underline; }
+
+    /* ── WHY CHOOSE US — interactive tabs ── */
+    .diff-layout {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+      align-items: start; margin-top: 56px;
+    }
+    .diff-tabs-col { min-height: 380px; }
+    .diff-tab {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 18px 20px 18px 24px; border-radius: 12px; cursor: pointer;
+      transition: background .2s; margin-bottom: 6px;
+      border: 1px solid transparent; position: relative;
+    }
+    .diff-tab:hover { background: rgba(13,13,13,0.04); }
+    .diff-tab.active { background: var(--white); border-color: var(--border); box-shadow: 0 2px 12px rgba(13,13,13,0.06); }
+    .diff-tab.active::before {
+      content: ''; position: absolute; left: 0; top: 14px; bottom: 14px;
+      width: 3px; background: var(--accent); border-radius: 0 2px 2px 0;
+    }
+    .diff-tab-num {
+      font-family: 'Montserrat', sans-serif; font-size: 24px; font-weight: 800; font-style: normal;
+      color: rgba(223,100,61,0.2); line-height: 1; flex-shrink: 0; width: 36px;
+      transition: color .2s;
+    }
+    .diff-tab.active .diff-tab-num { color: rgba(200,75,47,0.55); }
+    .diff-tab-title {
+      font-size: 14.5px; font-weight: 700; color: var(--muted);
+      margin-bottom: 4px; transition: color .2s;
+    }
+    .diff-tab.active .diff-tab-title { color: var(--text); }
+    .diff-tab-desc { font-size: 12.5px; color: rgba(13,13,13,0.58); line-height: 1.58; transition: color .2s; }
+    .diff-tab.active .diff-tab-desc { color: var(--muted); }
+
+    /* Diff card panels */
+    .diff-cards-col { position: relative; min-height: 380px; }
+    .diff-panel {
+      position: absolute; inset: 0;
+      opacity: 0; transform: translateY(14px);
+      transition: opacity .38s ease, transform .38s ease;
+      pointer-events: none;
+    }
+    .diff-panel.active { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+    /* Card shared styles */
+    .diff-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px;
+      box-shadow: 0 8px 40px rgba(13,13,13,0.08);
+    }
+    .diff-card-label {
+      font-size: 10px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--muted); margin-bottom: 18px;
+    }
+
+    /* Card 1 – services hub */
+    .svc-hub { display: flex; flex-direction: column; gap: 10px; }
+    .svc-hub-item {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 16px; background: var(--cream); border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .svc-hub-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0;
+    }
+    .svc-hub-name { font-size: 13px; font-weight: 600; color: var(--text); }
+    .svc-hub-tag {
+      margin-left: auto; font-size: 10.5px; font-weight: 600;
+      color: #2d7a4f; background: #e6f4ed; padding: 3px 8px; border-radius: 20px;
+    }
+    .svc-hub-divider {
+      height: 1px; background: var(--border); margin: 4px 0;
+    }
+    .svc-hub-footer {
+      display: flex; align-items: center; gap: 8px;
+      padding-top: 14px; border-top: 1px solid var(--border);
+      font-size: 12.5px; font-weight: 600; color: var(--accent);
+    }
+
+    /* Card 2 – cost comparison */
+    .compare-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;
+    }
+    .compare-col {
+      padding: 16px; border-radius: 12px; border: 1px solid var(--border);
+    }
+    .compare-col.theirs { background: #fafafa; }
+    .compare-col.ours   { background: #fff8f6; border-color: rgba(200,75,47,0.2); }
+    .compare-col-head {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; margin-bottom: 12px;
+    }
+    .compare-col.theirs .compare-col-head { color: var(--muted); }
+    .compare-col.ours   .compare-col-head { color: var(--accent); }
+    .compare-price {
+      font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 700;
+      line-height: 1; margin-bottom: 12px;
+    }
+    .compare-col.theirs .compare-price { color: var(--muted); }
+    .compare-col.ours   .compare-price { color: var(--text); }
+    .compare-item {
+      font-size: 12px; color: var(--muted); margin-bottom: 5px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .compare-item svg { flex-shrink: 0; }
+
+    /* Card 3 – client profile */
+    .profile-header {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+    }
+    .profile-avatar {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, #df643d, #f0906c);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; font-weight: 700; color: #fff; flex-shrink: 0;
+    }
+    .profile-name { font-size: 14.5px; font-weight: 700; color: var(--text); }
+    .profile-type { font-size: 12px; color: var(--muted); margin-top: 1px; }
+    .profile-rows { display: flex; flex-direction: column; gap: 0; }
+    .profile-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px;
+    }
+    .profile-row:last-child { border-bottom: none; }
+    .profile-row-lbl { color: var(--muted); font-weight: 500; }
+    .profile-row-val { color: var(--text); font-weight: 600; text-align: right; }
+    .profile-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: #e6f4ed; color: #2d7a4f;
+      font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 20px;
+    }
+
+    /* ── HOW IT WORKS ── */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 56px; }
+    .step {
+      background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 40px;
+    }
+    .step-n {
+      width: 32px; height: 32px; background: #fde8e0; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; color: var(--accent); margin-bottom: 22px;
+    }
+    .step h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 8px; letter-spacing: -0.2px; }
+    .step p { font-size: 14px; color: var(--muted); line-height: 1.68; }
+
+    /* ── STATEMENT BAND ── */
+    /* ── COLLAB SECTION ── */
+    .collab {
+      background: var(--dark);
+      padding: 96px 80px;
+      position: relative; overflow: hidden;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .collab::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 28px 28px; pointer-events: none;
+    }
+    /* Two-column layout */
+    .collab-inner {
+      display: flex; align-items: center; gap: 72px;
+      position: relative; z-index: 1;
+    }
+    .collab-left { flex: 1; max-width: 480px; }
+    .collab-right { flex: 1; display: flex; justify-content: center; align-items: center; }
+    .collab-eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
+    }
+    .collab-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 2.8vw, 40px); font-weight: 800;
+      color: var(--white); line-height: 1.18; letter-spacing: -0.5px; margin-bottom: 16px;
+    }
+    .collab-title em { color: var(--accent); font-style: italic; }
+    .collab-subtitle { font-size: 15.5px; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 36px; }
+    /* Orbit diagram */
+    .collab-diagram { width: 100%; max-width: 460px; height: auto; overflow: visible; }
+    @keyframes orbit-spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    .orbit-ring { transform-origin: 220px 185px; animation: orbit-spin 50s linear infinite; }
+    /* Bottom unifier bar */
+    .collab-unifier {
+      max-width: 980px; margin: 40px 0 0;
+      background: rgba(223,100,61,0.07);
+      border: 1px solid rgba(223,100,61,0.2);
+      border-radius: 50px; padding: 15px 36px;
+      text-align: center;
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      position: relative; z-index: 1;
+    }
+    .collab-unifier-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; flex-shrink: 0; }
+    .collab-unifier-text { font-size: 13.5px; font-weight: 600; color: rgba(255,255,255,0.6); }
+    .collab-unifier-text strong { color: var(--accent); font-weight: 700; }
+
+    /* ── FAQ ACCORDION ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; cursor: pointer; background: transparent; font-size: 14.5px; font-weight: 700; color: var(--dark); width: 100%; text-align: left; border: none; font-family: inherit; transition: background .15s; }
+    .faq-q:hover { background: #faf9f7; }
+    .faq-item.open .faq-q { background: #faf9f7; color: var(--accent); }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .25s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); stroke: var(--accent); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner { padding: 0 24px 20px; font-size: 14px; color: var(--muted); line-height: 1.72; }
+
+    /* ── US MAP SECTION ── */
+    .map-section {
+      background: var(--white);
+      padding: 96px 80px;
+      border-bottom: 1px solid var(--border);
+    }
+    .map-head {
+      text-align: center; max-width: 640px; margin: 0 auto 56px;
+    }
+    .map-head .lbl { margin-bottom: 14px; }
+    .map-head .h2 { margin-bottom: 16px; }
+    .map-head .sub { font-size: 15.5px; color: var(--muted); line-height: 1.7; }
+    .map-stats-row {
+      display: flex; justify-content: center; gap: 56px; margin-top: 36px; flex-wrap: wrap;
+    }
+    .map-stat { text-align: center; }
+    .map-stat-num {
+      font-family: 'Montserrat', sans-serif; font-size: 40px; font-weight: 800;
+      color: var(--text); line-height: 1; display: block; margin-bottom: 5px;
+    }
+    .map-stat-lbl { font-size: 12.5px; color: var(--muted); }
+    .map-wrap {
+      position: relative; max-width: 860px; margin: 0 auto;
+    }
+    #us-map-container { width: 100%; }
+    .us-map { width: 100%; height: auto; display: block; }
+    .us-map .state {
+      fill: #e8dccb; stroke: none;
+      cursor: pointer; transition: fill 0.18s ease;
+    }
+    .us-map .state:hover { fill: var(--accent); }
+    .us-map .state-mesh {
+      fill: none; stroke: #fff; stroke-width: 0.8; pointer-events: none;
+    }
+    .us-map .nation-border {
+      fill: none; stroke: #c4b49e; stroke-width: 1.2; pointer-events: none;
+    }
+    .us-map .state-label {
+      font-family: 'Montserrat', sans-serif; font-size: 7px; font-weight: 700;
+      fill: rgba(13,13,13,0.52); pointer-events: none;
+      text-anchor: middle; dominant-baseline: central;
+    }
+    .map-tooltip {
+      position: fixed;
+      background: var(--dark); color: #fff;
+      font-size: 12px; font-weight: 600;
+      padding: 5px 11px; border-radius: 6px;
+      pointer-events: none; opacity: 0;
+      transition: opacity 0.15s;
+      white-space: nowrap; z-index: 999;
+      transform: translate(-50%, -130%);
+    }
+    .map-tooltip.show { opacity: 1; }
+
+    /* ── DARK CTA ── */
+    .cta-dark {
+      background: var(--dark); text-align: center; padding: 100px 80px;
+      position: relative; overflow: hidden;
+    }
+    .cta-dark::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px);
+      background-size: 26px 26px; opacity: .3; pointer-events: none;
+    }
+    .cta-dark h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(28px, 3.4vw, 48px); font-weight: 800;
+      color: #fff; line-height: 1.15; letter-spacing: -0.5px;
+      margin-bottom: 12px; position: relative; z-index: 1;
+    }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p {
+      font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px;
+      position: relative; z-index: 1;
+    }
+    .cta-form {
+      display: flex; align-items: center; background: #fff;
+      border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto;
+      position: relative; z-index: 1;
+    }
+    .cta-form input {
+      flex: 1; border: none; outline: none; font-size: 14px; color: #444;
+      background: transparent; padding: 9px 14px; font-family: inherit;
+    }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button {
+      background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600;
+      padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px;
+    }
+    .ft-grid {
+      display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px;
+      padding-bottom: 48px; border-bottom: 1px solid var(--border);
+    }
+    .ft-brand-name {
+      font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text);
+      margin-bottom: 10px;
+    }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--text); margin-bottom: 14px;
+    }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom {
+      padding-top: 24px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── CUSTOM CURSOR ── */
+    * { cursor: none !important; }
+    #cursor-ring {
+      position: fixed; top: 0; left: 0; z-index: 99999;
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1.5px solid var(--accent);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: width 0.25s ease, height 0.25s ease,
+                  border-color 0.25s ease, opacity 0.25s ease,
+                  background 0.25s ease;
+      opacity: 0.7;
+      will-change: transform;
+    }
+    #cursor-dot {
+      position: fixed; top: 0; left: 0; z-index: 100000;
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: opacity 0.2s ease, width 0.2s ease, height 0.2s ease;
+      will-change: transform;
+    }
+    /* States */
+    body.cursor-hover #cursor-ring {
+      width: 52px; height: 52px; opacity: 0.5;
+    }
+    body.cursor-hover #cursor-dot {
+      width: 8px; height: 8px;
+    }
+    body.cursor-click #cursor-ring {
+      width: 28px; height: 28px; opacity: 1;
+    }
+    body.cursor-click #cursor-dot {
+      width: 4px; height: 4px;
+    }
+
+    /* ── STACKED CARD DECK ── */
+    .hero-right { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; }
+    .dc-stage-wrap { position: relative; }
+
+    .deck-stage { width: 400px; height: 490px; position: relative; }
+
+    /* Base card */
+    .deck-card {
+      position: absolute; top: 0; left: 0;
+      width: 380px; background: #fff;
+      border-radius: 20px; overflow: hidden; padding: 0;
+      transition: transform 0.75s cubic-bezier(0.4,0,0.2,1),
+                  opacity 0.75s ease, box-shadow 0.75s ease, filter 0.75s ease;
+      will-change: transform, opacity;
+    }
+
+    /* Front card */
+    .deck-card.dc-front {
+      transform: translate(0, 0);
+      z-index: 3; opacity: 1;
+      box-shadow: 0 28px 64px rgba(0,0,0,0.44), 0 8px 22px rgba(0,0,0,0.2);
+    }
+    /* Mid card */
+    .deck-card.dc-mid {
+      transform: translate(18px, 18px);
+      z-index: 2; opacity: 0.76;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.22);
+      filter: brightness(0.93);
+    }
+    /* Back card */
+    .deck-card.dc-back {
+      transform: translate(36px, 36px);
+      z-index: 1; opacity: 0.4;
+      box-shadow: 0 5px 16px rgba(0,0,0,0.14);
+      filter: brightness(0.86);
+    }
+
+    .deck-dots { display: flex; gap: 6px; margin-top: 24px; }
+    .deck-dot {
+      height: 3px; width: 24px; border-radius: 2px;
+      background: rgba(255,255,255,0.2); cursor: pointer;
+      transition: background 0.3s ease, width 0.3s ease;
+    }
+    .deck-dot.active {
+      background: var(--accent); width: 38px;
+      box-shadow: 0 0 8px rgba(223,100,61,0.55);
+    }
+
+    /* ── FLOATING STAT BADGES ── */
+    .dc-badge {
+      position: absolute;
+      background: rgba(13,11,20,0.86);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 11px 15px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 10px 32px rgba(0,0,0,0.45),
+                  inset 0 1px 0 rgba(255,255,255,0.06);
+      display: flex; align-items: center; gap: 11px;
+      white-space: nowrap; z-index: 10;
+    }
+
+    /* Badge positions — overlapping the card edges */
+    .dc-badge-a { top: 24px;   right: -110px; }   /* top-right */
+    .dc-badge-b { top: 230px;  right: -100px; }   /* mid-right */
+    .dc-badge-c { bottom: 60px; left: -90px; }    /* bottom-left */
+
+    /* Icon circle inside badge */
+    .dc-badge-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: rgba(223,100,61,0.16);
+      border: 1px solid rgba(223,100,61,0.26);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .dc-badge-lbl {
+      font-size: 9px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.12em; color: rgba(255,255,255,0.35); margin-bottom: 3px;
+    }
+    .dc-badge-val {
+      font-size: 16px; font-weight: 800; color: #fff;
+      letter-spacing: -0.4px; line-height: 1;
+    }
+    .dc-badge-sub {
+      font-size: 10px; color: rgba(255,255,255,0.38); margin-top: 3px;
+    }
+    .dc-badge-sub.pos { color: #52d9a4; }
+    .dc-badge-sub.ok  { color: #6ee7b7; }
+    .dc-badge { transition: opacity 0.45s ease, transform 0.45s ease; }
+    .dc-badge.badge-hidden { opacity: 0 !important; pointer-events: none; transform: scale(0.92); }
+
+    /* ── PREMIUM CARD INTERNALS ── */
+    .dc-header {
+      background: #16141f;
+      padding: 10px 16px;
+      display: flex; align-items: center; gap: 7px;
+    }
+    .dc-win-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .dc-header-title {
+      font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: rgba(255,255,255,0.6);
+      flex: 1; margin-left: 3px;
+    }
+    .dc-live-badge {
+      background: rgba(223,100,61,0.18); color: #e07a59;
+      font-size: 7.5px; font-weight: 800; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 2px 8px; border-radius: 4px;
+      border: 1px solid rgba(223,100,61,0.28);
+    }
+    .dc-body { padding: 16px 18px; }
+    .dc-body-label {
+      font-size: 10px; font-weight: 600;
+      color: rgba(13,11,20,0.45); margin-bottom: 2px;
+    }
+    .dc-amount-row { display: flex; align-items: baseline; gap: 3px; margin: 4px 0 8px; }
+    .dc-amount-big {
+      font-size: 36px; font-weight: 900;
+      letter-spacing: -2px; color: #0d0b14;
+    }
+    .dc-amount-cents { font-size: 16px; font-weight: 700; color: #df643d; }
+    .dc-delta {
+      display: flex; align-items: center; gap: 4px;
+      font-size: 10.5px; font-weight: 600; color: #059669;
+      margin-bottom: 16px;
+    }
+    .dc-delta svg { width: 11px; height: 11px; }
+    .dc-section-row {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px;
+    }
+    .dc-section-label {
+      font-size: 8.5px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: rgba(13,11,20,0.38);
+    }
+    .dc-section-value { font-size: 17px; font-weight: 800; color: #0d0b14; }
+    .dc-card-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 14px; padding-top: 12px;
+      border-top: 1px solid #f0eef4;
+    }
+    .dc-avatar {
+      width: 22px; height: 22px; border-radius: 50%;
+      background: linear-gradient(135deg, #df643d, #f08049);
+      display: inline-block;
+    }
+    .dc-footer-left { display: flex; align-items: center; gap: 6px; }
+    .dc-footer-count { font-size: 10px; font-weight: 700; color: rgba(13,11,20,0.35); }
+    .dc-footer-cta {
+      font-size: 10px; font-weight: 700; color: #df643d;
+      letter-spacing: 0.02em; cursor: pointer;
+    }
+    .dc-progress-track {
+      height: 4px; background: #ebebed; border-radius: 10px;
+      overflow: hidden; margin-bottom: 16px;
+    }
+    .dc-progress-fill {
+      height: 100%; border-radius: 10px;
+      background: linear-gradient(90deg, #df643d, #f08049);
+      width: 0; transition: width 1.4s ease-out;
+    }
+    .dc-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .dc-tile { background: #f6f5f8; border-radius: 12px; padding: 10px 12px; }
+    .dc-tile-label {
+      font-size: 7.5px; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: rgba(13,11,20,0.38); margin-bottom: 4px;
+    }
+    .dc-tile-value { font-size: 15px; font-weight: 800; color: #0d0b14; letter-spacing: -0.5px; }
+    .dc-badge-pill {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 20px;
+    }
+    .dc-badge-green { background: #d1fae5; color: #059669; }
+    .dc-rev-icon {
+      width: 32px; height: 32px; border-radius: 10px;
+      background: rgba(223,100,61,0.09); border: 1px solid rgba(223,100,61,0.16);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .dc-mini-bars { display: flex; align-items: flex-end; gap: 5px; height: 44px; margin-top: 10px; }
+    .dc-mb {
+      flex: 1; border-radius: 4px 4px 0 0; background: #f0eef4;
+      cursor: pointer; transition: background 0.15s, transform 0.15s;
+    }
+    .dc-mb:hover, .dc-mb.active { background: var(--accent); transform: scaleY(1.06); transform-origin: bottom; }
+    .dc-mb-lbls { display: flex; gap: 5px; margin-top: 5px; }
+    .dc-mb-lbls span {
+      flex: 1; text-align: center; font-size: 8px;
+      color: rgba(13,11,20,0.35); font-weight: 500; transition: color 0.15s;
+    }
+    .dc-mb-lbls span.active { color: var(--accent); font-weight: 700; }
+    .dc-divider { border: none; border-top: 1px solid #f0eef4; margin: 12px 0; }
+    .dc-chk { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; }
+    .dc-chk:last-child { margin-bottom: 0; }
+    .dc-chk-dot {
+      width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: #f0eef4; border: 1.5px solid #e0dde8;
+      transition: background 0.3s, border-color 0.3s;
+    }
+    .dc-chk-dot.done { background: #d1fae5; border-color: #6ee7b7; }
+    .dc-chk-dot.done svg { animation: tickPop 0.35s ease-out both; }
+    .dc-chk-lbl { font-size: 12px; font-weight: 500; color: rgba(13,11,20,0.4); transition: color 0.3s; }
+    .dc-chk-lbl.done { color: #0d0b14; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+<!-- ── CUSTOM CURSOR ── -->
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<!-- ── NAVBAR ── -->
+<nav>
+  <a href="/" class="logo">
+    <img src="logo-white.svg" alt="Figures" class="logo-img">
+  </a>
+
+  <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="has-dropdown">
+      <a href="#">
+        Services
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="svc-dropdown">
+        <div class="svc-dropdown-grid">
+          <a href="service-fractional-cfo.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+            <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+          </a>
+          <a href="service-tax-preparation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+            <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+          </a>
+          <a href="service-bookkeeping.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+            <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+          </a>
+          <a href="service-cross-border-tax.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+            <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">Cross-border tax advisory</div></div>
+          </a>
+          <a href="service-entity-formation.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+            <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+          </a>
+          <a href="service-financial-advisory.html" class="svc-drop-item">
+            <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+          </a>
+        </div>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="#">
+        Industries
+        <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+      <div class="ind-dropdown">
+        <div class="ind-items-grid">
+          <a href="industry-startups.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+            <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+          </a>
+          <a href="industry-professional-services.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+            <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+            <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+          </a>
+          <a href="#" class="ind-drop-item ind-coming">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+            <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+          </a>
+          <a href="industry-franchise.html" class="ind-drop-item">
+            <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+          </a>
+        </div>
+        <div class="ind-promo">
+          <div class="ind-promo-eyebrow">Free Consultation</div>
+          <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+          <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+          <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="how-we-work.html">How We Work</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Log In</a>
+    <a href="#" class="btn-cta">Free Consultation</a>
+  </div>
+</nav>
+
+
+<!-- ── HERO ── -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="eyebrow">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      Fractional CFO &amp; Tax Advisory
+    </div>
+
+    <h1 class="hero-h1">
+      Financial Clarity<br>for Businesses<br><em>Ready to Grow.</em>
+    </h1>
+
+    <p class="hero-sub">Expert fractional CFO advisory, US tax preparation, and outsourced bookkeeping — all from one dedicated team. Serving businesses across the United States.</p>
+
+    <div class="hero-form">
+      <button class="hero-btn-main">Schedule a Free Consultation</button>
+      <a href="#services" class="hero-btn-ghost">Explore Our Services →</a>
+    </div>
+
+    <p class="hero-secondary">No sign-up required</p>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        No long-term contracts
+      </div>
+      <div class="trust-item">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        Figures guarantee
+      </div>
+      <div class="trust-item">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        US-wide &amp; cross-border
+      </div>
+    </div>
+  </div>
+
+  <!-- STACKED CARD DECK -->
+  <div class="hero-right">
+    <div class="dc-stage-wrap">
+      <div class="deck-stage" id="deckStage">
+
+        <!-- CARD 0: CFO Monthly Report -->
+        <div class="deck-card dc-front" id="deck-card-0">
+          <div class="dc-header">
+            <span class="dc-win-dot" style="background:#ff5f57;"></span>
+            <span class="dc-win-dot" style="background:#febc2e;"></span>
+            <span class="dc-win-dot" style="background:#28c840;"></span>
+            <span class="dc-header-title">CFO Monthly Report</span>
+            <span class="dc-live-badge">LIVE</span>
+          </div>
+          <div class="dc-body">
+            <div class="dc-body-label">Cash Position · Mar 2025</div>
+            <div class="dc-amount-row">
+              <span class="dc-amount-big" id="cfo-balance">$284,500</span>
+              <span class="dc-amount-cents">.00</span>
+            </div>
+            <div class="dc-delta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="18 15 12 9 6 15"/></svg>
+              12.4% vs last month
+            </div>
+            <hr class="dc-divider">
+            <div class="dc-section-row">
+              <span class="dc-section-label">Cash Runway</span>
+              <span class="dc-section-value">7.2 Months</span>
+            </div>
+            <div class="dc-progress-track">
+              <div class="dc-progress-fill" id="runway-bar"></div>
+            </div>
+            <div class="dc-tiles">
+              <div class="dc-tile">
+                <div class="dc-tile-label">Burn Rate</div>
+                <div class="dc-tile-value">$38.5k</div>
+              </div>
+              <div class="dc-tile">
+                <div class="dc-tile-label">Monthly Gain</div>
+                <div class="dc-tile-value">↑ 12.4%</div>
+              </div>
+            </div>
+            <div class="dc-card-footer">
+              <div class="dc-footer-left"><span class="dc-avatar"></span><span class="dc-footer-count">+1</span></div>
+              <span class="dc-footer-cta">Review Report →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 1: Revenue Breakdown -->
+        <div class="deck-card dc-mid" id="deck-card-1">
+          <div class="dc-header">
+            <span class="dc-win-dot" style="background:#ff5f57;"></span>
+            <span class="dc-win-dot" style="background:#febc2e;"></span>
+            <span class="dc-win-dot" style="background:#28c840;"></span>
+            <span class="dc-header-title">Revenue Breakdown</span>
+            <span class="dc-live-badge">Q4</span>
+          </div>
+          <div class="dc-body">
+            <div class="dc-body-label">Q4 2025 · Revenue Report</div>
+            <div class="dc-amount-row">
+              <span class="dc-amount-big" id="rev-total">$3,570,000</span>
+            </div>
+            <div class="dc-delta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="18 15 12 9 6 15"/></svg>
+              Net Profit: <span id="rev-profit">$536,100</span>
+            </div>
+            <hr class="dc-divider">
+            <div class="dc-section-row">
+              <span class="dc-section-label">Profit Margin</span>
+              <span class="dc-section-value"><span id="rev-margin">15.0%</span></span>
+            </div>
+            <div class="dc-mini-bars" id="rev-bars">
+              <div class="dc-mb" style="height:50%" data-i="0"></div>
+              <div class="dc-mb" style="height:65%" data-i="1"></div>
+              <div class="dc-mb" style="height:82%" data-i="2"></div>
+              <div class="dc-mb active" style="height:100%" data-i="3"></div>
+              <div class="dc-mb" style="height:88%" data-i="4"></div>
+              <div class="dc-mb" style="height:75%" data-i="5"></div>
+            </div>
+            <div class="dc-mb-lbls" id="rev-lbls">
+              <span>Jul</span><span>Aug</span><span>Sep</span><span class="active">Oct</span><span>Nov</span><span>Dec</span>
+            </div>
+            <div class="dc-card-footer">
+              <div class="dc-footer-left"><span class="dc-avatar"></span><span class="dc-footer-count">+1</span></div>
+              <span class="dc-footer-cta">View Details →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: Tax Compliance -->
+        <div class="deck-card dc-back" id="deck-card-2">
+          <div class="dc-header">
+            <span class="dc-win-dot" style="background:#ff5f57;"></span>
+            <span class="dc-win-dot" style="background:#febc2e;"></span>
+            <span class="dc-win-dot" style="background:#28c840;"></span>
+            <span class="dc-header-title">Tax Compliance</span>
+            <span class="dc-live-badge">FY 2025</span>
+          </div>
+          <div class="dc-body">
+            <div class="dc-body-label">FY 2025</div>
+            <div class="dc-amount-row">
+              <span class="dc-amount-big">$186,000</span>
+            </div>
+            <div class="dc-delta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="18 15 12 9 6 15"/></svg>
+              Tax Saved: $14,200
+            </div>
+            <hr class="dc-divider">
+            <div class="dc-section-row">
+              <span class="dc-section-label">Filing Progress</span>
+              <span class="dc-section-value">Complete</span>
+            </div>
+            <div class="dc-progress-track">
+              <div class="dc-progress-fill" id="filing-bar"></div>
+            </div>
+            <hr class="dc-divider">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div>
+                <div class="dc-tile-label" style="margin-bottom:8px;">Prepared</div>
+                <div class="dc-chk-dot" id="chk0"></div>
+              </div>
+              <div>
+                <div class="dc-tile-label" style="margin-bottom:8px;">Filed</div>
+                <div class="dc-chk-dot" id="chk1"></div>
+              </div>
+            </div>
+            <div class="dc-card-footer">
+              <div class="dc-footer-left"><span class="dc-avatar"></span><span class="dc-footer-count">+1</span></div>
+              <span class="dc-footer-cta">Review Details →</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /deck-stage -->
+
+      <div class="deck-dots" id="deckDots">
+        <span class="deck-dot active" data-i="0"></span>
+        <span class="deck-dot" data-i="1"></span>
+        <span class="deck-dot" data-i="2"></span>
+      </div>
+
+
+    </div><!-- /dc-stage-wrap -->
+  </div>
+</div>
+
+
+
+<!-- ── PARTNER LOGOS ── -->
+<div class="logos">
+  <p class="logos-ttl">Works seamlessly with the platforms you already use</p>
+  <div class="logos-mask">
+    <div class="logos-row">
+      <!-- Set 1 -->
+      <span class="brand">QuickBooks</span>
+      <span class="brand">Xero</span>
+      <span class="brand">Zoho</span>
+      <span class="brand">Mercury</span>
+      <span class="brand">Stripe</span>
+      <span class="brand">Bill.com</span>
+      <!-- Set 2 — exact duplicate for seamless loop -->
+      <span class="brand">QuickBooks</span>
+      <span class="brand">Xero</span>
+      <span class="brand">Zoho</span>
+      <span class="brand">Mercury</span>
+      <span class="brand">Stripe</span>
+      <span class="brand">Bill.com</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ── PROBLEM — intro quote ── -->
+<div class="problem">
+  <div class="prob-inner">
+    <div class="prob-label">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      The challenge
+    </div>
+    <p class="prob-quote">"Is your business growing faster than your finances can keep up?"</p>
+    <p class="prob-body">Most small business owners are exceptional at what they do. But somewhere between day-to-day operations and the bigger picture, the finances get complicated.</p>
+  </div>
+</div>
+
+<!-- ── PAIN POINT INTERACTIVE SECTION ── -->
+<div class="pain-section">
+  <div class="pain-layout">
+
+    <!-- LEFT: tabs -->
+    <div>
+      <p class="pain-intro-lbl">Sound familiar?</p>
+      <h2 class="pain-heading">Three problems we hear<br>from founders every week.</h2>
+
+      <div class="pain-tab active" onmouseenter="setPain(0, this)">
+        <div class="pain-tab-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.2" stroke-linecap="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><line x1="12" y1="1" x2="12" y2="5"/><line x1="5" y1="3" x2="7" y2="7"/></svg>
+        </div>
+        <div class="pain-tab-text">
+          <div class="pain-tab-title">Cash flow feels unpredictable</div>
+          <div class="pain-tab-desc">Revenue is up but cash is always tight. You never know exactly where the money went or when the next gap is coming.</div>
+        </div>
+      </div>
+
+      <div class="pain-tab" onmouseenter="setPain(1, this)">
+        <div class="pain-tab-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <div class="pain-tab-text">
+          <div class="pain-tab-title">Tax season is a last-minute scramble</div>
+          <div class="pain-tab-desc">Every year the deadline arrives and documents are missing, numbers don't reconcile, and there's a frantic rush to pull everything together.</div>
+        </div>
+      </div>
+
+      <div class="pain-tab" onmouseenter="setPain(2, this)">
+        <div class="pain-tab-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.2" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div class="pain-tab-text">
+          <div class="pain-tab-title">The books are always behind</div>
+          <div class="pain-tab-desc">Monthly reports arrive weeks late — if at all. Decisions are made on gut feel because there is no clean, current picture of the numbers.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: card panels -->
+    <div class="pain-cards-col">
+
+      <!-- Panel 0: Cash flow chaos -->
+      <div class="pain-panel active" id="pain-panel-0">
+        <div class="pain-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+            <div><div class="pc-title">Cash Flow</div><div class="pc-sub">Last 6 months</div></div>
+            <span class="warn-badge"><span class="warn-pulse"></span> No visibility</span>
+          </div>
+          <div class="chaos-bars">
+            <div class="cb" style="height:72%;background:#fca5a5;"></div>
+            <div class="cb" style="height:38%;background:#fca5a5;"></div>
+            <div class="cb" style="height:88%;background:#fca5a5;"></div>
+            <div class="cb" style="height:22%;background:#ef4444;"></div>
+            <div class="cb" style="height:60%;background:#fca5a5;"></div>
+            <div class="cb" style="height:45%;background:#ef4444;"></div>
+          </div>
+          <div class="cb-lbls"><span>Oct</span><span>Nov</span><span>Dec</span><span>Jan</span><span>Feb</span><span>Mar</span></div>
+        </div>
+        <div class="pain-card">
+          <div class="pc-row"><span class="pc-lbl">Current balance</span><span style="font-size:12px;font-weight:700;color:#dc2626;">Unknown</span></div>
+          <div class="pc-row"><span class="pc-lbl">Runway estimate</span><span style="font-size:12px;font-weight:700;color:#d97706;">Can't calculate</span></div>
+          <div class="pc-hr"></div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span style="font-size:12px;color:#dc2626;font-weight:600;">3 months of transactions unreconciled</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 1: Tax scramble -->
+      <div class="pain-panel" id="pain-panel-1">
+        <div class="pain-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;">
+            <div><div class="pc-title">Tax Filing Checklist</div><div class="pc-sub">Due in 3 days</div></div>
+            <span class="warn-badge"><span class="warn-pulse"></span> Deadline alert</span>
+          </div>
+          <div class="doc-row">
+            <div class="doc-icon" style="background:#fce5d8;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16h16V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+            <span class="doc-name">P&amp;L Statement</span>
+            <span class="ds-missing">Missing</span>
+          </div>
+          <div class="doc-row">
+            <div class="doc-icon" style="background:#fce5d8;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+            <span class="doc-name">Bank Statements</span>
+            <span class="ds-partial">Partial (4 of 7)</span>
+          </div>
+          <div class="doc-row">
+            <div class="doc-icon" style="background:#fce5d8;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16h16V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+            <span class="doc-name">1099 Forms</span>
+            <span class="ds-missing">Missing</span>
+          </div>
+          <div class="doc-row">
+            <div class="doc-icon" style="background:#d1fae5;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span class="doc-name">Prior Year Return</span>
+            <span class="ds-done">Ready</span>
+          </div>
+        </div>
+        <div class="pain-card" style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;background:#fff5f5;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <div>
+            <div style="font-size:12.5px;font-weight:700;color:#dc2626;">Estimated penalty risk: $2,400+</div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">Late filing + missing documentation</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Books behind -->
+      <div class="pain-panel" id="pain-panel-2">
+        <div class="pain-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;">
+            <div><div class="pc-title">Bookkeeping Status</div><div class="pc-sub">As of today</div></div>
+            <span class="warn-badge"><span class="warn-pulse"></span> 47 days behind</span>
+          </div>
+          <div class="bk-row">
+            <span class="bk-month">January</span>
+            <div class="bk-bar"><div class="bk-fill" style="width:100%;background:#16a34a;"></div></div>
+            <span class="bk-tag" style="background:#d1fae5;color:#065f46;">Complete</span>
+          </div>
+          <div class="bk-row">
+            <span class="bk-month">February</span>
+            <div class="bk-bar"><div class="bk-fill" style="width:60%;background:#d97706;"></div></div>
+            <span class="bk-tag" style="background:#fff3cd;color:#92400e;">Partial</span>
+          </div>
+          <div class="bk-row">
+            <span class="bk-month">March</span>
+            <div class="bk-bar"><div class="bk-fill" style="width:10%;background:#ef4444;"></div></div>
+            <span class="bk-tag" style="background:#fee2e2;color:#991b1b;">Behind</span>
+          </div>
+          <div class="bk-row">
+            <span class="bk-month">April</span>
+            <div class="bk-bar"><div class="bk-fill" style="width:0%;background:#ef4444;"></div></div>
+            <span class="bk-tag" style="background:#fee2e2;color:#991b1b;">Not started</span>
+          </div>
+        </div>
+        <div class="pain-card">
+          <div class="pc-row"><span class="pc-lbl">Last reliable P&amp;L</span><span style="font-size:12px;font-weight:700;color:#d97706;">January 2025</span></div>
+          <div class="pc-row"><span class="pc-lbl">Unreconciled transactions</span><span style="font-size:12px;font-weight:700;color:#dc2626;">214 items</span></div>
+          <div class="pc-hr"></div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span style="font-size:12px;color:#d97706;font-weight:600;">Making decisions without current numbers</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /cards col -->
+  </div><!-- /layout -->
+</div><!-- /pain-section -->
+
+
+<!-- ── SERVICES ── -->
+<section class="sec" id="services">
+  <p class="lbl">What we do</p>
+  <h2 class="h2">Expert financial leadership, without the overhead.</h2>
+  <p class="sub">We give growing businesses access to fractional CFO expertise, precise tax planning, and well-maintained books — all from a team that knows your business.</p>
+
+  <div class="svcs-grid">
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3>Fractional CFO Services</h3>
+      <p>Strategic financial leadership on a part-time basis. Cash flow management, forecasting, financial reporting, and investor-readiness — without the full-time salary.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      </div>
+      <h3>Tax Preparation &amp; Planning</h3>
+      <p>Expert US business tax preparation for S-corps, partnerships, C-corps, and individuals. Year-round tax planning that minimises your liability and eliminates last-minute surprises.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      </div>
+      <h3>Bookkeeping &amp; Accounting</h3>
+      <p>Clean monthly books using QuickBooks, Xero, or Zoho. Monthly financial reports that give you a clear picture of where your business stands — every single month.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <h3>Cross-Border &amp; NRI Tax</h3>
+      <p>Cross-border tax advisory for US businesses and individuals with international operations. FBAR, FATCA, Form 5471, and foreign tax treaty planning.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      </div>
+      <h3>Entity Formation &amp; Compliance</h3>
+      <p>US company formation for LLCs, S-corps, and C-corps. Delaware registration, registered agent services, annual state filings, and ongoing compliance.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+
+    <div class="svc-card">
+      <div class="svc-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2" stroke-linecap="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+      </div>
+      <h3>Financial Advisory</h3>
+      <p>Business valuations, M&amp;A financial support, financial modelling, and strategic planning for major business decisions — at the moments that matter most.</p>
+      <a href="#" class="svc-link">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── ONE TEAM SECTION ── -->
+<section class="collab">
+  <div class="collab-inner">
+
+    <!-- ── LEFT: text ── -->
+    <div class="collab-left">
+      <div class="collab-eyebrow">How We Work</div>
+      <h2 class="collab-title">One team.<br>Complete coverage.<br><em>Your financial picture,<br>never fragmented.</em></h2>
+      <p class="collab-subtitle">Three disciplines working in sync — so nothing falls through the gaps between advisors.</p>
+      <div class="collab-unifier">
+        <span class="collab-unifier-text">All coordinated by <strong>one Figures team</strong> — zero handoff gaps</span>
+      </div>
+    </div>
+
+    <!-- ── RIGHT: orbit diagram ── -->
+    <div class="collab-right">
+      <svg class="collab-diagram" viewBox="0 0 440 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Arc paths for animated dots (clockwise, 120° each) -->
+          <path id="arc1" d="M220,35  A150,150 0 0,1 350,260"/>
+          <path id="arc2" d="M350,260 A150,150 0 0,1 90,260"/>
+          <path id="arc3" d="M90,260  A150,150 0 0,1 220,35"/>
+          <!-- Soft glow for dots -->
+          <filter id="dot-glow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="4" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- Slowly rotating orbit ring -->
+        <circle class="orbit-ring" cx="220" cy="185" r="150"
+          stroke="rgba(255,255,255,0.07)" stroke-width="1" stroke-dasharray="3 8"/>
+
+        <!-- Static arc connection lines (dashed) -->
+        <path d="M220,35  A150,150 0 0,1 350,260" stroke="rgba(223,100,61,0.22)" stroke-width="1.5" stroke-dasharray="5 6"/>
+        <path d="M350,260 A150,150 0 0,1 90,260"  stroke="rgba(223,100,61,0.22)" stroke-width="1.5" stroke-dasharray="5 6"/>
+        <path d="M90,260  A150,150 0 0,1 220,35"  stroke="rgba(223,100,61,0.22)" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+        <!-- Animated dots — one per arc, staggered 1 s apart -->
+        <circle r="5" fill="#df643d" filter="url(#dot-glow)">
+          <animateMotion dur="3s" repeatCount="indefinite" begin="0s"><mpath href="#arc1"/></animateMotion>
+        </circle>
+        <circle r="5" fill="#df643d" filter="url(#dot-glow)">
+          <animateMotion dur="3s" repeatCount="indefinite" begin="1s"><mpath href="#arc2"/></animateMotion>
+        </circle>
+        <circle r="5" fill="#df643d" filter="url(#dot-glow)">
+          <animateMotion dur="3s" repeatCount="indefinite" begin="2s"><mpath href="#arc3"/></animateMotion>
+        </circle>
+
+        <!-- Centre hub -->
+        <circle cx="220" cy="185" r="46" fill="rgba(223,100,61,0.07)" stroke="rgba(223,100,61,0.28)" stroke-width="1.5"/>
+        <circle cx="220" cy="185" r="28" fill="rgba(223,100,61,0.07)" stroke="rgba(223,100,61,0.18)" stroke-width="1"/>
+        <circle cx="220" cy="178" r="6"  fill="#df643d"/>
+        <text x="220" y="200" text-anchor="middle"
+          font-family="Montserrat,sans-serif" font-size="8" font-weight="800"
+          fill="rgba(255,255,255,0.45)" letter-spacing="0.12em">ONE TEAM</text>
+
+        <!-- ── CFO Advisory (top, 270°) ── -->
+        <rect x="152" y="14" width="136" height="42" rx="21"
+          fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+        <!-- trend-up icon (left of text, y-centred in pill) -->
+        <polyline points="162,39 168,33 174,37 182,27"
+          stroke="#df643d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="226" y="41" text-anchor="middle"
+          font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="white">CFO Advisory</text>
+
+        <!-- ── Tax Preparation (bottom-right, 30°) ── -->
+        <rect x="276" y="239" width="148" height="42" rx="21"
+          fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+        <!-- receipt icon -->
+        <rect x="287" y="249" width="10" height="15" rx="1.5"
+          stroke="#df643d" stroke-width="1.5" fill="none"/>
+        <line x1="290" y1="254" x2="295" y2="254" stroke="#df643d" stroke-width="1.1" stroke-linecap="round"/>
+        <line x1="290" y1="258" x2="295" y2="258" stroke="#df643d" stroke-width="1.1" stroke-linecap="round"/>
+        <text x="358" y="265" text-anchor="middle"
+          font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="white">Tax Preparation</text>
+
+        <!-- ── Bookkeeping (bottom-left, 150°) ── -->
+        <rect x="16" y="239" width="148" height="42" rx="21"
+          fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+        <!-- book icon -->
+        <rect x="27" y="249" width="12" height="15" rx="1.5"
+          stroke="#df643d" stroke-width="1.5" fill="none"/>
+        <line x1="32.5" y1="249" x2="32.5" y2="264" stroke="#df643d" stroke-width="1" opacity="0.7"/>
+        <text x="102" y="265" text-anchor="middle"
+          font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="white">Bookkeeping</text>
+
+      </svg>
+    </div><!-- /collab-right -->
+
+  </div><!-- /collab-inner -->
+
+</section>
+
+
+<!-- ── WHY CHOOSE US — horizontal layout, distinct from Numeral ── -->
+<section class="sec" style="background:var(--white);border-top:1px solid var(--border);">
+  <p class="lbl">Why Work With Us</p>
+  <h2 class="h2">What makes us different.</h2>
+
+  <div class="diff-layout">
+    <!-- Tabs -->
+    <div class="diff-tabs-col">
+      <div class="diff-tab active" onmouseenter="setDiff(1, this)">
+        <div class="diff-tab-num">01</div>
+        <div>
+          <div class="diff-tab-title">One Team, Complete Coverage</div>
+          <div class="diff-tab-desc">CFO advisory, tax, and bookkeeping — one integrated service, one complete view of your business.</div>
+        </div>
+      </div>
+      <div class="diff-tab" onmouseenter="setDiff(2, this)">
+        <div class="diff-tab-num">02</div>
+        <div>
+          <div class="diff-tab-title">Expertise Without the Big-Firm Overhead</div>
+          <div class="diff-tab-desc">Senior-level advice and personalised attention at a fraction of what large firms charge.</div>
+        </div>
+      </div>
+      <div class="diff-tab" onmouseenter="setDiff(3, this)">
+        <div class="diff-tab-num">03</div>
+        <div>
+          <div class="diff-tab-title">Your Business, Not a Template</div>
+          <div class="diff-tab-desc">Every client gets a dedicated advisor who truly understands their specific situation and goals.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="diff-cards-col">
+
+      <!-- Panel 1: Services hub -->
+      <div class="diff-panel active" id="diff-panel-1">
+        <div class="diff-card">
+          <div class="diff-card-label">Your financial team</div>
+          <div class="svc-hub">
+            <div class="svc-hub-item">
+              <div class="svc-hub-dot"></div>
+              <div class="svc-hub-name">Fractional CFO Advisory</div>
+              <span class="svc-hub-tag">Active</span>
+            </div>
+            <div class="svc-hub-item">
+              <div class="svc-hub-dot"></div>
+              <div class="svc-hub-name">Tax Preparation &amp; Planning</div>
+              <span class="svc-hub-tag">Active</span>
+            </div>
+            <div class="svc-hub-item">
+              <div class="svc-hub-dot"></div>
+              <div class="svc-hub-name">Bookkeeping &amp; Accounting</div>
+              <span class="svc-hub-tag">Active</span>
+            </div>
+            <div class="svc-hub-divider"></div>
+            <div class="svc-hub-footer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              One team. One relationship. Complete picture.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Cost comparison -->
+      <div class="diff-panel" id="diff-panel-2">
+        <div class="diff-card">
+          <div class="diff-card-label">Cost comparison</div>
+          <div class="compare-grid">
+            <div class="compare-col theirs">
+              <div class="compare-col-head">Big Firm</div>
+              <div class="compare-price">$25,000+<span style="font-size:13px;font-family:Montserrat">/yr</span></div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Rotating staff</div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Generic templates</div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#df643d" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Hard to reach</div>
+            </div>
+            <div class="compare-col ours">
+              <div class="compare-col-head">Our Firm</div>
+              <div class="compare-price">Fraction<span style="font-size:13px;font-family:Montserrat"> of that</span></div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2d7a4f" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dedicated advisor</div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2d7a4f" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Tailored strategy</div>
+              <div class="compare-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2d7a4f" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Always responsive</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Client profile -->
+      <div class="diff-panel" id="diff-panel-3">
+        <div class="diff-card">
+          <div class="diff-card-label">Client profile</div>
+          <div class="profile-header">
+            <div class="profile-avatar">T</div>
+            <div>
+              <div class="profile-name">Tech Innovations LLC</div>
+              <div class="profile-type">SaaS · Series A</div>
+            </div>
+          </div>
+          <div class="profile-rows">
+            <div class="profile-row">
+              <span class="profile-row-lbl">Dedicated Advisor</span>
+              <span class="profile-row-val">R. K. Maru</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-row-lbl">Services</span>
+              <span class="profile-row-val">CFO + Tax + Books</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-row-lbl">Last Review</span>
+              <span class="profile-row-val">March 2025</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-row-lbl">Focus Area</span>
+              <span class="profile-row-val">Series A prep &amp; R&amp;D credit</span>
+            </div>
+            <div class="profile-row">
+              <span class="profile-row-lbl">Status</span>
+              <span class="profile-badge"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>On track</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /diff-cards-col -->
+  </div><!-- /diff-layout -->
+</section>
+
+
+<!-- ── HOW IT WORKS ── -->
+<section class="sec">
+  <p class="lbl">Getting started</p>
+  <h2 class="h2">Simple from day one.</h2>
+  <p class="sub">We've designed the onboarding process to be straightforward — no long forms, no sales pressure.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-n">01</div>
+      <h3>Free Consultation</h3>
+      <p>A no-obligation 30-minute conversation about your business, your current financial setup, and where you want to go. Just a straightforward talk to understand your situation.</p>
+    </div>
+    <div class="step">
+      <div class="step-n">02</div>
+      <h3>Tailored Proposal</h3>
+      <p>We send you a clear proposal: scope of work, specific deliverables, timeline, and investment. You decide what fits. No locked-in packages if they do not suit your business.</p>
+    </div>
+    <div class="step">
+      <div class="step-n">03</div>
+      <h3>We Get to Work</h3>
+      <p>Your dedicated advisor takes ownership of everything in scope — from your first monthly financial report to your next tax filing deadline. You focus on your business; we handle the numbers.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── US MAP SECTION ── -->
+<section class="map-section">
+  <div class="map-head">
+    <p class="lbl">Our reach</p>
+    <h2 class="h2">Serving businesses<br>coast to coast</h2>
+    <p class="sub">We work with business owners, founders, and families across all 50 states. No matter where you are, expert financial guidance is a call away.</p>
+    <div class="map-stats-row">
+      <div class="map-stat"><span class="map-stat-num">50</span><p class="map-stat-lbl">States served</p></div>
+      <div class="map-stat"><span class="map-stat-num">200+</span><p class="map-stat-lbl">Active clients</p></div>
+    </div>
+  </div>
+  <div class="map-wrap">
+    <div id="us-map-container"></div>
+    <div class="map-tooltip" id="mapTooltip"></div>
+  </div>
+</section>
+
+
+<!-- ── FAQ ── -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-left">
+      <p class="lbl">Common Questions</p>
+      <h2 class="h2">Frequently<br><em>Asked</em></h2>
+      <p class="sub" style="margin-top:18px; max-width:300px; font-size:15px;">Everything you need to know before working with us.</p>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Where are you located?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">We serve businesses across the United States. We work with clients nationwide using secure digital tools, video calls, and a dedicated client portal. Most accounting and advisory work is handled digitally regardless of where a firm is located — what matters is the quality of the advice and the responsiveness of your team.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What types of businesses do you work with?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">We primarily work with US small businesses and startups with annual revenue between $500K and $10M, professional services firms, e-commerce companies, and technology startups.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do I have to commit to a long-term contract?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">No. We offer month-to-month arrangements for most services, and all engagements begin with a free consultation where we discuss your specific needs. We earn our clients' continued business through results and service quality, not contractual lock-ins.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How quickly can you get started?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">For most clients, we can begin onboarding within one to two weeks of an agreement. Time-sensitive matters — such as approaching tax deadlines — are always prioritised.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What does your free consultation include?
+          <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">The free consultation is a 30-minute conversation with one of our advisors. We discuss your current financial situation, your goals, and any immediate pain points or upcoming deadlines. By the end, you will have a clear sense of how we can help and what an engagement would look like. No obligation to proceed.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ── DARK CTA ── -->
+<div class="cta-dark">
+  <h2>Ready to take the <em>complexity</em><br>out of your finances?</h2>
+  <p>Your first consultation is free. 30 minutes, no obligation, no sales pressure.</p>
+  <div class="cta-form">
+    <input type="email" placeholder="Enter your work email">
+    <button>Schedule Free Consultation</button>
+  </div>
+</div>
+
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="ft-brand-name">Figures Global Advisors</div>
+      <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Fractional CFO</a></li>
+        <li><a href="#">Tax Preparation</a></li>
+        <li><a href="#">Bookkeeping</a></li>
+        <li><a href="#">Cross-Border Tax</a></li>
+        <li><a href="#">Entity Formation</a></li>
+        <li><a href="#">Financial Advisory</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">Our Approach</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">CFO Guides</a></li>
+        <li><a href="#">Tax Calculator</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Free Consultation</a></li>
+        <li><a href="#">info@figuresglobal.com</a></li>
+        <li><a href="#">+1 (415) 555-0192</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+    <div class="ft-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMobileNav() {
+    const links = document.querySelector('.nav-links');
+    const btn = document.getElementById('nav-hamburger');
+    links.classList.toggle('mobile-open');
+    btn.classList.toggle('open');
+  }
+
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* ── REVENUE CARD: interactive monthly bars ── */
+  (function () {
+    const data = [
+      { period: 'Jul 2025', revenue: 880000,  profit: 132000  },  // 15.0%
+      { period: 'Aug 2025', revenue: 960000,  profit: 153600  },  // 16.0%
+      { period: 'Sep 2025', revenue: 1050000, profit: 147000  },  // 14.0%
+      { period: 'Oct 2025', revenue: 1240000, profit: 198400  },  // 16.0%
+      { period: 'Nov 2025', revenue: 1180000, profit: 165200  },  // 14.0%
+      { period: 'Dec 2025', revenue: 1150000, profit: 172500  },  // 15.0%
+    ];
+    const defRev = 1240000 + 1180000 + 1150000; // $3,570,000
+    const defPro = 198400  + 165200  + 172500;  // $536,100
+    const bars = document.querySelectorAll('#rev-bars .dc-mb');
+    const lbls = document.querySelectorAll('#rev-lbls span');
+    const periodEl = document.getElementById('rev-period');
+    const totalEl  = document.getElementById('rev-total');
+    const profitEl = document.getElementById('rev-profit');
+    const marginEl = document.getElementById('rev-margin');
+
+    function fmt(n) { return '$' + n.toLocaleString(); }
+    function pct(r, p) { return (p / r * 100).toFixed(1) + '%'; }
+
+    function setActive(i) {
+      bars.forEach((b, j) => b.classList.toggle('active', j === i));
+      lbls.forEach((l, j) => l.classList.toggle('active', j === i));
+      if (i === -1) {
+        periodEl.textContent = 'Q4 2025';
+        totalEl.textContent  = fmt(defRev);
+        profitEl.textContent = fmt(defPro);
+        marginEl.textContent = pct(defRev, defPro);
+      } else {
+        const d = data[i];
+        periodEl.textContent = d.period;
+        totalEl.textContent  = fmt(d.revenue);
+        profitEl.textContent = fmt(d.profit);
+        marginEl.textContent = pct(d.revenue, d.profit);
+      }
+    }
+
+    bars.forEach((bar, i) => {
+      bar.addEventListener('mouseenter', () => setActive(i));
+      bar.addEventListener('mouseleave', () => setActive(3)); // default to Oct
+    });
+  }());
+
+  /* ── CFO CARD: animate runway bar + count up balance ── */
+  (function () {
+    setTimeout(() => {
+      const bar = document.getElementById('runway-bar');
+      if (bar) bar.style.width = '62%';
+    }, 400);
+
+    const el = document.getElementById('cfo-balance');
+    if (!el) return;
+    const target = 284500; let start = null;
+    function tick(ts) {
+      if (!start) start = ts;
+      const p = Math.min((ts - start) / 1400, 1);
+      el.textContent = '$' + Math.floor(p * target).toLocaleString();
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    setTimeout(() => requestAnimationFrame(tick), 300);
+  }());
+
+  /* ── TAX CARD: sequential tick animation ── */
+  (function () {
+    const svgTick = '<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#065f46" stroke-width="3.5"><polyline points="20 6 9 17 4 12"/></svg>';
+    [0, 1].forEach(i => {
+      setTimeout(() => {
+        const dot = document.getElementById('chk' + i);
+        const lbl = document.getElementById('chk-lbl' + i);
+        if (dot) { dot.classList.add('done'); dot.innerHTML = svgTick; }
+        if (lbl) lbl.classList.add('done');
+      }, 1000 + i * 900);
+    });
+    setTimeout(() => {
+      const fb = document.getElementById('filing-bar');
+      if (fb) fb.style.width = '100%';
+    }, 600);
+  }());
+
+  /* ── DECK CARD CYCLER ── */
+  (function () {
+    const states = ['dc-front', 'dc-mid', 'dc-back'];
+    const cards = [
+      document.getElementById('deck-card-0'),
+      document.getElementById('deck-card-1'),
+      document.getElementById('deck-card-2')
+    ];
+    const dots = document.querySelectorAll('.deck-dot');
+    let active = 0;
+
+    function applyStates() {
+      cards.forEach((card, i) => {
+        if (!card) return;
+        card.className = 'deck-card ' + states[(i - active + 3) % 3];
+      });
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === active));
+    }
+    applyStates();
+    dots.forEach(dot => dot.addEventListener('click', () => {
+      active = parseInt(dot.dataset.i);
+      applyStates();
+    }));
+    setInterval(() => { active = (active + 1) % 3; applyStates(); }, 3500);
+  }());
+
+  function setDiff(index, el) {
+    document.querySelectorAll('.diff-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.diff-panel').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('diff-panel-' + index).classList.add('active');
+  }
+
+  function setPain(index, el) {
+    document.querySelectorAll('.pain-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.pain-panel').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('pain-panel-' + index).classList.add('active');
+  }
+
+
+</script>
+
+<!-- D3 + TopoJSON for accurate US map -->
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script>
+(function () {
+  const W = 900, H = 560;
+  const svg = d3.select('#us-map-container')
+    .append('svg')
+    .attr('class', 'us-map')
+    .attr('viewBox', `0 0 ${W} ${H}`)
+    .style('width', '100%').style('height', 'auto');
+
+  const projection = d3.geoAlbersUsa().scale(1160).translate([W / 2, H / 2]);
+  const pathGen = d3.geoPath().projection(projection);
+  const tooltip = document.getElementById('mapTooltip');
+
+  const fipsName = {
+    "01":"Alabama","02":"Alaska","04":"Arizona","05":"Arkansas","06":"California",
+    "08":"Colorado","09":"Connecticut","10":"Delaware","11":"Washington D.C.",
+    "12":"Florida","13":"Georgia","15":"Hawaii","16":"Idaho","17":"Illinois",
+    "18":"Indiana","19":"Iowa","20":"Kansas","21":"Kentucky","22":"Louisiana",
+    "23":"Maine","24":"Maryland","25":"Massachusetts","26":"Michigan","27":"Minnesota",
+    "28":"Mississippi","29":"Missouri","30":"Montana","31":"Nebraska","32":"Nevada",
+    "33":"New Hampshire","34":"New Jersey","35":"New Mexico","36":"New York",
+    "37":"North Carolina","38":"North Dakota","39":"Ohio","40":"Oklahoma","41":"Oregon",
+    "42":"Pennsylvania","44":"Rhode Island","45":"South Carolina","46":"South Dakota",
+    "47":"Tennessee","48":"Texas","49":"Utah","50":"Vermont","51":"Virginia",
+    "53":"Washington","54":"West Virginia","55":"Wisconsin","56":"Wyoming"
+  };
+  const fipsAbbr = {
+    "01":"AL","02":"AK","04":"AZ","05":"AR","06":"CA","08":"CO","09":"CT","10":"DE",
+    "11":"DC","12":"FL","13":"GA","15":"HI","16":"ID","17":"IL","18":"IN","19":"IA",
+    "20":"KS","21":"KY","22":"LA","23":"ME","24":"MD","25":"MA","26":"MI","27":"MN",
+    "28":"MS","29":"MO","30":"MT","31":"NE","32":"NV","33":"NH","34":"NJ","35":"NM",
+    "36":"NY","37":"NC","38":"ND","39":"OH","40":"OK","41":"OR","42":"PA","44":"RI",
+    "45":"SC","46":"SD","47":"TN","48":"TX","49":"UT","50":"VT","51":"VA","53":"WA",
+    "54":"WV","55":"WI","56":"WY"
+  };
+
+  d3.json('https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json').then(us => {
+    const states = topojson.feature(us, us.objects.states);
+
+    // State fills
+    svg.selectAll('.state')
+      .data(states.features)
+      .enter().append('path')
+      .attr('class', 'state')
+      .attr('d', pathGen)
+      .on('mousemove', (event, d) => {
+        const id = String(d.id).padStart(2, '0');
+        tooltip.textContent = fipsName[id] || '';
+        tooltip.style.left = event.clientX + 'px';
+        tooltip.style.top  = event.clientY + 'px';
+        tooltip.classList.add('show');
+      })
+      .on('mouseleave', () => tooltip.classList.remove('show'));
+
+    // Internal state borders (mesh)
+    svg.append('path')
+      .datum(topojson.mesh(us, us.objects.states, (a, b) => a !== b))
+      .attr('class', 'state-mesh').attr('d', pathGen);
+
+    // Outer nation border
+    svg.append('path')
+      .datum(topojson.merge(us, us.objects.states.geometries))
+      .attr('class', 'nation-border').attr('d', pathGen);
+
+    // State abbreviation labels
+    svg.selectAll('.state-label')
+      .data(states.features)
+      .enter().append('text')
+      .attr('class', 'state-label')
+      .attr('transform', d => {
+        const c = pathGen.centroid(d);
+        return (c && !isNaN(c[0]) && !isNaN(c[1])) ? `translate(${c})` : 'translate(-999,-999)';
+      })
+      .text(d => fipsAbbr[String(d.id).padStart(2, '0')] || '');
+  });
+}());
+</script>
+
+<script>
+/* ── CUSTOM CURSOR ── */
+(function () {
+  const ring = document.getElementById('cursor-ring');
+  const dot  = document.getElementById('cursor-dot');
+  if (!ring || !dot) return;
+
+  /* Ring position lags behind with lerp for a smooth floating feel */
+  let mx = -100, my = -100;   // mouse (exact)
+  let rx = -100, ry = -100;   // ring (lagged)
+  const LERP = 0.12;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX;
+    my = e.clientY;
+    dot.style.left = mx + 'px';
+    dot.style.top  = my + 'px';
+  });
+
+  (function animate() {
+    rx += (mx - rx) * LERP;
+    ry += (my - ry) * LERP;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(animate);
+  }());
+
+  /* Hover state on interactive elements */
+  const hoverSel = 'a, button, [role="button"], input, textarea, select, label, .float-card, .diff-tab, .pain-card';
+  document.addEventListener('mouseover', e => {
+    if (e.target.closest(hoverSel)) document.body.classList.add('cursor-hover');
+  });
+  document.addEventListener('mouseout', e => {
+    if (e.target.closest(hoverSel)) document.body.classList.remove('cursor-hover');
+  });
+
+  /* Click state */
+  document.addEventListener('mousedown', () => {
+    document.body.classList.add('cursor-click');
+    document.body.classList.remove('cursor-hover');
+  });
+  document.addEventListener('mouseup', () => {
+    document.body.classList.remove('cursor-click');
+  });
+
+  /* Hide when mouse leaves window */
+  document.addEventListener('mouseleave', () => {
+    ring.style.opacity = '0';
+    dot.style.opacity  = '0';
+  });
+  document.addEventListener('mouseenter', () => {
+    ring.style.opacity = '';
+    dot.style.opacity  = '';
+  });
+}());
+</script>
+
+</body>
+</html>

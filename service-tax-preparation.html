@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US Business Tax Preparation & Planning | Figures Global Advisors</title>
+  <meta name="description" content="Expert US business tax preparation and year-round planning for S-Corps, partnerships, C-Corps, and individuals. Figures Global Advisors — never miss a deadline, never overpay.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "US Business Tax Preparation & Planning",
+        "description": "Expert preparation of business and individual tax returns — 1120-S, 1065, 1120, 1040, FBAR, 5471, 5472 — combined with year-round strategic tax planning for growing US businesses.",
+        "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+        "areaServed": "US",
+        "url": "https://figuresglobal.com/services/tax-preparation"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What business tax returns do you prepare?", "acceptedAnswer": { "@type": "Answer", "text": "We prepare all major US business and individual tax returns, including Form 1120-S for S-Corporations, Form 1065 for partnerships and multi-member LLCs, Form 1120 and 1120-F for C-Corporations, Schedule C and Form 1040 for sole proprietors and individuals with business income, and international compliance forms including FBAR, Form 5471, and Form 5472." } },
+          { "@type": "Question", "name": "Do you handle tax planning, or just filing?", "acceptedAnswer": { "@type": "Answer", "text": "Both. Filing without planning is like printing a report card you never studied for. Our team works with you throughout the year — reviewing estimated payments, optimizing entity structure, identifying deductions, and timing income and expenses — so your tax return reflects strategy, not surprise." } },
+          { "@type": "Question", "name": "When do I need to file my business return?", "acceptedAnswer": { "@type": "Answer", "text": "S-Corp (1120-S) and Partnership (1065) returns are due March 15. C-Corp (1120) and individual (1040) returns are due April 15. Extensions are available — S-Corp and partnership extensions go to September 15; individual extensions go to October 15. We track all deadlines for you and file extensions when needed." } },
+          { "@type": "Question", "name": "What if I missed a deadline?", "acceptedAnswer": { "@type": "Answer", "text": "Act quickly. The IRS charges both failure-to-file and failure-to-pay penalties, which compound monthly. We handle late filings, penalty abatement requests, and IRS correspondence. The sooner you engage us, the more options we have to reduce your exposure." } },
+          { "@type": "Question", "name": "Can you handle international tax filings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We prepare FBAR (FinCEN 114) for foreign account reporting, Form 5471 for US shareholders of foreign corporations, and Form 5472 for foreign-owned US corporations. We also advise on treaty positions and foreign tax credit optimization." } },
+          { "@type": "Question", "name": "How does your process work?", "acceptedAnswer": { "@type": "Answer", "text": "We start with a brief onboarding call to understand your entity structure and situation. You share documents via our secure portal. We prepare a draft return, review it with you on a call, incorporate any changes, and file electronically. You receive a full copy of your filed return and a planning summary with action items for the coming year." } },
+          { "@type": "Question", "name": "What do you need from me to get started?", "acceptedAnswer": { "@type": "Answer", "text": "Prior year returns, your bookkeeping records or QuickBooks/Xero access, and any IRS notices or correspondence you have received. If your books are not ready, our bookkeeping team can clean them up before we file — so everything flows from one place." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; cursor: none; }
+
+    /* ── Custom cursor ── */
+    #cursor-ring { position: fixed; width: 36px; height: 36px; border: 2px solid var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); transition: width .2s, height .2s, opacity .2s; z-index: 9999; }
+    #cursor-dot  { position: fixed; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); z-index: 9999; }
+
+    /* ── Navbar ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; height: 64px; background: var(--dark); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; z-index: 1000; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px; transition: color .25s; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 600px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── Hero ── */
+    .hero { background: var(--dark); padding-top: 64px; min-height: 86vh; padding-left: 80px; padding-right: 80px; display: flex; align-items: center; position: relative; overflow: hidden; }
+    .hero-dot-grid { position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px); background-size: 24px 24px; opacity: 0.37; pointer-events: none; }
+    .hero-glow { position: absolute; bottom: -80px; right: -80px; width: 560px; height: 560px; background: radial-gradient(circle, rgba(223,100,61,0.1) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { width: 100%; position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; padding: 80px 0; z-index: 2; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28); color: #f4a07a; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; padding: 6px 14px; border-radius: 100px; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(32px, 3.8vw, 52px); font-weight: 800; color: #fff; line-height: 1.12; letter-spacing: -1px; margin-bottom: 20px; }
+    .hero h1 em { color: var(--accent); font-style: normal; }
+    .hero-body { color: rgba(255,255,255,0.65); font-size: 16px; line-height: 1.75; margin-bottom: 36px; }
+    .hero-actions { display: flex; gap: 14px; align-items: center; }
+    .hero-btn-primary { padding: 14px 28px; background: var(--accent); border: none; border-radius: 10px; color: #fff; font-family: inherit; font-size: 15px; font-weight: 700; cursor: none; transition: background .2s; }
+    .hero-btn-primary:hover { background: var(--accent-h); }
+    .hero-btn-secondary { padding: 14px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25); border-radius: 10px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 15px; font-weight: 600; cursor: none; transition: border-color .2s, color .2s; }
+    .hero-btn-secondary:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* Hero answer card */
+    .hero-card { background: var(--white); border-radius: 20px; padding: 32px; box-shadow: 0 20px 56px rgba(0,0,0,0.36), 0 4px 12px rgba(0,0,0,0.16); }
+    .hero-card-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 14px; }
+    .hero-card-q { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 20px; line-height: 1.5; }
+    .hero-forms { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .hero-form-pill { background: var(--cream); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
+    .hero-form-pill .form-number { font-size: 13px; font-weight: 800; color: var(--accent); margin-bottom: 3px; }
+    .hero-form-pill .form-desc { font-size: 11px; color: var(--muted); line-height: 1.4; }
+    .hero-form-pill.wide { grid-column: span 2; }
+    .hero-card-footer { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .hcf-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 10px; }
+    .hcf-row { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--dark); margin-bottom: 7px; line-height: 1.3; }
+    .hcf-row:last-child { margin-bottom: 0; }
+    .hcf-tag { font-size: 11px; font-weight: 700; color: var(--accent); background: rgba(223,100,61,0.08); padding: 2px 8px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; }
+
+    /* ── TAX CARD ANIMATIONS ── */
+    @keyframes cardIn  { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pillIn  { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    @keyframes rowIn   { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    .hero-card { animation: cardIn 0.55s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+    .hero-form-pill { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .hero-form-pill:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.09); }
+    .hero-form-pill:nth-child(1) { animation: pillIn 0.38s ease-out 0.40s both; }
+    .hero-form-pill:nth-child(2) { animation: pillIn 0.38s ease-out 0.53s both; }
+    .hero-form-pill:nth-child(3) { animation: pillIn 0.38s ease-out 0.66s both; }
+    .hero-form-pill:nth-child(4) { animation: pillIn 0.38s ease-out 0.79s both; }
+    .hero-form-pill:nth-child(5) { animation: pillIn 0.38s ease-out 0.92s both; }
+    .hcf-row { transition: transform 0.15s ease; }
+    .hcf-row:hover { transform: translateX(3px); }
+
+    /* ── Section shared ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.13em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; margin-bottom: 18px; }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { color: var(--muted); font-size: 16px; line-height: 1.75; }
+
+    /* ── Problem section ── */
+    .problem { background: var(--white); padding: 96px 80px; }
+    .problem-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .problem-pains { display: flex; flex-direction: column; gap: 16px; margin-top: 10px; }
+    .pain-row { display: flex; align-items: flex-start; gap: 14px; padding: 18px 20px; background: #fff8f6; border: 1px solid #fcddd5; border-radius: 12px; }
+    .pain-icon { width: 36px; height: 36px; background: #fde8e0; border-radius: 9px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .pain-icon svg { width: 16px; height: 16px; color: var(--accent); }
+    .pain-text { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.5; }
+    .pain-text span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); margin-top: 3px; }
+
+    /* ── Return Types (interactive tabs) ── */
+    .returns { background: var(--cream); padding: 96px 80px; }
+    .returns-header { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .returns-tabs { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; justify-content: center; }
+    .ret-tab { padding: 10px 22px; border: 1.5px solid var(--border); border-radius: 100px; font-size: 13px; font-weight: 700; color: var(--muted); background: var(--white); cursor: none; transition: all .2s; white-space: nowrap; }
+    .ret-tab.active, .ret-tab:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .returns-panel-wrap { position: relative; min-height: 320px; }
+    .ret-panel { display: none; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 40px; }
+    .ret-panel.active { display: grid; }
+    .ret-panel-left {}
+    .ret-badge { display: inline-block; background: #fde8e0; color: var(--accent); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; padding: 5px 12px; border-radius: 6px; margin-bottom: 16px; }
+    .ret-panel h3 { font-size: 22px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.3px; }
+    .ret-panel .ret-desc { color: var(--muted); font-size: 15px; line-height: 1.7; margin-bottom: 24px; }
+    .ret-includes { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .ret-includes li { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text); font-weight: 500; }
+    .ret-includes li::before { content: ''; width: 18px; height: 18px; background: #fde8e0; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Cpath d='M2 5l2.5 2.5L8 3' stroke='%23df643d' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: center; margin-top: 2px; }
+    .ret-panel-right {}
+    .ret-deadline-card { background: var(--cream); border-radius: 14px; padding: 24px; margin-bottom: 16px; }
+    .ret-deadline-card .dc-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 8px; }
+    .ret-deadline-card .dc-date { font-size: 20px; font-weight: 800; color: var(--accent); margin-bottom: 4px; }
+    .ret-deadline-card .dc-note { font-size: 13px; color: var(--muted); }
+    .ret-tip { background: #fff8f6; border: 1px solid #fcddd5; border-radius: 14px; padding: 20px 22px; }
+    .ret-tip .tip-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.13em; color: var(--accent); margin-bottom: 8px; }
+    .ret-tip p { font-size: 13.5px; color: var(--text); line-height: 1.65; font-weight: 500; }
+
+    /* ── Tax Planning section ── */
+    section.planning { background: var(--cream-dk); padding: 96px 80px; }
+    .planning-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .planning-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .plan-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 22px; transition: border-color .2s, box-shadow .2s; }
+    .plan-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .plan-card-icon { width: 40px; height: 40px; background: #fde8e0; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .plan-card-icon svg { width: 18px; height: 18px; color: var(--accent); }
+    .plan-card h4 { font-size: 14px; font-weight: 800; margin-bottom: 6px; }
+    .plan-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ── Who We Serve ── */
+    .who { background: var(--white); padding: 96px 80px; }
+    .who-header { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .who-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .who-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px 22px; text-align: center; transition: border-color .2s, box-shadow .2s, transform .2s; }
+    .who-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); transform: translateY(-3px); }
+    .who-icon { width: 52px; height: 52px; background: #fde8e0; border-radius: 13px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .who-icon svg { width: 24px; height: 24px; color: var(--accent); }
+    .who-card h4 { font-size: 14px; font-weight: 800; margin-bottom: 8px; }
+    .who-card p { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+
+    /* ── Tax Deadlines grid ── */
+    .deadlines { background: var(--cream); padding: 96px 80px; }
+    .deadlines-header { text-align: center; max-width: 680px; margin: 0 auto 48px; }
+    .dl-legend { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+    .dl-legend-item { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; color: var(--muted); }
+    .dl-legend-dot { width: 10px; height: 10px; min-width: 10px; min-height: 10px; max-width: 10px; max-height: 10px; border-radius: 50%; flex-shrink: 0; display: block; }
+    .dl-legend-dot.filing  { background: var(--accent); }
+    .dl-legend-dot.quarterly { background: #5b8def; }
+    .dl-legend-dot.extension { background: var(--muted); }
+    .dl-legend-dot.planning { background: #3dae7a; }
+    .deadline-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .dl-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; display: flex; align-items: flex-start; gap: 18px; transition: box-shadow .2s; border-left-width: 4px; }
+    .dl-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.07); }
+    .dl-card.filing   { border-left-color: var(--accent); }
+    .dl-card.quarterly { border-left-color: #5b8def; }
+    .dl-card.extension { border-left-color: var(--muted); }
+    .dl-card.planning  { border-left-color: #3dae7a; }
+    .dl-card-badge { flex-shrink: 0; border-radius: 10px; padding: 8px 12px; text-align: center; min-width: 58px; }
+    .dl-card.filing    .dl-card-badge { background: #fde8e0; }
+    .dl-card.quarterly .dl-card-badge { background: #e8effe; }
+    .dl-card.extension .dl-card-badge { background: var(--cream-dk); }
+    .dl-card.planning  .dl-card-badge { background: #e0f4ec; }
+    .dl-card-badge .badge-month { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+    .dl-card.filing    .dl-card-badge .badge-month { color: var(--accent); }
+    .dl-card.quarterly .dl-card-badge .badge-month { color: #4a78d4; }
+    .dl-card.extension .dl-card-badge .badge-month { color: var(--muted); }
+    .dl-card.planning  .dl-card-badge .badge-month { color: #2e8f62; }
+    .dl-card-badge .badge-day { font-size: 28px; font-weight: 800; line-height: 1.1; color: var(--text); }
+    .dl-card-content { flex: 1; min-width: 0; }
+    .dl-type-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 4px; }
+    .dl-card.filing    .dl-type-label { color: var(--accent); }
+    .dl-card.quarterly .dl-type-label { color: #4a78d4; }
+    .dl-card.extension .dl-type-label { color: var(--muted); }
+    .dl-card.planning  .dl-type-label { color: #2e8f62; }
+    .dl-card-content h4 { font-size: 14px; font-weight: 800; margin-bottom: 5px; line-height: 1.3; }
+    .dl-card-content p { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+    .dl-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 10px; }
+    .dl-tag { font-size: 10.5px; font-weight: 600; padding: 2px 8px; border-radius: 100px; background: var(--cream); color: var(--muted); }
+
+    /* ── Related Services ── */
+    .related { background: var(--white); padding: 96px 80px; }
+    .related-header { text-align: center; max-width: 560px; margin: 0 auto 48px; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .related-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 32px; text-decoration: none; color: inherit; transition: border-color .2s, box-shadow .2s, transform .2s; display: block; }
+    .related-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); transform: translateY(-3px); }
+    .related-card .rc-icon { width: 46px; height: 46px; background: #fde8e0; border-radius: 11px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+    .related-card .rc-icon svg { width: 22px; height: 22px; color: var(--accent); }
+    .related-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+    .related-card p { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+    .related-card .rc-link { font-size: 13px; font-weight: 700; color: var(--accent); display: flex; align-items: center; gap: 6px; }
+    .related-card .rc-link svg { width: 14px; height: 14px; transition: transform .2s; }
+    .related-card:hover .rc-link svg { transform: translateX(3px); }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; cursor: pointer; background: transparent; font-size: 14.5px; font-weight: 700; color: var(--dark); width: 100%; text-align: left; border: none; font-family: inherit; transition: background .15s; }
+    .faq-q:hover { background: #faf9f7; }
+    .faq-item.open .faq-q { background: #faf9f7; color: var(--accent); }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .25s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); stroke: var(--accent); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner { padding: 0 24px 20px; font-size: 14px; color: var(--muted); line-height: 1.72; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── PLATFORM LOGOS STRIP ── */
+    .logos { background: var(--cream-dk); border-top: 1px solid rgba(0,0,0,0.07); border-bottom: 1px solid rgba(0,0,0,0.07); padding: 16px 0; overflow: hidden; }
+    .logos-ttl { text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(0,0,0,0.38); margin-bottom: 10px; }
+    .logos-mask { overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .logos-row { display: flex; align-items: center; width: max-content; animation: ticker 22s linear infinite; }
+    .logos-row:hover { animation-play-state: paused; }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: -0.2px; color: rgba(0,0,0,0.52); padding: 4px 20px; white-space: nowrap; flex-shrink: 0; position: relative; transition: color 0.2s; }
+    .brand:hover { color: var(--accent); }
+    .brand + .brand::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 1px; height: 14px; background: rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ── Navbar ── -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-active">
+          Services
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="svc-dropdown">
+          <div class="svc-dropdown-grid">
+            <a href="service-fractional-cfo.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+              <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+            </a>
+            <a href="service-tax-preparation.html" class="svc-drop-item current-page">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+              <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+            </a>
+            <a href="service-bookkeeping.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+              <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+            </a>
+            <a href="service-cross-border-tax.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+            </a>
+            <a href="service-entity-formation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+              <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+            </a>
+            <a href="service-financial-advisory.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+              <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+            </a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">
+          Industries
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="ind-dropdown">
+          <div class="ind-items-grid">
+            <a href="industry-startups.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+              <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+              <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+            </a>
+            <a href="industry-professional-services.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+              <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+              <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+              <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+              <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+              <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+            </a>
+            <a href="industry-franchise.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+              <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+            </a>
+          </div>
+          <div class="ind-promo">
+            <div class="ind-promo-eyebrow">Free Consultation</div>
+            <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+            <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+            <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="how-we-work.html">How We Work</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn-ghost">Log In</a>
+      <a href="#" class="btn-cta">Free Consultation</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-dot-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Tax Preparation &amp; Planning
+        </div>
+        <h1>US Business Tax<br><em>Preparation</em> and<br>Planning</h1>
+        <p class="hero-body">Year-round tax strategy for S-Corps, partnerships, C-Corps, and individuals with business income — so filing season is a formality, not a scramble. We prepare every major US business return, manage all deadlines, and build a proactive plan so your tax bill never comes as a surprise.</p>
+        <div class="hero-actions">
+          <button class="hero-btn-primary">Schedule a Tax Review</button>
+          <button class="hero-btn-secondary">See What We File →</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-label">Returns We Prepare</div>
+          <div class="hero-card-q">Which tax forms does your business need?</div>
+          <div class="hero-forms">
+            <div class="hero-form-pill">
+              <div class="form-number">Form 1120-S</div>
+              <div class="form-desc">S-Corporation annual return</div>
+            </div>
+            <div class="hero-form-pill">
+              <div class="form-number">Form 1065</div>
+              <div class="form-desc">Partnership &amp; multi-member LLC</div>
+            </div>
+            <div class="hero-form-pill">
+              <div class="form-number">Form 1120</div>
+              <div class="form-desc">C-Corporation / 1120-F foreign corp</div>
+            </div>
+            <div class="hero-form-pill">
+              <div class="form-number">Form 1040</div>
+              <div class="form-desc">Individual with business income</div>
+            </div>
+            <div class="hero-form-pill wide">
+              <div class="form-number">FBAR · Form 5471 · Form 5472</div>
+              <div class="form-desc">International &amp; foreign account compliance</div>
+            </div>
+          </div>
+          <div class="hero-card-footer">
+            <div class="hcf-eyebrow">Always included</div>
+            <div class="hcf-row">
+              <span class="hcf-tag">✓</span>
+              <span>Year-round planning, not just April filing</span>
+            </div>
+            <div class="hcf-row">
+              <span class="hcf-tag">✓</span>
+              <span>All deadlines tracked &amp; extensions filed for you</span>
+            </div>
+            <div class="hcf-row">
+              <span class="hcf-tag">✓</span>
+              <span>IRS notices and correspondence handled</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tax Software Logos ── -->
+  <div class="logos">
+    <p class="logos-ttl">Tax software we work with</p>
+    <div class="logos-mask">
+      <div class="logos-row">
+        <span class="brand">Intuit ProConnect</span>
+        <span class="brand">TurboTax Business</span>
+        <span class="brand">Drake Tax</span>
+        <span class="brand">UltraTax CS</span>
+        <span class="brand">Lacerte</span>
+        <span class="brand">Intuit ProConnect</span>
+        <span class="brand">TurboTax Business</span>
+        <span class="brand">Drake Tax</span>
+        <span class="brand">UltraTax CS</span>
+        <span class="brand">Lacerte</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Problem ── -->
+  <section class="problem">
+    <div class="problem-inner">
+      <div>
+        <div class="section-eyebrow">The Problem</div>
+        <h2 class="section-h2">Tax Season Should Not Feel Like a <em>Fire Drill</em> Every Year</h2>
+        <p class="section-body">Most business owners spend weeks chasing documents, second-guessing deductions, and paying more than they should — because their accountant only shows up in April.</p>
+      </div>
+      <div class="problem-pains">
+        <div class="pain-row">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="pain-text">
+            Surprise tax bills in April
+            <span>Estimated payments were guesswork. Now there's a balance due with penalties on top.</span>
+          </div>
+        </div>
+        <div class="pain-row">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="pain-text">
+            Missed deadlines &amp; late penalties
+            <span>S-Corp and partnership returns are due March 15 — two weeks before most people think tax season starts.</span>
+          </div>
+        </div>
+        <div class="pain-row">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="pain-text">
+            Deductions left on the table
+            <span>Without year-round planning, retirement contributions, entity elections, and timing strategies get missed permanently.</span>
+          </div>
+        </div>
+        <div class="pain-row">
+          <div class="pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="1" y1="1" x2="23" y2="23"/><path d="M9 9v3a3 3 0 005.12 2.12M15 9.34V4a3 3 0 00-5.94-.6"/><path d="M17 16.95A7 7 0 015 12v-2m14 0v2a7 7 0 01-.11 1.23M12 20v4M8 20h8"/></svg>
+          </div>
+          <div class="pain-text">
+            Wrong entity, wrong tax treatment
+            <span>Operating as an LLC when an S-Corp election could save $10K+ in self-employment taxes. The window to fix it closes.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Return Types ── -->
+  <section class="returns">
+    <div class="returns-header">
+      <div class="section-eyebrow">What We Prepare</div>
+      <h2 class="section-h2">Every Return Type,<br><em>Done Right</em></h2>
+      <p class="section-body" style="margin-top:0">Hover to explore each return we prepare — and what's included beyond the form itself.</p>
+    </div>
+    <div class="returns-tabs">
+      <button class="ret-tab active" onmouseenter="activateReturn(0)">S-Corporation (1120-S)</button>
+      <button class="ret-tab" onmouseenter="activateReturn(1)">Partnership &amp; LLC (1065)</button>
+      <button class="ret-tab" onmouseenter="activateReturn(2)">C-Corporation (1120)</button>
+      <button class="ret-tab" onmouseenter="activateReturn(3)">Individual (1040)</button>
+      <button class="ret-tab" onmouseenter="activateReturn(4)">International Forms</button>
+    </div>
+    <div class="returns-panel-wrap">
+
+      <!-- Panel 0: S-Corp -->
+      <div class="ret-panel active">
+        <div class="ret-panel-left">
+          <div class="ret-badge">Form 1120-S</div>
+          <h3>S-Corporation Return</h3>
+          <p class="ret-desc">Your S-Corp return flows through to your personal return via Schedule K-1. We make sure the income, deductions, and shareholder allocations are accurate — and that you're not overpaying in distributions or salary.</p>
+          <ul class="ret-includes">
+            <li>Form 1120-S preparation &amp; e-file</li>
+            <li>Schedule K-1 for each shareholder</li>
+            <li>Reasonable compensation review</li>
+            <li>Depreciation &amp; Section 179 optimization</li>
+            <li>State return preparation (all 50 states)</li>
+            <li>Coordination with your personal 1040</li>
+          </ul>
+        </div>
+        <div class="ret-panel-right">
+          <div class="ret-tip">
+            <div class="tip-label">Planning Insight</div>
+            <p>S-Corp shareholders must take a "reasonable salary" before distributions. Getting this ratio wrong triggers IRS scrutiny — and retroactive payroll taxes. We review and document this every year.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 1: Partnership -->
+      <div class="ret-panel">
+        <div class="ret-panel-left">
+          <div class="ret-badge">Form 1065</div>
+          <h3>Partnership &amp; Multi-Member LLC</h3>
+          <p class="ret-desc">Partnerships and multi-member LLCs file Form 1065 as an informational return — income, credits, and deductions then flow to each partner's K-1. Clean allocations prevent partner disputes and IRS notices.</p>
+          <ul class="ret-includes">
+            <li>Form 1065 preparation &amp; e-file</li>
+            <li>Schedule K-1 for each partner/member</li>
+            <li>Guaranteed payments treatment</li>
+            <li>Capital account maintenance</li>
+            <li>State return preparation</li>
+            <li>Review of operating agreement for tax consistency</li>
+          </ul>
+        </div>
+        <div class="ret-panel-right">
+          <div class="ret-tip">
+            <div class="tip-label">Planning Insight</div>
+            <p>Late K-1s create a domino effect — partners can't file their personal returns on time. We aim to have all K-1s delivered no later than February 28 so partners aren't holding things up downstream.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: C-Corp -->
+      <div class="ret-panel">
+        <div class="ret-panel-left">
+          <div class="ret-badge">Form 1120 / 1120-F</div>
+          <h3>C-Corporation Return</h3>
+          <p class="ret-desc">C-Corps pay tax at the entity level — making timing, compensation structure, and the choice between retaining earnings or paying dividends all critically important tax decisions. We plan, not just file.</p>
+          <ul class="ret-includes">
+            <li>Form 1120 preparation &amp; e-file</li>
+            <li>Form 1120-F for foreign corporations</li>
+            <li>NOL carryforward tracking</li>
+            <li>QBI deduction analysis (for eligible structures)</li>
+            <li>Officer compensation strategy</li>
+            <li>State apportionment &amp; nexus review</li>
+          </ul>
+        </div>
+        <div class="ret-panel-right">
+          <div class="ret-tip">
+            <div class="tip-label">Planning Insight</div>
+            <p>For VC-backed startups or companies considering a sale, C-Corp structure and QSBS (Qualified Small Business Stock) eligibility can mean millions in tax-free gains at exit. We plan for this from day one.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Individual -->
+      <div class="ret-panel">
+        <div class="ret-panel-left">
+          <div class="ret-badge">Form 1040</div>
+          <h3>Individual Return with Business Income</h3>
+          <p class="ret-desc">Business owners don't have a "simple" 1040. Between K-1s, Schedule C or E income, self-employment tax, estimated payments, and retirement contributions — your personal return is where the real planning happens.</p>
+          <ul class="ret-includes">
+            <li>Form 1040 with all applicable schedules</li>
+            <li>Schedule C for sole proprietors</li>
+            <li>K-1 income from S-Corps, partnerships, trusts</li>
+            <li>QBI deduction (Section 199A) optimization</li>
+            <li>Retirement contribution strategy (SEP, Solo 401k)</li>
+            <li>Estimated tax payment calculation for next year</li>
+          </ul>
+        </div>
+        <div class="ret-panel-right">
+          <div class="ret-tip">
+            <div class="tip-label">Planning Insight</div>
+            <p>The QBI deduction (up to 20% of qualified business income) is one of the largest deductions available to business owners — but it phases out at higher income levels and has restrictions by industry. We optimize this before year-end, not after.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: International -->
+      <div class="ret-panel">
+        <div class="ret-panel-left">
+          <div class="ret-badge">FBAR · 5471 · 5472</div>
+          <h3>International Compliance Forms</h3>
+          <p class="ret-desc">US persons with foreign accounts, interests in foreign corporations, or foreign-owned US entities face some of the most complex — and heavily penalized — filing requirements in the tax code. We know them well.</p>
+          <ul class="ret-includes">
+            <li>FBAR (FinCEN 114) for foreign accounts over $10K</li>
+            <li>Form 5471 for US shareholders of foreign corps</li>
+            <li>Form 5472 for foreign-owned US corporations</li>
+            <li>GILTI and Subpart F income calculations</li>
+            <li>Foreign tax credit optimization</li>
+            <li>Treaty position analysis</li>
+          </ul>
+        </div>
+        <div class="ret-panel-right">
+          <div class="ret-tip">
+            <div class="tip-label">Penalty Alert</div>
+            <p>FBAR penalties for willful failure to file can reach $100,000 or 50% of account value per year. Form 5472 penalties start at $25,000. These are not forms to overlook — or to file without expert guidance.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Tax Planning ── -->
+  <section class="planning">
+    <div class="planning-inner">
+      <div>
+        <div class="section-eyebrow">Year-Round Strategy</div>
+        <h2 class="section-h2">Planning That<br>Happens <em>Before</em><br>December 31</h2>
+        <p class="section-body" style="margin-bottom:24px">Filing your return is the last step — not the only step. The strategies that lower your tax bill must be executed before the year ends. We work with you throughout the year so nothing is left to chance.</p>
+        <p class="section-body">Clients who engage us for year-round planning consistently pay less in taxes than those who only come to us at filing time.</p>
+      </div>
+      <div class="planning-cards">
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h4>Estimated Tax Payments</h4>
+          <p>Accurate quarterly estimates based on your actual income — not last year's numbers. No more surprise bills or underpayment penalties.</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h4>Entity Structure Review</h4>
+          <p>Is your current entity still the right choice? S-Corp election, LLC conversion, or restructuring — we model the tax impact before you commit.</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Retirement &amp; Deduction Strategy</h4>
+          <p>Maximize SEP-IRA, Solo 401(k), or defined benefit plan contributions. Time major purchases and depreciation for the most impact.</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h4>State Tax &amp; Nexus Review</h4>
+          <p>Remote employees and multi-state sales can trigger surprise state tax obligations. We identify exposure before it becomes a problem.</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h4>Income &amp; Expense Timing</h4>
+          <p>Deferring income or accelerating deductions into the right tax year can mean significant savings — but only if we plan before December 31.</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h4>Pre-Transaction Planning</h4>
+          <p>Selling the business, bringing on investors, or making an acquisition? Tax structure before the deal is worth far more than minimizing the bill after.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Who We Serve ── -->
+  <section class="who">
+    <div class="who-header">
+      <div class="section-eyebrow">Who We Work With</div>
+      <h2 class="section-h2">Built for <em>Business Owners</em>,<br>Not W-2 Employees</h2>
+      <p class="section-body">Our tax practice is designed exclusively for people with business income, complex structures, and real stakes in the outcome.</p>
+    </div>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+        </div>
+        <h4>S-Corps &amp; Partnerships</h4>
+        <p>Pass-through entities with K-1s, salary optimization, and multi-owner complexity.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg>
+        </div>
+        <h4>C-Corps &amp; Startups</h4>
+        <p>VC-backed companies, QSBS planning, and corporations preparing for a capital event.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h4>Real Estate Investors</h4>
+        <p>Short-term rentals, cost segregation, depreciation recapture, and 1031 exchange planning.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="5"/><path d="M3 21v-2a7 7 0 0114 0v2"/></svg>
+        </div>
+        <h4>High-Income Owners</h4>
+        <p>Business owners with $500K+ in income where QBI phaseouts, AMT, and NIIT require active management.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </div>
+        <h4>International Operations</h4>
+        <p>US businesses with foreign accounts, foreign subsidiaries, or cross-border transactions requiring FBAR and 5471/5472 compliance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tax Deadlines ── -->
+  <section class="deadlines">
+    <div class="deadlines-header">
+      <div class="section-eyebrow">Key Dates</div>
+      <h2 class="section-h2">Never Miss a<br>Tax <em>Deadline</em> Again</h2>
+      <p class="section-body">Every key date in the US tax calendar — by type, in order.</p>
+    </div>
+    <div class="dl-legend">
+      <div class="dl-legend-item"><div class="dl-legend-dot filing"></div> Filing Deadline</div>
+      <div class="dl-legend-item"><div class="dl-legend-dot quarterly"></div> Quarterly Estimated</div>
+      <div class="dl-legend-item"><div class="dl-legend-dot extension"></div> Extension Deadline</div>
+      <div class="dl-legend-item"><div class="dl-legend-dot planning"></div> Year-End Planning</div>
+    </div>
+    <div class="deadline-grid">
+
+      <div class="dl-card quarterly">
+        <div class="dl-card-badge">
+          <div class="badge-month">Jan</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Quarterly Estimated</div>
+          <h4>Q4 Estimated Tax Payment Due</h4>
+          <p>Final estimated payment for the prior tax year. Missing this triggers an underpayment penalty even if you file on time in April.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1040</span>
+            <span class="dl-tag">Self-Employed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card filing">
+        <div class="dl-card-badge">
+          <div class="badge-month">Mar</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Filing Deadline</div>
+          <h4>S-Corp &amp; Partnership Returns Due</h4>
+          <p>Form 1120-S and 1065 are due one month before most owners expect. K-1s must be issued before partners can file their own returns.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1120-S</span>
+            <span class="dl-tag">1065</span>
+            <span class="dl-tag">K-1s</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card filing">
+        <div class="dl-card-badge">
+          <div class="badge-month">Apr</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Filing Deadline</div>
+          <h4>Individual &amp; C-Corp Returns Due</h4>
+          <p>Form 1040, 1120, and FBAR are all due today. This is the primary filing deadline for individual taxpayers and C-Corporations.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1040</span>
+            <span class="dl-tag">1120</span>
+            <span class="dl-tag">FBAR</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card quarterly">
+        <div class="dl-card-badge">
+          <div class="badge-month">Apr</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Quarterly Estimated</div>
+          <h4>Q1 Estimated Tax Payment Due</h4>
+          <p>First quarterly installment for the current tax year. Falls the same day as annual returns — easy to miss when focused on filing.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1040-ES</span>
+            <span class="dl-tag">Self-Employed</span>
+            <span class="dl-tag">Quarterly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card quarterly">
+        <div class="dl-card-badge">
+          <div class="badge-month">Jun</div>
+          <div class="badge-day">16</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Quarterly Estimated</div>
+          <h4>Q2 Estimated Tax Payment Due</h4>
+          <p>Q2 is due in June, not July — an unusual schedule that catches many owners off guard.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">Self-Employed</span>
+            <span class="dl-tag">Quarterly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card extension">
+        <div class="dl-card-badge">
+          <div class="badge-month">Sep</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Extension Deadline</div>
+          <h4>Extended S-Corp &amp; Partnership Returns Due</h4>
+          <p>Final deadline for extended Form 1120-S and Form 1065. No further extensions available — missing this date triggers late filing penalties.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1120-S Ext.</span>
+            <span class="dl-tag">1065 Ext.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card quarterly">
+        <div class="dl-card-badge">
+          <div class="badge-month">Sep</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Quarterly Estimated</div>
+          <h4>Q3 Estimated Tax Payment Due</h4>
+          <p>Third quarterly installment for the current tax year. Falls the same day as the S-Corp and partnership extension — a date worth circling twice.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1040-ES</span>
+            <span class="dl-tag">Self-Employed</span>
+            <span class="dl-tag">Quarterly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card extension">
+        <div class="dl-card-badge">
+          <div class="badge-month">Oct</div>
+          <div class="badge-day">15</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Extension Deadline</div>
+          <h4>Extended Individual &amp; C-Corp Returns Due</h4>
+          <p>Final deadline for extended 1040, 1120, and FBAR. After this date, late filing penalties apply with no further recourse.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">1040 Ext.</span>
+            <span class="dl-tag">1120 Ext.</span>
+            <span class="dl-tag">FBAR Final</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card planning" style="grid-column: span 2;">
+        <div class="dl-card-badge">
+          <div class="badge-month">Dec</div>
+          <div class="badge-day">31</div>
+        </div>
+        <div class="dl-card-content">
+          <div class="dl-type-label">Year-End Planning</div>
+          <h4>Last Day to Execute Year-End Tax Strategies</h4>
+          <p>Retirement contributions, equipment purchases, income timing, and most planning strategies must happen before midnight. This is the most important date most people overlook — and the only one where missing it costs you permanently, with no extension or abatement available.</p>
+          <div class="dl-tags">
+            <span class="dl-tag">Retirement</span>
+            <span class="dl-tag">Section 179</span>
+            <span class="dl-tag">Year-End</span>
+            <span class="dl-tag">Income Timing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Related Services ── -->
+  <section class="related">
+    <div class="related-header">
+      <div class="section-eyebrow">Complete the Picture</div>
+      <h2 class="section-h2">Services That Work<br>Alongside <em>Tax</em></h2>
+    </div>
+    <div class="related-grid">
+      <a href="service-cross-border-tax.html" class="related-card">
+        <div class="rc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </div>
+        <h3>Cross-Border Tax Advisory</h3>
+        <p>For businesses with US and international operations, foreign account holders, and multi-jurisdictional compliance requirements.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a href="service-entity-formation.html" class="related-card">
+        <div class="rc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+        </div>
+        <h3>Entity Formation &amp; Structure</h3>
+        <p>Choosing the right entity at the start — or restructuring an existing one — is the single highest-leverage tax decision most business owners make.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a href="service-fractional-cfo.html" class="related-card">
+        <div class="rc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg>
+        </div>
+        <h3>Fractional CFO Services</h3>
+        <p>When tax strategy needs to connect to cash flow, forecasting, and business planning — our fractional CFO service ties everything together.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <div class="faq-left">
+        <div class="section-eyebrow">Common Questions</div>
+        <h2 class="section-h2">Tax Services<br><em>FAQ</em></h2>
+        <p class="section-body" style="margin-top:18px; max-width:300px;">Everything you need to know before working with our tax team.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What business tax returns do you prepare?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">We prepare all major US business and individual tax returns, including Form 1120-S for S-Corporations, Form 1065 for partnerships and multi-member LLCs, Form 1120 and 1120-F for C-Corporations, Schedule C and Form 1040 for sole proprietors, and international compliance forms including FBAR, Form 5471, and Form 5472.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Do you handle tax planning, or just filing?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Both. Filing without planning is like printing a report card you never studied for. Our team works with you throughout the year — reviewing estimated payments, optimizing entity structure, identifying deductions, and timing income and expenses — so your tax return reflects strategy, not surprise.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            When do I need to file my business return?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">S-Corp (1120-S) and Partnership (1065) returns are due March 15. C-Corp (1120) and individual (1040) returns are due April 15. Extensions are available — S-Corp and partnership extensions go to September 15; individual extensions go to October 15. We track all deadlines for you and file extensions when needed.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What if I missed a deadline?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Act quickly. The IRS charges both failure-to-file and failure-to-pay penalties, which compound monthly. We handle late filings, penalty abatement requests, and IRS correspondence. The sooner you engage us, the more options we have to reduce your exposure.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Can you handle international tax filings?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes. We prepare FBAR (FinCEN 114) for foreign account reporting, Form 5471 for US shareholders of foreign corporations, and Form 5472 for foreign-owned US corporations. We also advise on treaty positions and foreign tax credit optimization.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How does your process work?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">We start with a brief onboarding call to understand your entity structure and situation. You share documents via our secure portal. We prepare a draft return, review it with you on a call, incorporate any changes, and file electronically. You receive a full copy of your filed return and a planning summary with action items for the coming year.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What do you need from me to get started?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Prior year returns, your bookkeeping records or QuickBooks/Xero access, and any IRS notices or correspondence you have received. If your books are not ready, our bookkeeping team can clean them up before we file — so everything flows from one place.</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-dark">
+    <h2>Stop Leaving <em>Tax Savings</em><br>on the Table</h2>
+    <p>Your first consultation is free. 30 minutes, no obligation, no sales pressure.</p>
+    <div class="cta-form">
+      <input type="email" placeholder="Enter your work email">
+      <button>Schedule Free Consultation</button>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-brand-name">Figures Global Advisors</div>
+        <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+          <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+          <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+          <li><a href="service-entity-formation.html">Entity Formation</a></li>
+          <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Our Approach</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">CFO Guides</a></li>
+          <li><a href="#">Tax Calculator</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Free Consultation</a></li>
+          <li><a href="#">info@figuresglobal.com</a></li>
+          <li><a href="#">+91 99846 74658</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+      <div class="ft-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Custom cursor ──
+    const ring = document.getElementById('cursor-ring');
+    const dot  = document.getElementById('cursor-dot');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    (function lerp() {
+      rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(lerp);
+    })();
+    document.querySelectorAll('a,button,[onclick],[onmouseenter]').forEach(el => {
+      el.addEventListener('mouseenter', () => { ring.style.width = '52px'; ring.style.height = '52px'; ring.style.opacity = '0.6'; });
+      el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.opacity = '1'; });
+    });
+
+    // ── Return type tabs ──
+    function activateReturn(i) {
+      document.querySelectorAll('.ret-tab').forEach((t, idx) => t.classList.toggle('active', idx === i));
+      document.querySelectorAll('.ret-panel').forEach((p, idx) => p.classList.toggle('active', idx === i));
+    }
+
+    // ── FAQ accordion ──
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+</html>

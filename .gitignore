@@ -1,0 +1,9 @@
+.claude/
+.gstack/
+ai-accounting-tool/
+New folder/
+*.txt
+*.py
+index-v2.html
+logo-variations.html
+node_modules/

@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Small Business Bookkeeping &amp; Accounting Services | Figures Global Advisors</title>
+  <meta name="description" content="Outsourced bookkeeping and accounting for US small businesses. QuickBooks, Xero, and Zoho Books setup, monthly reconciliation, and financial reporting. Schedule a free consultation.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "Outsourced Bookkeeping &amp; Accounting",
+        "description": "Outsourced bookkeeping and accounting services for US small businesses — including QuickBooks, Xero, and Zoho Books setup, monthly bank and credit card reconciliation, accounts payable and receivable management, payroll entry, and monthly financial statement preparation.",
+        "provider": { "@type": "Organization", "name": "Figures Global Advisors", "@id": "https://figuresglobal.com/#organization" },
+        "areaServed": "US",
+        "url": "https://figuresglobal.com/services/bookkeeping-accounting"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What bookkeeping services do you provide?", "acceptedAnswer": { "@type": "Answer", "text": "Our bookkeeping service includes initial setup or cleanup of QuickBooks Online, Xero, or Zoho Books, monthly bank and credit card reconciliation, accounts payable and receivable tracking, payroll journal entry recording, and monthly financial statement preparation — profit and loss, balance sheet, and cash flow statement. We also prepare year-end books for tax filing." } },
+          { "@type": "Question", "name": "Which accounting software do you use?", "acceptedAnswer": { "@type": "Answer", "text": "We work with QuickBooks Online, Xero, and Zoho Books — the three most widely used cloud accounting platforms for US small businesses. We will recommend the right platform based on your business size, industry, and existing software ecosystem. If you are already using one of these platforms, we can take over management of your existing setup." } },
+          { "@type": "Question", "name": "What do I need to do each month?", "acceptedAnswer": { "@type": "Answer", "text": "Very little. You will need to provide access to your business bank accounts and credit cards, share receipts for major cash transactions, and answer occasional questions about unusual transactions. Most clients spend one to two hours per month on these tasks. We handle everything else." } },
+          { "@type": "Question", "name": "How does outsourced bookkeeping save money compared to a full-time bookkeeper?", "acceptedAnswer": { "@type": "Answer", "text": "A full-time bookkeeper typically costs $45,000 to $65,000 per year in salary, plus benefits and payroll taxes — total loaded cost of $55,000 to $80,000 annually. Outsourced bookkeeping from Figures Global Advisors provides the same quality of work at a fraction of that cost, without the overhead of a full-time employee." } },
+          { "@type": "Question", "name": "How quickly can you catch up on months of backlogged bookkeeping?", "acceptedAnswer": { "@type": "Answer", "text": "Most bookkeeping backlogs of 12 months or less can be brought current within three to four weeks, depending on transaction volume and the availability of records. Longer backlogs are addressed systematically with a clear timeline. We will give you a specific estimate after reviewing the scope of the backlog in your free consultation." } },
+          { "@type": "Question", "name": "Do I need to use a specific accounting software you recommend?", "acceptedAnswer": { "@type": "Answer", "text": "We are flexible. If you are already using QuickBooks, Xero, or Zoho Books, we can take over management of your existing setup. If you are starting fresh or currently using spreadsheets, we will recommend the platform that best suits your business and handle the full setup. We do not lock clients into a specific platform — we use what works best for you." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark:     #0d0d0d;
+      --cream:    #f1efeb;
+      --white:    #ffffff;
+      --accent:   #df643d;
+      --accent-h: #c75530;
+      --text:     #0d0d0d;
+      --muted:    #787c85;
+      --border:   #d8d4ce;
+      --cream-dk: #e5e1db;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', -apple-system, sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; cursor: none; }
+
+    /* ── Custom cursor ── */
+    #cursor-ring { position: fixed; width: 36px; height: 36px; border: 2px solid var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); transition: width .2s, height .2s, opacity .2s; z-index: 9999; }
+    #cursor-dot  { position: fixed; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); z-index: 9999; }
+
+    /* ── Navbar ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; height: 64px; background: var(--dark); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; z-index: 1000; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img { height: 38px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 16px; border-radius: 6px; display: flex; align-items: center; gap: 3px; transition: color .25s; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.nav-active { color: var(--accent); }
+    .has-dropdown { position: relative; }
+    .has-dropdown::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 10px; }
+    .nav-chevron { display: inline-block; transition: transform .25s ease; flex-shrink: 0; }
+    .has-dropdown:hover .nav-chevron { transform: rotate(180deg); }
+    .svc-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 600px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; }
+    .has-dropdown:hover .svc-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .svc-dropdown-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .svc-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .svc-drop-item:hover { background: rgba(0,0,0,0.04); }
+    .svc-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .svc-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .svc-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svc-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .svc-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+
+    /* Industries Dropdown */
+    .ind-dropdown { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-8px); background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 12px; width: 740px; opacity: 0; visibility: hidden; transition: opacity .2s ease, transform .2s ease, visibility .2s; box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 16px rgba(0,0,0,0.08); pointer-events: none; z-index: 200; display: flex; gap: 8px; }
+    .has-dropdown:hover .ind-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .ind-items-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; flex: 1; }
+    .ind-drop-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; transition: background .15s ease; }
+    .ind-drop-item:hover:not(.ind-coming) { background: rgba(0,0,0,0.04); }
+    .ind-drop-item.current-page { background: rgba(223,100,61,0.06); }
+    .ind-drop-item.ind-coming { opacity: 0.4; pointer-events: none; }
+    .ind-drop-icon { width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0; background: rgba(223,100,61,0.12); display: flex; align-items: center; justify-content: center; }
+    .ind-drop-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ind-drop-name { font-size: 13.5px; font-weight: 700; color: #0d0d0d; margin-bottom: 3px; line-height: 1.2; }
+    .ind-drop-tag { font-size: 11.5px; color: #787c85; line-height: 1.4; }
+    .ind-promo { width: 192px; flex-shrink: 0; background: var(--cream); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; }
+    .ind-promo-eyebrow { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+    .ind-promo-title { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; margin-bottom: 8px; }
+    .ind-promo-body { font-size: 11.5px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+    .ind-promo-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--white); background: var(--accent); padding: 9px 14px; border-radius: 8px; text-decoration: none; transition: background .2s; }
+    .ind-promo-btn:hover { background: var(--accent-h); }
+
+    .nav-actions { display: flex; gap: 8px; }
+    .btn-ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,0.2); font-size: 13.5px; font-weight: 500; padding: 7px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: all .25s; text-decoration: none; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.4); }
+    .btn-cta { color: #fff; background: var(--accent); border: none; font-size: 13.5px; font-weight: 600; padding: 8px 20px; border-radius: 8px; cursor: pointer; font-family: inherit; transition: background .2s; text-decoration: none; }
+    .btn-cta:hover { background: var(--accent-h); }
+
+    /* ── Hero ── */
+    .hero { background: var(--dark); padding-top: 64px; min-height: 86vh; padding-left: 80px; padding-right: 80px; display: flex; align-items: center; position: relative; overflow: hidden; }
+    .hero-dot-grid { position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.11) 1px, transparent 1px); background-size: 24px 24px; opacity: 0.37; pointer-events: none; }
+    .hero-glow { position: absolute; bottom: -80px; right: -80px; width: 560px; height: 560px; background: radial-gradient(circle, rgba(223,100,61,0.1) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { width: 100%; position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; padding: 80px 0; z-index: 2; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(200,75,47,0.15); border: 1px solid rgba(200,75,47,0.28); color: #f4a07a; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; padding: 6px 14px; border-radius: 100px; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(32px, 3.8vw, 52px); font-weight: 800; color: #fff; line-height: 1.12; letter-spacing: -1px; margin-bottom: 20px; }
+    .hero h1 em { color: var(--accent); font-style: normal; }
+    .hero-body { color: rgba(255,255,255,0.65); font-size: 16px; line-height: 1.75; margin-bottom: 36px; }
+    .hero-actions { display: flex; gap: 14px; align-items: center; }
+    .hero-btn-primary { padding: 14px 28px; background: var(--accent); border: none; border-radius: 10px; color: #fff; font-family: inherit; font-size: 15px; font-weight: 700; cursor: none; transition: background .2s; }
+    .hero-btn-primary:hover { background: var(--accent-h); }
+    .hero-btn-secondary { padding: 14px 28px; background: transparent; border: 1.5px solid rgba(255,255,255,0.25); border-radius: 10px; color: rgba(255,255,255,0.8); font-family: inherit; font-size: 15px; font-weight: 600; cursor: none; transition: border-color .2s, color .2s; }
+    .hero-btn-secondary:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* ── Bookkeeping hero card ── */
+    .bk-card { background: var(--white); border-radius: 20px; padding: 32px; box-shadow: 0 20px 56px rgba(0,0,0,0.36), 0 4px 12px rgba(0,0,0,0.16); }
+    .bkc-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+    .bkc-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 5px; }
+    .bkc-month { font-size: 19px; font-weight: 800; color: var(--dark); letter-spacing: -0.3px; }
+    .bkc-badge { display: flex; align-items: center; gap: 6px; background: #e8f9ef; border: 1px solid #b6e5c8; color: #2e8f62; font-size: 11px; font-weight: 700; padding: 5px 12px; border-radius: 100px; white-space: nowrap; }
+    .bkc-badge-dot { width: 6px; height: 6px; background: #2e8f62; border-radius: 50%; display: block; flex-shrink: 0; }
+    .bkc-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+    .bkc-metric { background: var(--cream); border-radius: 10px; padding: 14px 12px; }
+    .bkcm-name { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 7px; }
+    .bkcm-value { font-size: 16px; font-weight: 800; color: var(--dark); margin-bottom: 4px; letter-spacing: -0.3px; }
+    .bkcm-delta { font-size: 11px; font-weight: 700; }
+    .bkcm-delta.up { color: #2e8f62; }
+    .bkcm-delta.neutral { color: var(--muted); }
+    .bkc-sep { height: 1px; background: var(--border); margin: 20px 0; }
+    .bkc-status-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+    .bkc-status { display: flex; align-items: center; gap: 12px; }
+    .bkcs-icon { width: 24px; height: 24px; min-width: 24px; background: #e8f9ef; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .bkcs-icon svg { width: 12px; height: 12px; stroke: #2e8f62; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .bkcs-text { display: flex; align-items: center; justify-content: space-between; flex: 1; min-width: 0; }
+    .bkcs-name { font-size: 13px; font-weight: 600; color: var(--dark); }
+    .bkcs-tag { font-size: 11px; font-weight: 700; color: #2e8f62; background: #e8f9ef; padding: 2px 8px; border-radius: 4px; flex-shrink: 0; }
+    .bkc-footer { padding-top: 16px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+
+    /* ── BK CARD ANIMATIONS ── */
+    @keyframes cardIn    { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes metricIn  { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    @keyframes rowIn     { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes dotPulse  { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.65); } }
+    .bk-card { animation: cardIn 0.55s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+    .bkc-badge-dot { animation: dotPulse 2.4s ease-in-out infinite; }
+    .bkc-metric { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .bkc-metric:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.07); }
+    .bkc-metric:nth-child(1) { animation: metricIn 0.4s ease-out 0.40s both; }
+    .bkc-metric:nth-child(2) { animation: metricIn 0.4s ease-out 0.55s both; }
+    .bkc-metric:nth-child(3) { animation: metricIn 0.4s ease-out 0.70s both; }
+    .bkc-status:nth-child(1) { animation: rowIn 0.38s ease-out 0.60s both; }
+    .bkc-status:nth-child(2) { animation: rowIn 0.38s ease-out 0.75s both; }
+    .bkc-status:nth-child(3) { animation: rowIn 0.38s ease-out 0.90s both; }
+    .bkcf-platform { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .bkcf-timing { font-size: 11px; font-weight: 700; color: var(--accent); background: rgba(223,100,61,0.08); padding: 3px 10px; border-radius: 4px; }
+
+    /* ── Section shared ── */
+    .section-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.13em; color: var(--accent); margin-bottom: 14px; }
+    .section-h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 44px); font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; margin-bottom: 18px; }
+    .section-h2 em { color: var(--accent); font-style: normal; }
+    .section-body { color: var(--muted); font-size: 16px; line-height: 1.75; }
+
+    /* ── Problem section ── */
+    .bk-problem { background: var(--white); padding: 96px 80px; }
+    .bk-problem-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .bk-pains { display: flex; flex-direction: column; gap: 16px; margin-top: 10px; }
+    .bk-pain-row { display: flex; align-items: flex-start; gap: 14px; padding: 18px 20px; background: #fff8f6; border: 1px solid #fcddd5; border-radius: 12px; }
+    .bk-pain-icon { width: 36px; height: 36px; background: #fde8e0; border-radius: 9px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .bk-pain-icon svg { width: 16px; height: 16px; color: var(--accent); }
+    .bk-pain-text { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.5; }
+    .bk-pain-text span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); margin-top: 3px; }
+
+    /* ── What's Included ── */
+    .bk-includes { background: var(--cream); padding: 96px 80px; }
+    .bk-includes-header { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .bk-includes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .bk-include-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 24px; transition: border-color .2s, box-shadow .2s; }
+    .bk-include-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .bk-include-icon { width: 40px; height: 40px; background: #fde8e0; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .bk-include-icon svg { width: 18px; height: 18px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .bk-include-card h4 { font-size: 14px; font-weight: 800; margin-bottom: 7px; line-height: 1.3; }
+    .bk-include-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ── Tools ── */
+    .bk-tools { background: var(--cream-dk); padding: 96px 80px; }
+    .bk-tools-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .bk-tools-grid { display: flex; flex-direction: column; gap: 16px; }
+    .bk-tool-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 24px; display: flex; align-items: flex-start; gap: 18px; transition: border-color .2s, box-shadow .2s; }
+    .bk-tool-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .bk-tool-logo { width: 44px; height: 44px; border-radius: 11px; background: #fde8e0; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .bk-tool-logo svg { width: 20px; height: 20px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .bk-tool-name { font-size: 15px; font-weight: 800; margin-bottom: 6px; }
+    .bk-tool-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .bk-tool-tag { display: inline-block; font-size: 10.5px; font-weight: 700; color: var(--accent); background: rgba(223,100,61,0.08); padding: 2px 8px; border-radius: 4px; margin-top: 8px; }
+
+    /* ── How It Works ── */
+    .bk-process { background: var(--white); padding: 96px 80px; }
+    .bk-process-header { text-align: center; max-width: 680px; margin: 0 auto 64px; }
+    .bk-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; }
+    .bk-steps::before { content: ''; position: absolute; top: 28px; left: calc(12.5% + 28px); right: calc(12.5% + 28px); height: 2px; background: var(--border); z-index: 0; }
+    .bk-step { text-align: center; padding: 0 16px; position: relative; z-index: 1; }
+    .bk-step-num { width: 56px; height: 56px; border-radius: 50%; background: var(--cream); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 18px; font-weight: 800; color: var(--accent); transition: background .2s, border-color .2s; }
+    .bk-step:hover .bk-step-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .bk-step h4 { font-size: 15px; font-weight: 800; margin-bottom: 10px; }
+    .bk-step p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+    .bk-step-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
+
+    /* ── Who It's For ── */
+    .bk-who { background: var(--cream); padding: 96px 80px; }
+    .bk-who-header { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .bk-who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .bk-who-item { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; display: flex; align-items: flex-start; gap: 14px; transition: border-color .2s, box-shadow .2s; }
+    .bk-who-item:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); }
+    .bk-who-check { width: 28px; height: 28px; min-width: 28px; background: #fde8e0; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+    .bk-who-check svg { width: 14px; height: 14px; stroke: var(--accent); stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .bk-who-item h4 { font-size: 14px; font-weight: 800; margin-bottom: 5px; line-height: 1.3; }
+    .bk-who-item p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ── Related Services ── */
+    .related { background: var(--white); padding: 96px 80px; }
+    .related-header { text-align: center; max-width: 560px; margin: 0 auto 48px; }
+    .related-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 800px; margin: 0 auto; }
+    .related-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 32px; text-decoration: none; color: inherit; transition: border-color .2s, box-shadow .2s, transform .2s; display: block; }
+    .related-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(200,75,47,0.08); transform: translateY(-3px); }
+    .related-card .rc-icon { width: 46px; height: 46px; background: #fde8e0; border-radius: 11px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+    .related-card .rc-icon svg { width: 22px; height: 22px; stroke: var(--accent); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .related-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+    .related-card p { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+    .related-card .rc-link { font-size: 13px; font-weight: 700; color: var(--accent); display: flex; align-items: center; gap: 6px; }
+    .related-card .rc-link svg { width: 14px; height: 14px; transition: transform .2s; stroke: var(--accent); stroke-width: 2; fill: none; }
+    .related-card:hover .rc-link svg { transform: translateX(3px); }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); padding: 96px 80px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .faq-left { position: sticky; top: 96px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; cursor: pointer; background: transparent; font-size: 14.5px; font-weight: 700; color: var(--dark); width: 100%; text-align: left; border: none; font-family: inherit; transition: background .15s; }
+    .faq-q:hover { background: #faf9f7; }
+    .faq-item.open .faq-q { background: #faf9f7; color: var(--accent); }
+    .faq-chevron { width: 18px; height: 18px; stroke: var(--muted); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .25s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); stroke: var(--accent); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner { padding: 0 24px 20px; font-size: 14px; color: var(--muted); line-height: 1.72; }
+
+    /* ── CTA ── */
+    .cta-dark { background: var(--dark); text-align: center; padding: 100px 80px; position: relative; overflow: hidden; }
+    .cta-dark::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.09) 1px, transparent 1px); background-size: 26px 26px; opacity: .3; pointer-events: none; }
+    .cta-dark h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3.4vw, 48px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 12px; position: relative; z-index: 1; }
+    .cta-dark h2 em { color: var(--accent); font-style: normal; }
+    .cta-dark p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 36px; position: relative; z-index: 1; }
+    .cta-form { display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 4px; max-width: 500px; margin: 0 auto; position: relative; z-index: 1; }
+    .cta-form input { flex: 1; border: none; outline: none; font-size: 14px; color: #444; background: transparent; padding: 9px 14px; font-family: inherit; }
+    .cta-form input::placeholder { color: #b0a898; }
+    .cta-form button { background: var(--accent); color: #fff; border: none; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 7px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+
+    /* ── Footer ── */
+    footer { background: var(--cream); border-top: 1px solid var(--border); padding: 64px 80px 40px; }
+    .footer-top { display: grid; grid-template-columns: 280px 1fr; gap: 80px; margin-bottom: 48px; }
+    .footer-brand p { font-size: 14px; color: var(--muted); line-height: 1.7; margin-top: 16px; max-width: 240px; }
+    .footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .footer-col h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text); margin-bottom: 16px; }
+    .footer-col a { display: block; font-size: 14px; color: var(--muted); text-decoration: none; margin-bottom: 10px; transition: color .2s; }
+    .footer-col a:hover { color: var(--accent); }
+    /* ── FOOTER ── */
+    .ft-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+    .ft-brand-name { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .ft-brand p { font-size: 13.5px; color: var(--muted); line-height: 1.65; max-width: 240px; }
+    .ft-col h4 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text); margin-bottom: 14px; }
+    .ft-col ul { list-style: none; }
+    .ft-col li { margin-bottom: 9px; }
+    .ft-col a { font-size: 13.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-col a:hover { color: var(--text); }
+    .ft-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .ft-bottom p { font-size: 12.5px; color: var(--muted); }
+    .ft-links { display: flex; gap: 22px; }
+    .ft-links a { font-size: 12.5px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .ft-links a:hover { color: var(--text); }
+
+    /* ── PLATFORM LOGOS STRIP ── */
+    .logos { background: var(--cream-dk); border-top: 1px solid rgba(0,0,0,0.07); border-bottom: 1px solid rgba(0,0,0,0.07); padding: 16px 0; overflow: hidden; }
+    .logos-ttl { text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(0,0,0,0.38); margin-bottom: 10px; }
+    .logos-mask { overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .logos-row { display: flex; align-items: center; width: max-content; animation: ticker 18s linear infinite; }
+    .logos-row:hover { animation-play-state: paused; }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: -0.2px; color: rgba(0,0,0,0.52); padding: 4px 20px; white-space: nowrap; flex-shrink: 0; position: relative; transition: color 0.2s; }
+    .brand:hover { color: var(--accent); }
+    .brand + .brand::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 1px; height: 14px; background: rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ── Navbar ── -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="logo-white.svg" alt="Figures Global Advisors" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-active">
+          Services
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="svc-dropdown">
+          <div class="svc-dropdown-grid">
+            <a href="service-fractional-cfo.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+              <div><div class="svc-drop-name">Fractional CFO</div><div class="svc-drop-tag">Strategic financial leadership</div></div>
+            </a>
+            <a href="service-tax-preparation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg></div>
+              <div><div class="svc-drop-name">Tax Preparation &amp; Planning</div><div class="svc-drop-tag">Expert US business tax filing</div></div>
+            </a>
+            <a href="service-bookkeeping.html" class="svc-drop-item current-page">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
+              <div><div class="svc-drop-name">Bookkeeping &amp; Accounting</div><div class="svc-drop-tag">Clean monthly books, always current</div></div>
+            </a>
+            <a href="service-cross-border-tax.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div><div class="svc-drop-name">Cross-Border &amp; NRI Tax</div><div class="svc-drop-tag">US-India tax advisory</div></div>
+            </a>
+            <a href="service-entity-formation.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+              <div><div class="svc-drop-name">Entity Formation &amp; Compliance</div><div class="svc-drop-tag">US company formation</div></div>
+            </a>
+            <a href="service-financial-advisory.html" class="svc-drop-item">
+              <div class="svc-drop-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+              <div><div class="svc-drop-name">Financial Advisory</div><div class="svc-drop-tag">Strategic planning &amp; M&amp;A support</div></div>
+            </a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">
+          Industries
+          <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="ind-dropdown">
+          <div class="ind-items-grid">
+            <a href="industry-startups.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+              <div><div class="ind-drop-name">Startups</div><div class="ind-drop-tag">Early-stage financial infrastructure</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+              <div><div class="ind-drop-name">Small Businesses</div><div class="ind-drop-tag">Finance for local and growing businesses</div></div>
+            </a>
+            <a href="industry-professional-services.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+              <div><div class="ind-drop-name">Professional Services</div><div class="ind-drop-tag">Finance for service firms</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+              <div><div class="ind-drop-name">Technology &amp; SaaS</div><div class="ind-drop-tag">Accounting for SaaS and tech companies</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+              <div><div class="ind-drop-name">E-commerce &amp; Retail</div><div class="ind-drop-tag">Commerce and inventory finance</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+              <div><div class="ind-drop-name">Law Firms</div><div class="ind-drop-tag">Finance for legal professionals</div></div>
+            </a>
+            <a href="#" class="ind-drop-item ind-coming">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+              <div><div class="ind-drop-name">Creative Agencies</div><div class="ind-drop-tag">Finance for agencies and creatives</div></div>
+            </a>
+            <a href="industry-franchise.html" class="ind-drop-item">
+              <div class="ind-drop-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+              <div><div class="ind-drop-name">Franchise &amp; Multi-Location</div><div class="ind-drop-tag">Standardized books across locations</div></div>
+            </a>
+          </div>
+          <div class="ind-promo">
+            <div class="ind-promo-eyebrow">Free Consultation</div>
+            <div class="ind-promo-title">Your Industry Has Unique Financial Needs</div>
+            <p class="ind-promo-body">Every engagement starts with a free consultation. We'll match the right financial team to your industry and growth stage.</p>
+            <a href="#" class="ind-promo-btn">Schedule a Call →</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="how-we-work.html">How We Work</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn-ghost">Log In</a>
+      <a href="#" class="btn-cta">Free Consultation</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-dot-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          Bookkeeping &amp; Accounting
+        </div>
+        <h1>Outsourced<br><em>Bookkeeping</em> and<br>Accounting</h1>
+        <p class="hero-body">Clean books, delivered monthly. Using QuickBooks, Xero, or Zoho Books, we handle all your bookkeeping so you always know where your business stands — without spending your evenings on a spreadsheet.</p>
+        <div class="hero-actions">
+          <button class="hero-btn-primary">Schedule a Free Consultation</button>
+          <button class="hero-btn-secondary" onclick="document.querySelector('.bk-includes').scrollIntoView({behavior:'smooth'})">See What's Included →</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="bk-card">
+          <div class="bkc-header">
+            <div>
+              <div class="bkc-label">Monthly Bookkeeping</div>
+              <div class="bkc-month">March 2025</div>
+            </div>
+            <div class="bkc-badge">
+              <span class="bkc-badge-dot"></span> Delivered
+            </div>
+          </div>
+          <div class="bkc-metrics">
+            <div class="bkc-metric">
+              <div class="bkcm-name">Revenue</div>
+              <div class="bkcm-value">$84,200</div>
+              <div class="bkcm-delta up">↑ 12%</div>
+            </div>
+            <div class="bkc-metric">
+              <div class="bkcm-name">Expenses</div>
+              <div class="bkcm-value">$51,380</div>
+              <div class="bkcm-delta neutral">↑ 4%</div>
+            </div>
+            <div class="bkc-metric">
+              <div class="bkcm-name">Net Income</div>
+              <div class="bkcm-value">$32,820</div>
+              <div class="bkcm-delta up">↑ 23%</div>
+            </div>
+          </div>
+          <div class="bkc-sep"></div>
+          <div class="bkc-status-list">
+            <div class="bkc-status">
+              <div class="bkcs-icon">
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="bkcs-text">
+                <span class="bkcs-name">Bank Reconciliation</span>
+                <span class="bkcs-tag">Complete</span>
+              </div>
+            </div>
+            <div class="bkc-status">
+              <div class="bkcs-icon">
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="bkcs-text">
+                <span class="bkcs-name">Financial Statements</span>
+                <span class="bkcs-tag">Ready</span>
+              </div>
+            </div>
+            <div class="bkc-status">
+              <div class="bkcs-icon">
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="bkcs-text">
+                <span class="bkcs-name">Month-End Summary</span>
+                <span class="bkcs-tag">Delivered</span>
+              </div>
+            </div>
+          </div>
+          <div class="bkc-footer">
+            <div class="bkcf-platform">QuickBooks Online</div>
+            <div class="bkcf-timing">Delivered by the 5th</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Platform Logos ── -->
+  <div class="logos">
+    <p class="logos-ttl">Bookkeeping platforms we work with</p>
+    <div class="logos-mask">
+      <div class="logos-row">
+        <span class="brand">QuickBooks Online</span>
+        <span class="brand">Xero</span>
+        <span class="brand">Zoho Books</span>
+        <span class="brand">QuickBooks Online</span>
+        <span class="brand">Xero</span>
+        <span class="brand">Zoho Books</span>
+        <span class="brand">QuickBooks Online</span>
+        <span class="brand">Xero</span>
+        <span class="brand">Zoho Books</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Problem ── -->
+  <section class="bk-problem">
+    <div class="bk-problem-inner">
+      <div>
+        <div class="section-eyebrow">The Problem</div>
+        <h2 class="section-h2">Behind on Your Books?<br>You Are <em>Not Alone</em></h2>
+        <p class="section-body">For most business owners, bookkeeping is the task that keeps getting pushed to tomorrow. By the time you come up for air, the books are months behind — and tax season has arrived without warning.</p>
+        <p class="section-body" style="margin-top:18px">Running a business on incomplete records is like driving without a dashboard. Clean books are not an administrative task — they are a business intelligence tool.</p>
+      </div>
+      <div class="bk-pains">
+        <div class="bk-pain-row">
+          <div class="bk-pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="bk-pain-text">
+            Bookkeeping backlog piling up
+            <span>Months of uncategorized transactions, unreconciled accounts, and receipts in a shoebox — compounding each week.</span>
+          </div>
+        </div>
+        <div class="bk-pain-row">
+          <div class="bk-pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="bk-pain-text">
+            No visibility into actual profitability
+            <span>You cannot tell if a specific service line makes money, or whether cash flow will cover payroll next month.</span>
+          </div>
+        </div>
+        <div class="bk-pain-row">
+          <div class="bk-pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          </div>
+          <div class="bk-pain-text">
+            Tax prep becomes a fire drill
+            <span>Dirty books handed to an accountant in April mean weeks of cleanup, missed deductions, and rushed filings.</span>
+          </div>
+        </div>
+        <div class="bk-pain-row">
+          <div class="bk-pain-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="bk-pain-text">
+            Decisions made on incomplete data
+            <span>Pricing, hiring, investment — every major business decision suffers when the financial picture is blurry or out of date.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── What's Included ── -->
+  <section class="bk-includes">
+    <div class="bk-includes-header">
+      <div class="section-eyebrow">What You Get</div>
+      <h2 class="section-h2">Everything Included in<br>Every <em>Engagement</em></h2>
+      <p class="section-body">No add-on fees for standard deliverables. Every item below is part of your monthly bookkeeping service.</p>
+    </div>
+    <div class="bk-includes-grid">
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h4>Platform Setup &amp; Cleanup</h4>
+        <p>QuickBooks Online, Xero, or Zoho Books configured from scratch or cleaned up — including chart of accounts tailored to your business.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h4>Monthly Bank Reconciliation</h4>
+        <p>All business bank and credit card accounts reconciled monthly — every transaction matched, every account balanced.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 100 7h5a3.5 3.5 0 110 7H6"/></svg>
+        </div>
+        <h4>Accounts Payable Management</h4>
+        <p>Bills and payments recorded and categorized so you always know what you owe and when it is due.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+        </div>
+        <h4>Accounts Receivable Tracking</h4>
+        <p>Outstanding invoices tracked and monitored so outstanding client payments do not fall through the cracks.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h4>Payroll Journal Entries</h4>
+        <p>Payroll reflected correctly in your books every pay period — properly categorized and reconciled against your payroll records.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h4>Monthly Financial Statements</h4>
+        <p>Profit &amp; loss statement, balance sheet, and cash flow statement prepared and delivered every month.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <h4>Monthly Summary &amp; Commentary</h4>
+        <p>Plain-English highlights on key trends, anomalies, and items requiring your attention — so the numbers actually mean something.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h4>Year-End Finalization</h4>
+        <p>Books closed, adjusting entries made, and a direct handoff to our tax team — so year-end requires no additional cleanup.</p>
+      </div>
+
+      <div class="bk-include-card">
+        <div class="bk-include-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <h4>Dedicated Bookkeeper Access</h4>
+        <p>Direct access to your bookkeeper for questions and clarifications — not a support ticket queue.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Tools ── -->
+  <section class="bk-tools">
+    <div class="bk-tools-inner">
+      <div>
+        <div class="section-eyebrow">Software We Use</div>
+        <h2 class="section-h2">The Tools We <em>Use</em></h2>
+        <p class="section-body" style="margin-bottom:24px">We work with the three most widely used cloud accounting platforms for US small businesses. We will recommend the right one for your situation, set it up correctly, and manage it on an ongoing basis.</p>
+        <p class="section-body">If you are already on one of these platforms, we take over your existing setup without disruption. If you are starting fresh, we onboard you cleanly from day one.</p>
+      </div>
+      <div class="bk-tools-grid">
+
+        <div class="bk-tool-card">
+          <div class="bk-tool-logo">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div>
+            <div class="bk-tool-name">QuickBooks Online</div>
+            <div class="bk-tool-desc">The most widely used accounting platform for US small businesses. Ideal for businesses that need robust reporting, payroll integration, and a large ecosystem of connected apps.</div>
+            <div class="bk-tool-tag">Most Popular</div>
+          </div>
+        </div>
+
+        <div class="bk-tool-card">
+          <div class="bk-tool-logo">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div>
+            <div class="bk-tool-name">Xero</div>
+            <div class="bk-tool-desc">Clean interface, strong bank feed automation, and excellent multi-user access controls. Popular with growing businesses that want a simple, modern bookkeeping experience.</div>
+            <div class="bk-tool-tag">Modern &amp; Intuitive</div>
+          </div>
+        </div>
+
+        <div class="bk-tool-card">
+          <div class="bk-tool-logo">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <div>
+            <div class="bk-tool-name">Zoho Books</div>
+            <div class="bk-tool-desc">Cost-effective and feature-rich, with strong integration across the Zoho business suite. A great fit for businesses already using Zoho CRM or Zoho People.</div>
+            <div class="bk-tool-tag">Best Value</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How It Works ── -->
+  <section class="bk-process">
+    <div class="bk-process-header">
+      <div class="section-eyebrow">The Process</div>
+      <h2 class="section-h2">How Monthly<br>Bookkeeping <em>Works</em></h2>
+      <p class="section-body">From onboarding to year-end handoff — a predictable, low-friction process that keeps your books current every month.</p>
+    </div>
+    <div class="bk-steps">
+      <div class="bk-step">
+        <div class="bk-step-num">1</div>
+        <div class="bk-step-label">Step One</div>
+        <h4>Onboarding &amp; Setup</h4>
+        <p>We set up or clean up your accounting software, configure the chart of accounts, connect bank feeds, and establish your document-sharing workflow. Most clients are fully onboarded within one to two weeks.</p>
+      </div>
+      <div class="bk-step">
+        <div class="bk-step-num">2</div>
+        <div class="bk-step-label">Step Two</div>
+        <h4>Monthly Bookkeeping</h4>
+        <p>Each month, we reconcile all accounts, categorize transactions, record payroll entries, and prepare your financial statements. Unusual items are flagged directly in the system or via your preferred channel.</p>
+      </div>
+      <div class="bk-step">
+        <div class="bk-step-num">3</div>
+        <div class="bk-step-label">Step Three</div>
+        <h4>Monthly Delivery</h4>
+        <p>By the 5th of each following month, you receive your complete financial package — P&amp;L, balance sheet, cash flow, and a written summary. No jargon. Just clear, current information.</p>
+      </div>
+      <div class="bk-step">
+        <div class="bk-step-num">4</div>
+        <div class="bk-step-label">Step Four</div>
+        <h4>Year-End Handoff</h4>
+        <p>At year-end, we finalize your books and coordinate directly with our tax team. Your books arrive at tax preparation ready to use — not requiring weeks of cleanup first.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Who It's For ── -->
+  <section class="bk-who">
+    <div class="bk-who-header">
+      <div class="section-eyebrow">Who This Is Right For</div>
+      <h2 class="section-h2">Built for Businesses That Need<br><em>Real Numbers</em>, Not Guesses</h2>
+      <p class="section-body">Our bookkeeping service is designed for business owners at every stage — from startup to scale.</p>
+    </div>
+    <div class="bk-who-grid">
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>No Bookkeeping System Yet</h4>
+          <p>Starting from scratch — we set up your accounting platform correctly from the beginning so there is nothing to undo later.</p>
+        </div>
+      </div>
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>Months or Years of Backlog</h4>
+          <p>Transactions that have never been categorized or reconciled — we catch everything up systematically with a clear timeline.</p>
+        </div>
+      </div>
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>Owners Doing Their Own Books</h4>
+          <p>Business owners spending weekends on bookkeeping who want to reclaim that time for higher-value activities.</p>
+        </div>
+      </div>
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>Outgrown Excel Spreadsheets</h4>
+          <p>Companies that need a proper accounting platform — with real reporting, reconciliation, and audit-ready records.</p>
+        </div>
+      </div>
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>Preparing for Tax Filing</h4>
+          <p>Businesses that need clean, audit-ready books by year-end — without the last-minute scramble to catch up before the deadline.</p>
+        </div>
+      </div>
+
+      <div class="bk-who-item">
+        <div class="bk-who-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div>
+          <h4>One Coordinated Provider</h4>
+          <p>Companies that want bookkeeping and tax preparation under one roof — so the information gap between the two disappears entirely.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Related Services ── -->
+  <section class="related">
+    <div class="related-header">
+      <div class="section-eyebrow">Complete the Picture</div>
+      <h2 class="section-h2">Services That Work<br>Alongside <em>Bookkeeping</em></h2>
+    </div>
+    <div class="related-grid-2">
+      <a href="service-fractional-cfo.html" class="related-card">
+        <div class="rc-icon">
+          <svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>
+        </div>
+        <h3>Fractional CFO Services</h3>
+        <p>When your books are clean, add fractional CFO advisory for strategic financial oversight, cash flow management, and growth planning.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a href="service-tax-preparation.html" class="related-card">
+        <div class="rc-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
+        </div>
+        <h3>Tax Preparation &amp; Planning</h3>
+        <p>Our bookkeeping and tax teams work together directly, so your year-end books are always tax-ready — no cleanup required.</p>
+        <span class="rc-link">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <div class="faq-left">
+        <div class="section-eyebrow">Common Questions</div>
+        <h2 class="section-h2">Bookkeeping<br><em>FAQ</em></h2>
+        <p class="section-body" style="margin-top:18px; max-width:300px;">Everything you need to know before working with our bookkeeping team.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What bookkeeping services do you provide?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Our bookkeeping service includes initial setup or cleanup of QuickBooks Online, Xero, or Zoho Books, monthly bank and credit card reconciliation, accounts payable and receivable tracking, payroll journal entry recording, and monthly financial statement preparation — profit and loss, balance sheet, and cash flow statement. We also prepare year-end books for tax filing.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Which accounting software do you use?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">We work with QuickBooks Online, Xero, and Zoho Books — the three most widely used cloud accounting platforms for US small businesses. We will recommend the right platform based on your business size, industry, and existing software ecosystem. If you are already using one of these platforms, we can take over management of your existing setup. If not, we will onboard you cleanly from the start.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What do I need to do each month?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Very little. You will need to provide access to your business bank accounts and credit cards (read-only access is sufficient for reconciliation), share receipts for major cash transactions, and answer occasional questions about unusual transactions. Most clients spend one to two hours per month on these tasks. We handle everything else.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How does outsourced bookkeeping save money compared to a full-time bookkeeper?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">A full-time bookkeeper typically costs $45,000 to $65,000 per year in salary, plus benefits and payroll taxes — total loaded cost of $55,000 to $80,000 annually. Outsourced bookkeeping from Figures Global Advisors provides the same quality of work at a fraction of that cost, without the overhead of a full-time employee. You also get a team with broader expertise across tax, CFO advisory, and accounting — not just a single generalist.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How quickly can you catch up on months of backlogged bookkeeping?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Most bookkeeping backlogs of 12 months or less can be brought current within three to four weeks, depending on transaction volume and the availability of records. Longer backlogs are addressed systematically with a clear timeline. We will give you a specific estimate after reviewing the scope of the backlog in your free consultation.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Do I need to use a specific accounting software you recommend?
+            <svg class="faq-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">We are flexible. If you are already using QuickBooks, Xero, or Zoho Books, we can take over management of your existing setup. If you are starting fresh or currently using spreadsheets, we will recommend the platform that best suits your business and handle the full setup. We do not lock clients into a specific platform — we use what works best for you.</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-dark">
+    <h2><em>Clean Books</em><br>Change Everything</h2>
+    <p>Your first consultation is free. 30 minutes, no obligation, no sales pressure.</p>
+    <div class="cta-form">
+      <input type="email" placeholder="Enter your work email">
+      <button>Schedule Free Consultation</button>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-brand-name">Figures Global Advisors</div>
+        <p>Expert fractional CFO, tax preparation, and bookkeeping for growing businesses across the United States.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="service-fractional-cfo.html">Fractional CFO</a></li>
+          <li><a href="service-tax-preparation.html">Tax Preparation</a></li>
+          <li><a href="service-bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="service-cross-border-tax.html">Cross-Border Tax</a></li>
+          <li><a href="service-entity-formation.html">Entity Formation</a></li>
+          <li><a href="service-financial-advisory.html">Financial Advisory</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Our Approach</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">CFO Guides</a></li>
+          <li><a href="#">Tax Calculator</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Free Consultation</a></li>
+          <li><a href="#">info@figuresglobal.com</a></li>
+          <li><a href="#">+91 99846 74658</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Figures Global Advisors. All rights reserved. Information provided is for general purposes only and does not constitute financial, legal, or regulatory advice.</p>
+      <div class="ft-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Custom cursor ──
+    const ring = document.getElementById('cursor-ring');
+    const dot  = document.getElementById('cursor-dot');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    (function lerp() {
+      rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(lerp);
+    })();
+    document.querySelectorAll('a,button,[onclick],[onmouseenter]').forEach(el => {
+      el.addEventListener('mouseenter', () => { ring.style.width = '52px'; ring.style.height = '52px'; ring.style.opacity = '0.6'; });
+      el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.opacity = '1'; });
+    });
+
+    // ── FAQ accordion ──
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ── Counter animations ──
+    function countUp(el, target, prefix, suffix, duration) {
+      const start = Date.now();
+      function step() {
+        const progress = Math.min((Date.now() - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = prefix + Math.round(eased * target).toLocaleString() + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    setTimeout(() => {
+      const metrics = document.querySelectorAll('.bkcm-value');
+      if (metrics[0]) countUp(metrics[0], 84200,  '$', '', 1100);
+      if (metrics[1]) countUp(metrics[1], 51380,  '$', '', 1100);
+      if (metrics[2]) countUp(metrics[2], 32820,  '$', '', 1100);
+    }, 600);
+  </script>
+</body>
+</html>
