@@ -1169,6 +1169,16 @@
 
       /* Nav actions hidden in desktop style */
       .nav-actions { display: none; }
+
+      /* Hide custom cursor on touch devices */
+      #cursor-ring, #cursor-dot { display: none !important; }
+      * { cursor: auto !important; }
+
+      /* CTA form — stack vertically */
+      .cta-dark { padding: 60px 24px; }
+      .cta-form { flex-direction: column; border-radius: 12px; overflow: visible; background: transparent; box-shadow: none; padding: 0; gap: 10px; }
+      .cta-form input { width: 100%; border-radius: 10px; padding: 14px 18px; border: 1px solid var(--border); font-size: 15px; }
+      .cta-form button { width: 100%; border-radius: 10px; padding: 14px 18px; font-size: 15px; background: var(--accent); color: #fff; border: none; font-weight: 700; font-family: inherit; }
     }
   </style>
 </head>
