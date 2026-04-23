@@ -1100,6 +1100,76 @@
     .dc-chk-dot.done svg { animation: tickPop 0.35s ease-out both; }
     .dc-chk-lbl { font-size: 12px; font-weight: 500; color: rgba(13,11,20,0.4); transition: color 0.3s; }
     .dc-chk-lbl.done { color: #0d0b14; font-weight: 600; }
+
+    /* ── MOBILE STYLES ── */
+    @media (max-width: 768px) {
+
+      /* Section padding */
+      .sec { padding: 60px 24px; }
+      .faq-section { padding: 60px 24px; }
+      .map-section { padding: 60px 24px; }
+
+      /* Hero */
+      .hero { flex-direction: column; min-height: auto; padding-left: 0; padding-right: 0; }
+      .hero-left { width: 100%; padding: 80px 24px 40px; }
+      .hero-right { width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 24px 60px; }
+      .hero-h1 { font-size: clamp(32px, 8vw, 44px); }
+      .hero-sub { font-size: 15px; max-width: 100%; }
+      .hero-form { flex-direction: column; align-items: stretch; }
+      .hero-form .hero-btn-main, .hero-form .hero-btn-ghost { width: 100%; text-align: center; }
+      .dc-stage-wrap { transform: scale(0.82); transform-origin: top center; }
+
+      /* Logos */
+      .logos { padding: 32px 24px; }
+
+      /* Problem section */
+      .problem { padding: 60px 24px; }
+      .prob-inner { flex-direction: column; gap: 32px; }
+
+      /* Pain section */
+      .pain-section { padding: 60px 24px; }
+      .pain-layout { grid-template-columns: 1fr; gap: 40px; }
+
+      /* Services grid */
+      .svcs-grid { grid-template-columns: 1fr; margin-top: 40px; }
+
+      /* Why different */
+      .diff-layout { grid-template-columns: 1fr; gap: 40px; }
+      .diff-tabs-col { min-height: auto; }
+      .diff-cards-col { min-height: 320px; }
+
+      /* Process steps */
+      .steps { grid-template-columns: 1fr; gap: 16px; margin-top: 40px; }
+      .step { padding: 28px 24px; }
+
+      /* Map section */
+      .map-stats-row { gap: 32px; }
+      .map-stat-num { font-size: 32px; }
+
+      /* FAQ */
+      .faq-inner { grid-template-columns: 1fr; gap: 32px; }
+      .faq-left { position: static; }
+
+      /* CTA section */
+      .cta { padding: 72px 24px; }
+      .cta h2 { font-size: clamp(26px, 6vw, 36px); }
+
+      /* Footer */
+      .footer { padding: 48px 24px 32px; }
+      .ft-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .ft-brand { grid-column: 1 / -1; }
+      .ft-bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+
+      /* Typography */
+      .h2 { font-size: clamp(24px, 6vw, 34px); }
+      .section-h2 { font-size: clamp(24px, 6vw, 34px); }
+
+      /* Compare cols */
+      .compare-cols { grid-template-columns: 1fr; }
+
+      /* Nav actions hidden in desktop style */
+      .nav-actions { display: none; }
+    }
   </style>
 </head>
 <body>
